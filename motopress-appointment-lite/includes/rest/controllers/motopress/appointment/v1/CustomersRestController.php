@@ -30,7 +30,8 @@ class CustomersRestController extends AbstractRestController {
 				'permission_callback' => '__return_true',
 				'args'                => array(
 					'name'  => array(
-						'type' => 'string',
+						'type'              => 'string',
+						'sanitize_callback' => 'sanitize_text_field',
 					),
 					'email' => array(
 						'type'   => 'string',

@@ -184,7 +184,7 @@ class Customer implements InterfaceEntity {
 	 * @since 1.18.0
 	 */
 	public function setName( string $name ) {
-		$this->name = $name;
+		$this->name = sanitize_text_field( $name );
 	}
 
 	/**

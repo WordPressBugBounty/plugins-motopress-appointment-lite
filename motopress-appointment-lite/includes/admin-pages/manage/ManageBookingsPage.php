@@ -667,7 +667,7 @@ class ManageBookingsPage extends ManagePostsPage {
 
 				} else {
 
-					$customerInfo[] = $customerName;
+					$customerInfo[] = esc_html( $customerName );
 				}
 
 				$customerEmail = $booking->getCustomerEmail();

@@ -46,7 +46,7 @@ msgstr ""
 
 #: includes/admin-pages/custom/AnalyticsPage.php:28
 #: includes/admin-pages/custom/AnalyticsPage.php:32
-#: assets/js/analytics-page.js:46616
+#: assets/js/analytics-page.js:46612
 msgid "Analytics"
 msgstr ""
 
@@ -57,7 +57,7 @@ msgstr "Termine"
 
 #: includes/admin-pages/custom/CalendarPage.php:31
 #: includes/admin-pages/custom/CalendarPage.php:38
-#: assets/js/calendar-page.js:45530
+#: assets/js/calendar-page.js:45526
 msgid "Calendar"
 msgstr "Kalender"
 
@@ -295,8 +295,8 @@ msgstr "ID"
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:60
 #: includes/post-types/ServicePostType.php:79
 #: includes/post-types/ServicePostType.php:117
-#: assets/js/analytics-page.js:33399
-#: assets/js/calendar-page.js:45376
+#: assets/js/analytics-page.js:33395
+#: assets/js/calendar-page.js:45372
 #: assets/js/gutenberg-blocks.js:12475
 msgid "Services"
 msgstr "Dienstleistungen"
@@ -320,7 +320,7 @@ msgstr "Dienstleistungen"
 #: templates/private/pages/wizard.php:11
 #: templates/shortcodes/booking/step-admin-cart.php:33
 #: templates/shortcodes/booking/step-service-form.php:102
-#: assets/js/calendar-page.js:38165
+#: assets/js/calendar-page.js:38161
 #: assets/js/edit-post.js:9016
 #: assets/js/gutenberg-blocks.js:3256
 #: assets/js/gutenberg-blocks.js:3303
@@ -333,7 +333,7 @@ msgstr "Service"
 #: templates/shortcodes/booking/step-admin-cart.php:37
 #: templates/shortcodes/template-parts/booking-details.php:99
 #: templates/shortcodes/template-parts/booking-details.php:133
-#: assets/js/calendar-page.js:38155
+#: assets/js/calendar-page.js:38151
 msgid "Date"
 msgstr "Datum"
 
@@ -354,8 +354,8 @@ msgstr "Uhrzeit"
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:66
 #: includes/post-types/EmployeePostType.php:23
 #: includes/post-types/EmployeePostType.php:52
-#: assets/js/analytics-page.js:33437
-#: assets/js/calendar-page.js:45414
+#: assets/js/analytics-page.js:33433
+#: assets/js/calendar-page.js:45410
 #: assets/js/gutenberg-blocks.js:11568
 #: assets/js/gutenberg-blocks.js:12484
 msgid "Employees"
@@ -385,7 +385,7 @@ msgstr "Mitarbeiter"
 #: templates/shortcodes/booking/step-admin-cart.php:34
 #: templates/shortcodes/booking/step-cart.php:55
 #: templates/shortcodes/booking/step-service-form.php:167
-#: assets/js/calendar-page.js:38174
+#: assets/js/calendar-page.js:38170
 #: assets/js/gutenberg-blocks.js:3323
 #: assets/js/gutenberg-blocks.js:3367
 msgid "Employee"
@@ -422,7 +422,7 @@ msgstr "Status"
 #: includes/list-tables/emails/CustomerEmailsListTable.php:32
 #: includes/metaboxes/notification/NotificationSettingsMetabox.php:86
 #: templates/private/pages/customer-edit.php:20
-#: assets/js/calendar-page.js:38114
+#: assets/js/calendar-page.js:38110
 msgid "Customer"
 msgstr "Kunde"
 
@@ -574,13 +574,13 @@ msgstr "Anzahl"
 #: templates/shortcodes/customer-account/bookings.php:17
 #: templates/shortcodes/customer-account/bookings.php:35
 #: templates/shortcodes/template-parts/booking-details.php:95
-#: assets/js/calendar-page.js:38099
+#: assets/js/calendar-page.js:38095
 msgid "Booking"
 msgstr "Buchung"
 
 #: includes/admin-pages/manage/ManagePaymentsPage.php:75
 #: includes/metaboxes/payment/PaymentDetailsMetabox.php:89
-#: assets/js/analytics-page.js:46482
+#: assets/js/analytics-page.js:46478
 msgid "Payment Gateway"
 msgstr "Zahlungsportal"
 
@@ -616,7 +616,7 @@ msgstr "Transaktions-ID"
 #: templates/shortcodes/booking/step-admin-cart.php:35
 #: templates/shortcodes/booking/step-cart.php:39
 #: templates/shortcodes/booking/step-service-form.php:134
-#: assets/js/calendar-page.js:38183
+#: assets/js/calendar-page.js:38179
 #: assets/js/gutenberg-blocks.js:3313
 #: assets/js/gutenberg-blocks.js:3359
 msgid "Location"
@@ -681,7 +681,7 @@ msgstr "Benachrichtigungen"
 #: includes/crons/ExportBookingsCron.php:367
 #: includes/post-types/PaymentPostType.php:80
 #: includes/post-types/PaymentPostType.php:109
-#: assets/js/analytics-page.js:46666
+#: assets/js/analytics-page.js:46662
 msgid "Payments"
 msgstr "Zahlungen"
 
@@ -1732,8 +1732,8 @@ msgstr "Durch Komma getrennte Slugs oder IDs von Mitarbeitern, die gezeigt werde
 #: includes/metaboxes/shortcode/LocationsListMetabox.php:56
 #: includes/post-types/LocationPostType.php:39
 #: includes/post-types/LocationPostType.php:77
-#: assets/js/analytics-page.js:33420
-#: assets/js/calendar-page.js:45397
+#: assets/js/analytics-page.js:33416
+#: assets/js/calendar-page.js:45393
 #: assets/js/gutenberg-blocks.js:11577
 #: assets/js/gutenberg-blocks.js:11839
 msgid "Locations"
@@ -2603,7 +2603,7 @@ msgid "Already paid"
 msgstr ""
 
 #: includes/emails/tags/booking/BookingCouponDiscountTag.php:17
-#: assets/js/analytics-page.js:46548
+#: assets/js/analytics-page.js:46544
 msgid "Amount of Discount by Coupon Code"
 msgstr ""
 
@@ -2834,8 +2834,8 @@ msgid "Used for {reservations_details} tag in customer emails."
 msgstr "Verwendet für {reservations_details} Tag in Kunden-E-Mails."
 
 #: includes/entities/Customer.php:199
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:50
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:177
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:51
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:178
 #: includes/services/BookingService.php:114
 msgid "Please provide a valid email address."
 msgstr "Bitte geben Sie eine gültige E-Mail-Adresse ein."
@@ -2845,7 +2845,7 @@ msgstr "Bitte geben Sie eine gültige E-Mail-Adresse ein."
 #: templates/shortcodes/booking/step-admin-cart.php:39
 #: templates/shortcodes/booking/step-cart.php:48
 #: templates/shortcodes/template-parts/booking-details.php:51
-#: assets/js/calendar-page.js:38070
+#: assets/js/calendar-page.js:38066
 #: assets/js/divi-modules.js:2869
 #: assets/js/edit-post.js:4325
 #: assets/js/elementor-widgets.js:2869
@@ -2911,7 +2911,7 @@ msgstr "Keine Inhalte gefunden"
 #: includes/fields/complex/TimetableField.php:217
 #: includes/fields/complex/TimetableField.php:313
 #: includes/structures/TimePeriod.php:294
-#: assets/js/calendar-page.js:38145
+#: assets/js/calendar-page.js:38141
 #: assets/js/divi-modules.js:3580
 #: assets/js/edit-post.js:2101
 #: assets/js/edit-post.js:4857
@@ -3375,7 +3375,7 @@ msgstr "Löschen"
 #: includes/post-types/BookingPostType.php:78
 #: includes/post-types/BookingPostType.php:116
 #: templates/shortcodes/customer-account/menu.php:14
-#: assets/js/calendar-page.js:38134
+#: assets/js/calendar-page.js:38130
 msgid "Bookings"
 msgstr "Buchungen"
 
@@ -3709,7 +3709,7 @@ msgid "Schedule Settings"
 msgstr "Einstellungen des Terminplans"
 
 #: includes/metaboxes/schedule/ScheduleTimetableMetabox.php:44
-#: assets/js/calendar-page.js:45453
+#: assets/js/calendar-page.js:45449
 msgid "Timetable"
 msgstr "Terminplan"
 
@@ -3992,6 +3992,7 @@ msgstr "Banküberweisung"
 msgid "Make your payment directly into our bank account. Please use your Booking ID as the payment reference."
 msgstr "Zahlen Sie direkt auf unser Bankkonto ein. Bitte verwenden Sie Ihre Buchungsnummer als Zahlungsreferenz."
 
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:141
 #: includes/payments/gateways/CashPaymentGateway.php:23
 #: includes/payments/gateways/CashPaymentGateway.php:27
 #: includes/plugin/patches/PluginPatch_1_17_0.php:22
@@ -4157,7 +4158,7 @@ msgid "Edit Booking"
 msgstr "Buchung bearbeiten"
 
 #: includes/post-types/BookingPostType.php:112
-#: assets/js/calendar-page.js:38281
+#: assets/js/calendar-page.js:38277
 msgid "View Booking"
 msgstr "Buchung ansehen"
 
@@ -4175,7 +4176,7 @@ msgstr "Keine Buchungen im Papierkorb gefunden"
 
 #: includes/post-types/CouponPostType.php:53
 #: includes/post-types/CouponPostType.php:85
-#: assets/js/analytics-page.js:46661
+#: assets/js/analytics-page.js:46657
 msgid "Coupons"
 msgstr "Gutscheine"
 
@@ -4437,7 +4438,7 @@ msgstr "Keine Zahlungen im Papierkorb gefunden"
 
 #: includes/post-types/ReservationPostType.php:26
 #: includes/post-types/ReservationPostType.php:47
-#: assets/js/analytics-page.js:46656
+#: assets/js/analytics-page.js:46652
 msgid "Reservations"
 msgstr "Reservierungen"
 
@@ -4889,36 +4890,36 @@ msgstr "Dieser Gutschein ist abgelaufen."
 msgid "Coupon usage limit has been reached."
 msgstr "Keine weiteren Gutscheine mehr verfügbar."
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:66
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:67
 msgid "Please enter a valid account username."
 msgstr "Bitte geben Sie einen gültigen Konto-Benutzernamen ein."
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:70
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:71
 msgid "An account with this username already exists. Please choose another."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:78
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:79
 msgid "Please enter an account password."
 msgstr "Bitte geben Sie ein Kontopasswort ein."
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:166
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:167
 msgid "An error has occurred. The customer account has not been created."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:171
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:172
 msgid "It is forbidden to create new accounts."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:193
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:194
 msgid "This email address is already registered."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:194
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:216
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:195
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:217
 msgid "Please choose another one."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:215
+#: includes/rest/controllers/motopress/appointment/v1/CustomersRestController.php:216
 msgid "This phone is already registered."
 msgstr ""
 
@@ -5079,6 +5080,103 @@ msgstr "Details"
 msgid "Display %s"
 msgstr "%s anzeigen"
 
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:16
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:25
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:94
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:183
+msgid "Go Premium"
+msgstr "Zu Premium wechseln"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:85
+msgid "Upgrade to Appointment Booking Premium"
+msgstr ""
+
+#. translators: %1$s - <a ... link to demo website>, %2$s - </a>, %3$s - <strong>, %4$s - </strong>
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:103
+#, php-format
+msgid "Want to see and test the PRO features first-hand on the backend? %3$s %1$s Start a free trial %2$s with the PRO plugin version. %4$s"
+msgstr "Möchten Sie die PRO-Funktionen aus erster Hand im Backend sehen und testen? %3$s %1$s Starten Sie eine kostenlose Testversion %2$s mit der PRO-Plugin-Version. %4$s"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:116
+msgid "Take full advantage of Appointment Booking with the premium plugin version. Compare the features:"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:123
+msgid "Lite Version"
+msgstr "Lite-Version"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:124
+msgid "Pro Version"
+msgstr "Pro-Version"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:130
+msgid "Technical support"
+msgstr "Technischer Support"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:131
+msgid "Priority support via live chat, email, and ticket system."
+msgstr "Vorrangiger Support via Live-Chat, E-Mail und Ticket-System."
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:133
+msgid "FAQ"
+msgstr "FAQ"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:134
+msgid "Email, tickets system (we even login to your WordPress to help)"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:138
+msgid "Built-in payment gateways"
+msgstr "Integrierte Zahlungsdienste"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:139
+msgid "Already integrated payment gateways for secure online payments and bookings."
+msgstr "Bereits integrierte Zahlungs-Gateways für sichere Online-Zahlungen und Buchungen."
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:142
+msgid "Direct Bank Transfer, Stripe, Apple Pay, Google Pay, PayPal, more on the way"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:146
+msgid "Extendable with Appointment Booking addons"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:147
+msgid "The facility to connect any extra free or premium Appointment Booking extension."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:154
+msgid "Bookings synchronization to Google Calendar"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:155
+msgid "Sync website bookings to employee's Google Calendar for automatic schedule updates and notifications."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:162
+msgid "Adding bookings manually by site admins"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:163
+msgid "Register new customers manually via the site admin dashboard."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:170
+msgid "Reminders and notifications"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:171
+msgid "Send automated reminders and other notifications before and after the appointment."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:173
+msgid "Admin, Employee and Custom Email Addresses"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:174
+msgid "Customer, Admin, Employee and Custom Email Addresses"
+msgstr ""
+
 #. translators: %s - is link to the Upgrade to Premium page in admin area.
 #: includes/functions.php:36
 #, php-format
@@ -5235,8 +5333,8 @@ msgid "Service Notice %d"
 msgstr ""
 
 #: templates/emails/notification/default-notification.php:35
-#: assets/js/calendar-page.js:38291
-#: assets/js/calendar-page.js:38301
+#: assets/js/calendar-page.js:38287
+#: assets/js/calendar-page.js:38297
 msgid "Reservation details"
 msgstr "Details der Reservierung"
 
@@ -5444,7 +5542,7 @@ msgstr "Gesamt: %s"
 #: templates/shortcodes/booking/step-checkout.php:126
 #: templates/shortcodes/booking/step-period.php:68
 #: templates/shortcodes/booking/step-service-form.php:192
-#: assets/js/calendar-page.js:45447
+#: assets/js/calendar-page.js:45443
 msgid "Next"
 msgstr "Weiter"
 
@@ -5513,198 +5611,198 @@ msgstr "Wir freuen uns Ihnen mitteilen zu dürfen, dass Ihre Reservierung zugest
 msgid "No categories matching criteria."
 msgstr "Keine Kategorien entsprechen den Kategorien."
 
-#: assets/js/analytics-page.js:16170
+#: assets/js/analytics-page.js:16166
 msgid "By year"
 msgstr ""
 
-#: assets/js/analytics-page.js:16176
+#: assets/js/analytics-page.js:16172
 msgid "By quarter"
 msgstr ""
 
-#: assets/js/analytics-page.js:16182
+#: assets/js/analytics-page.js:16178
 msgid "By month"
 msgstr ""
 
-#: assets/js/analytics-page.js:16188
+#: assets/js/analytics-page.js:16184
 msgid "By week"
 msgstr ""
 
-#: assets/js/analytics-page.js:16194
+#: assets/js/analytics-page.js:16190
 msgid "By day"
 msgstr ""
 
-#: assets/js/analytics-page.js:16200
+#: assets/js/analytics-page.js:16196
 msgid "By hour"
 msgstr ""
 
-#: assets/js/analytics-page.js:16212
-#: assets/js/calendar-page.js:45449
+#: assets/js/analytics-page.js:16208
+#: assets/js/calendar-page.js:45445
 msgid "Today"
 msgstr "Heute"
 
-#: assets/js/analytics-page.js:16215
+#: assets/js/analytics-page.js:16211
 msgid "Yesterday"
 msgstr "Gestern"
 
-#: assets/js/analytics-page.js:16218
+#: assets/js/analytics-page.js:16214
 msgid "Last week"
 msgstr "Letzte Woche"
 
-#: assets/js/analytics-page.js:16221
+#: assets/js/analytics-page.js:16217
 msgid "Last month"
 msgstr "Letzter Monat"
 
-#: assets/js/analytics-page.js:16224
+#: assets/js/analytics-page.js:16220
 msgid "Last quarter"
 msgstr "Letztes Quartal"
 
-#: assets/js/analytics-page.js:16227
+#: assets/js/analytics-page.js:16223
 msgid "This Year"
 msgstr ""
 
-#: assets/js/analytics-page.js:16250
-#: assets/js/analytics-page.js:16298
-#: assets/js/analytics-page.js:16299
-#: assets/js/analytics-page.js:16301
-#: assets/js/analytics-page.js:16304
+#: assets/js/analytics-page.js:16246
+#: assets/js/analytics-page.js:16294
+#: assets/js/analytics-page.js:16295
+#: assets/js/analytics-page.js:16297
+#: assets/js/analytics-page.js:16300
 msgid "Custom range"
 msgstr ""
 
-#: assets/js/analytics-page.js:33408
-#: assets/js/analytics-page.js:33429
-#: assets/js/analytics-page.js:33447
-#: assets/js/analytics-page.js:33462
-#: assets/js/calendar-page.js:45385
-#: assets/js/calendar-page.js:45406
-#: assets/js/calendar-page.js:45424
-#: assets/js/calendar-page.js:45439
+#: assets/js/analytics-page.js:33404
+#: assets/js/analytics-page.js:33425
+#: assets/js/analytics-page.js:33443
+#: assets/js/analytics-page.js:33458
+#: assets/js/calendar-page.js:45381
+#: assets/js/calendar-page.js:45402
+#: assets/js/calendar-page.js:45420
+#: assets/js/calendar-page.js:45435
 msgid "All"
 msgstr "Alle"
 
-#: assets/js/analytics-page.js:33455
-#: assets/js/calendar-page.js:45432
+#: assets/js/analytics-page.js:33451
+#: assets/js/calendar-page.js:45428
 msgid "Statuses"
 msgstr "Stati"
 
-#: assets/js/analytics-page.js:45693
+#: assets/js/analytics-page.js:45689
 msgid "No data for the selected date range"
 msgstr ""
 
-#: assets/js/analytics-page.js:46244
-#: assets/js/analytics-page.js:46264
-#: assets/js/analytics-page.js:46284
-#: assets/js/analytics-page.js:46304
-#: assets/js/analytics-page.js:46481
+#: assets/js/analytics-page.js:46240
+#: assets/js/analytics-page.js:46260
+#: assets/js/analytics-page.js:46280
+#: assets/js/analytics-page.js:46300
+#: assets/js/analytics-page.js:46477
 msgid "Total Revenue"
 msgstr ""
 
-#: assets/js/analytics-page.js:46245
-#: assets/js/analytics-page.js:46265
-#: assets/js/analytics-page.js:46285
-#: assets/js/analytics-page.js:46305
-#: assets/js/analytics-page.js:46651
+#: assets/js/analytics-page.js:46241
+#: assets/js/analytics-page.js:46261
+#: assets/js/analytics-page.js:46281
+#: assets/js/analytics-page.js:46301
+#: assets/js/analytics-page.js:46647
 msgid "Revenue"
 msgstr "Einnahmen"
 
-#: assets/js/analytics-page.js:46324
-#: assets/js/analytics-page.js:46343
-#: assets/js/analytics-page.js:46362
-#: assets/js/analytics-page.js:46381
+#: assets/js/analytics-page.js:46320
+#: assets/js/analytics-page.js:46339
+#: assets/js/analytics-page.js:46358
+#: assets/js/analytics-page.js:46377
 msgid "Total Number of Reservations"
 msgstr ""
 
-#: assets/js/analytics-page.js:46325
-#: assets/js/analytics-page.js:46344
-#: assets/js/analytics-page.js:46363
-#: assets/js/analytics-page.js:46382
+#: assets/js/analytics-page.js:46321
+#: assets/js/analytics-page.js:46340
+#: assets/js/analytics-page.js:46359
+#: assets/js/analytics-page.js:46378
 msgid "Number of Reservations"
 msgstr ""
 
-#: assets/js/analytics-page.js:46401
-#: assets/js/analytics-page.js:46441
-#: assets/js/analytics-page.js:46539
+#: assets/js/analytics-page.js:46397
+#: assets/js/analytics-page.js:46437
+#: assets/js/analytics-page.js:46535
 msgid "Total Number of Coupons Used"
 msgstr ""
 
-#: assets/js/analytics-page.js:46402
-#: assets/js/analytics-page.js:46442
+#: assets/js/analytics-page.js:46398
+#: assets/js/analytics-page.js:46438
 msgid "Coupons Usage"
 msgstr ""
 
-#: assets/js/analytics-page.js:46420
-#: assets/js/analytics-page.js:46461
-#: assets/js/analytics-page.js:46542
+#: assets/js/analytics-page.js:46416
+#: assets/js/analytics-page.js:46457
+#: assets/js/analytics-page.js:46538
 msgid "Total Discount Amount"
 msgstr ""
 
-#: assets/js/analytics-page.js:46421
-#: assets/js/analytics-page.js:46462
+#: assets/js/analytics-page.js:46417
+#: assets/js/analytics-page.js:46458
 msgid "Amount of Discounts"
 msgstr ""
 
-#: assets/js/analytics-page.js:46501
-#: assets/js/analytics-page.js:46554
+#: assets/js/analytics-page.js:46497
+#: assets/js/analytics-page.js:46550
 msgid "Total Number of Payments"
 msgstr ""
 
-#: assets/js/analytics-page.js:46502
+#: assets/js/analytics-page.js:46498
 msgid "Number of Payments"
 msgstr ""
 
-#: assets/js/analytics-page.js:46509
-#: assets/js/analytics-page.js:46524
+#: assets/js/analytics-page.js:46505
+#: assets/js/analytics-page.js:46520
 msgid "Total Overview"
 msgstr ""
 
-#: assets/js/analytics-page.js:46512
-#: assets/js/analytics-page.js:46527
+#: assets/js/analytics-page.js:46508
+#: assets/js/analytics-page.js:46523
 msgid "By Services"
 msgstr ""
 
-#: assets/js/analytics-page.js:46515
-#: assets/js/analytics-page.js:46530
+#: assets/js/analytics-page.js:46511
+#: assets/js/analytics-page.js:46526
 msgid "By Employees"
 msgstr ""
 
-#: assets/js/analytics-page.js:46518
-#: assets/js/analytics-page.js:46533
+#: assets/js/analytics-page.js:46514
+#: assets/js/analytics-page.js:46529
 msgid "By Locations"
 msgstr ""
 
-#: assets/js/analytics-page.js:46545
+#: assets/js/analytics-page.js:46541
 msgid "Number of Coupons Used by Coupon Code"
 msgstr ""
 
-#: assets/js/analytics-page.js:46557
+#: assets/js/analytics-page.js:46553
 msgid "Amount by Payment Gateway"
 msgstr ""
 
-#: assets/js/calendar-page.js:38284
+#: assets/js/calendar-page.js:38280
 msgid "View Bookings"
 msgstr ""
 
-#: assets/js/calendar-page.js:45448
+#: assets/js/calendar-page.js:45444
 msgid "Previous"
 msgstr "Zurück"
 
-#: assets/js/calendar-page.js:45450
+#: assets/js/calendar-page.js:45446
 msgid "Month"
 msgstr "Monat"
 
-#: assets/js/calendar-page.js:45451
+#: assets/js/calendar-page.js:45447
 msgid "Week"
 msgstr "Woche"
 
-#: assets/js/calendar-page.js:45452
+#: assets/js/calendar-page.js:45448
 msgid "Day"
 msgstr "Tag"
 
-#: assets/js/calendar-page.js:45454
+#: assets/js/calendar-page.js:45450
 msgid "There are no events in this range."
 msgstr "Es gibt keine Ereignisse in diesem Bereich."
 
 #. Translators: %d: Count of hide calendar events.
-#: assets/js/calendar-page.js:45457
+#: assets/js/calendar-page.js:45453
 #, js-format
 msgid "+%d more"
 msgstr "+%d weitere"

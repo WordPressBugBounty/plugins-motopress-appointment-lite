@@ -6494,20 +6494,16 @@
 	} ());
 
 	const setLocale = () => {
-	  const currentLang = document.documentElement.lang.slice(0, 2);
+	  const documentLang = document.documentElement.lang.toLowerCase().replace(/_/g, '-');
 	  const availableLocales = moment$3.locales();
-	  if (availableLocales.indexOf(currentLang) >= 0) {
-	    moment$3.locale(currentLang);
-	    if (mpaData$1 && mpaData$1.settings && typeof mpaData$1.settings.start_of_week !== 'undefined') {
-	      moment$3.updateLocale(currentLang, {
-	        week: {
-	          dow: mpaData$1.settings.start_of_week
-	        }
-	      });
-	    }
-	  } else {
-	    currentLang = 'en';
-	    moment$3.locale(currentLang);
+	  const currentLang = [documentLang, documentLang.split('-')[0]].find(locale => availableLocales.indexOf(locale) >= 0) || 'en';
+	  moment$3.locale(currentLang);
+	  if (mpaData$1 && mpaData$1.settings && typeof mpaData$1.settings.start_of_week !== 'undefined') {
+	    moment$3.updateLocale(currentLang, {
+	      week: {
+	        dow: mpaData$1.settings.start_of_week
+	      }
+	    });
 	  }
 	  if (mpaData$1 && mpaData$1.settings && typeof mpaData$1.settings.time_format !== 'undefined') {
 	    let formatMapping = {
