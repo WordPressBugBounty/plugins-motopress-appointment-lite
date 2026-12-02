@@ -1,0 +1,80 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "motopress-appointment/services-list",
+  "version": "2.4.10",
+  "title": "Services List",
+  "category": "mpa-gutenberg-blocks",
+  "keywords": [
+    "appointment"
+  ],
+  "textdomain": "motopress-appointment",
+  "supports": {
+    "anchor": true,
+    "customClassName": true
+  },
+  "attributes": {
+    "show_image": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_title": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_excerpt": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_price": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_duration": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_capacity": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_employees": {
+      "type": "boolean",
+      "default": true
+    },
+    "services": {
+      "type": "string",
+      "default": ""
+    },
+    "employees": {
+      "type": "string",
+      "default": ""
+    },
+    "categories": {
+      "type": "string",
+      "default": ""
+    },
+    "tags": {
+      "type": "string",
+      "default": ""
+    },
+    "posts_per_page": {
+      "type": "number",
+      "default": 3
+    },
+    "columns_count": {
+      "type": "number",
+      "default": 3
+    },
+    "orderby": {
+      "type": "string",
+      "default": "none"
+    },
+    "order": {
+      "type": "string",
+      "default": "desc"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

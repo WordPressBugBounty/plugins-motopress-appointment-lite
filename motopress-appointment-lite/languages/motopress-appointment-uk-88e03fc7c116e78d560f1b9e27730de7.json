@@ -1,0 +1,372 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/appointment-form\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "uk_UA",
+                "plural-forms": "nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));"
+            },
+            "Settings": [
+                "\u041d\u0430\u043b\u0430\u0448\u0442\u0443\u0432\u0430\u043d\u043d\u044f"
+            ],
+            "Service": [
+                "\u041f\u043e\u0441\u043b\u0443\u0433\u0430"
+            ],
+            "Employee": [
+                "\u041f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a"
+            ],
+            "Location": [
+                "\u041c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+            ],
+            "\u2014 Select \u2014": [
+                "\u2014 \u041e\u0431\u0435\u0440\u0456\u0442\u044c \u2014"
+            ],
+            "Form Width": [
+                "\u0428\u0438\u0440\u0438\u043d\u0430 \u0444\u043e\u0440\u043c\u0438"
+            ],
+            "Example: 100%": [
+                "\u041f\u0440\u0438\u043a\u043b\u0430\u0434: 100%"
+            ],
+            "Primary Text Color": [
+                "\u041e\u0441\u043d\u043e\u0432\u043d\u0438\u0439 \u043a\u043e\u043b\u0456\u0440 \u0442\u0435\u043a\u0441\u0442\u0443"
+            ],
+            "Primary Background Color": [
+                "\u041e\u0441\u043d\u043e\u0432\u043d\u0438\u0439 \u043a\u043e\u043b\u0456\u0440 \u0444\u043e\u043d\u0443"
+            ],
+            "Secondary Text Color": [
+                "\u041a\u043e\u043b\u0456\u0440 \u0434\u0440\u0443\u0433\u043e\u0440\u044f\u0434\u043d\u043e\u0433\u043e \u0442\u0435\u043a\u0441\u0442\u0443"
+            ],
+            "Secondary Background Color": [
+                "\u0412\u0442\u043e\u0440\u0438\u043d\u043d\u0438\u0439 \u043a\u043e\u043b\u0456\u0440 \u0444\u043e\u043d\u0443"
+            ],
+            "Buttons Padding": [
+                "\u0412\u043d\u0443\u0442\u0440\u0456\u0448\u043d\u0456\u0439 \u0432\u0456\u0434\u0441\u0442\u0443\u043f \u043a\u043d\u043e\u043f\u043a\u0438"
+            ],
+            "Example: 5px 10px": [
+                "\u041f\u0440\u0438\u043a\u043b\u0430\u0434: 5px 10px"
+            ],
+            "\u2014 Unselected \u2014": [
+                "\u2014 \u041d\u0435 \u0432\u0438\u0431\u0440\u0430\u043d\u043e \u2014"
+            ],
+            "Form Title": [
+                "\u0417\u0430\u0433\u043e\u043b\u043e\u0432\u043e\u043a \u0444\u043e\u0440\u043c\u0438"
+            ],
+            "ID of the selected service.": [
+                "ID \u0432\u0438\u0431\u0440\u0430\u043d\u043e\u0433\u043e \u0441\u0435\u0440\u0432\u0456\u0441\u0443."
+            ],
+            "Show Category?": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0457?"
+            ],
+            "Show the service category field in the form.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u043e\u043b\u0435 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0439 \u043f\u043e\u0441\u043b\u0443\u0433 \u0443 \u0444\u043e\u0440\u043c\u0456."
+            ],
+            "Show Service?": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u043e\u0441\u043b\u0443\u0433\u0443?"
+            ],
+            "Show the service field in the form.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u043e\u043b\u0435 \u043f\u043e\u0441\u043b\u0443\u0433\u0438 \u0443 \u0444\u043e\u0440\u043c\u0456."
+            ],
+            "Show Location?": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u043d\u044f?"
+            ],
+            "Show the location field in the form.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u043e\u043b\u0435 \u043c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u0443 \u0444\u043e\u0440\u043c\u0456."
+            ],
+            "Show Employee?": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a\u0430?"
+            ],
+            "Show the employee field in the form.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u043f\u043e\u043b\u0435 \u043f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a\u0430 \u0443 \u0444\u043e\u0440\u043c\u0456."
+            ],
+            "Category Field Label": [
+                "\u041d\u0430\u0437\u0432\u0430 \u043f\u043e\u043b\u044f \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0457"
+            ],
+            "Service Category": [
+                "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u044f \u043f\u043e\u0441\u043b\u0443\u0433\u0438"
+            ],
+            "Custom label for the service category field.": [
+                "\u041a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u0430 \u043d\u0430\u0437\u0432\u0430 \u0434\u043b\u044f \u043f\u043e\u043b\u044f \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0457 \u043f\u043e\u0441\u043b\u0443\u0433\u0438."
+            ],
+            "Service Field Label": [
+                "\u041d\u0430\u0437\u0432\u0430 \u043f\u043e\u043b\u044f \u043f\u043e\u0441\u043b\u0443\u0433\u0438"
+            ],
+            "Custom label for the service field.": [
+                "\u041a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u0430 \u043d\u0430\u0437\u0432\u0430 \u0434\u043b\u044f \u043f\u043e\u043b\u044f \u043f\u043e\u0441\u043b\u0443\u0433\u0438."
+            ],
+            "Location Field Label": [
+                "\u041d\u0430\u0437\u0432\u0430 \u043f\u043e\u043b\u044f \u043c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+            ],
+            "Custom label for the location field.": [
+                "\u041a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u0430 \u043d\u0430\u0437\u0432\u0430 \u0434\u043b\u044f \u043f\u043e\u043b\u044f \u043c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u043d\u044f."
+            ],
+            "Employee Field Label": [
+                "\u041d\u0430\u0437\u0432\u0430 \u043f\u043e\u043b\u044f \u043f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a\u0430"
+            ],
+            "Custom label for the employee field.": [
+                "\u041a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u0430 \u043d\u0430\u0437\u0432\u0430 \u0434\u043b\u044f \u043f\u043e\u043b\u044f \u0441\u043f\u0456\u0432\u0440\u043e\u0431\u0456\u0442\u043d\u0438\u043a\u0430."
+            ],
+            "Unselected Service": [
+                "\u041d\u0435 \u043e\u0431\u0440\u0430\u043d\u0430 \u043f\u043e\u0441\u043b\u0443\u0433\u0430"
+            ],
+            "Custom label for the unselected service field.": [
+                "\u041a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u0430 \u043d\u0430\u0437\u0432\u0430 \u0434\u043b\u044f \u043f\u043e\u043b\u044f \u043d\u0435 \u043e\u0431\u0440\u0430\u043d\u043e\u0457 \u043f\u043e\u0441\u043b\u0443\u0433\u0438."
+            ],
+            "Unselected Option": [
+                "\u041d\u0435\u0432\u0438\u0431\u0440\u0430\u043d\u0438\u0439 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440"
+            ],
+            "\u2014 Any \u2014": [
+                "\u2014 \u0411\u0443\u0434\u044c-\u044f\u043a\u0435 \u2014"
+            ],
+            "Slug of the selected service category.": [
+                "\u0421\u043b\u0430\u0433 \u0432\u0438\u0431\u0440\u0430\u043d\u043e\u0457 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0457 \u0441\u0435\u0440\u0432\u0456\u0441\u0443."
+            ],
+            "ID of the selected location.": [
+                "ID \u0432\u0438\u0431\u0440\u0430\u043d\u043e\u0433\u043e \u0440\u043e\u0437\u0442\u0430\u0448\u0443\u0432\u0430\u043d\u043d\u044f."
+            ],
+            "ID of the selected employee.": [
+                "ID \u0432\u0438\u0431\u0440\u0430\u043d\u043e\u0433\u043e \u0441\u043f\u0456\u0432\u0440\u043e\u0431\u0456\u0442\u043d\u0438\u043a\u0430."
+            ],
+            "Timepicker Columns Count": [
+                "\u041a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u0442\u043e\u0432\u043f\u0446\u0456\u0432 \u0432\u0438\u0431\u043e\u0440\u0443 \u0447\u0430\u0441\u0443"
+            ],
+            "Show End Time?": [
+                "\u041f\u043e\u043a\u0430\u0437\u0443\u0432\u0430\u0442\u0438 \u0447\u0430\u0441 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043d\u044f?"
+            ],
+            "Show the time when the appointment ends.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0443\u0432\u0430\u0442\u0438 \u0447\u0430\u0441, \u043a\u043e\u043b\u0438 \u0437\u0430\u0432\u0435\u0440\u0448\u0443\u0454\u0442\u044c\u0441\u044f \u0431\u0440\u043e\u043d\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0435\u0440\u0432\u0456\u0441\u0443."
+            ],
+            "Show 'Add to Your Calendar?' section.": [
+                "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u0438 \u0440\u043e\u0437\u0434\u0456\u043b \"\u0414\u043e\u0434\u0430\u0442\u0438 \u0434\u043e \u043a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u044f?\"."
+            ],
+            "Allow customers to add an appointment to their own Google, Apple, Outlook, or Yahoo calendar.": [
+                ""
+            ],
+            "Custom label for the unselected service category, location and employee fields.": [
+                "\u0412\u043b\u0430\u0441\u043d\u0430 \u043d\u0430\u0437\u0432\u0430 \u043f\u043e\u043b\u044f \u0434\u043b\u044f \u043d\u0435\u0432\u0438\u0431\u0440\u0430\u043d\u043e\u0457 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u0457 \u043f\u043e\u0441\u043b\u0443\u0433, \u0440\u043e\u0437\u0442\u0430\u0448\u0443\u0432\u0430\u043d\u043d\u044f \u0442\u0430 \u043f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a\u0430."
+            ],
+            "These options only affect what you see on the front end.": [
+                "\u0426\u0456 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u0438 \u0432\u043f\u043b\u0438\u0432\u0430\u044e\u0442\u044c \u0442\u0456\u043b\u044c\u043a\u0438 \u043d\u0430 \u0442\u0435, \u0449\u043e \u0432\u0438 \u0431\u0430\u0447\u0438\u0442\u0435 \u043d\u0430 \u0437\u043e\u0432\u043d\u0456\u0448\u043d\u0456\u0439 \u0447\u0430\u0441\u0442\u0438\u043d\u0456 \u0441\u0430\u0439\u0442\u0443."
+            ],
+            "Left to pay": [
+                "\u0417\u0430\u043b\u0438\u0448\u0438\u043b\u043e\u0441\u044c \u0441\u043f\u043b\u0430\u0442\u0438\u0442\u0438"
+            ],
+            "Clients": [
+                "\u041a\u043b\u0456\u0454\u043d\u0442\u0438"
+            ],
+            "All day": [
+                "\u0423\u0432\u0435\u0441\u044c \u0434\u0435\u043d\u044c"
+            ],
+            "Remove": [
+                "\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438"
+            ],
+            "Zero price\u0004Free": [
+                "\u0412\u0456\u043b\u044c\u043d\u0435"
+            ],
+            "The number of columns in the timepicker.": [
+                "\u041a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u0442\u043e\u0432\u043f\u0446\u0456\u0432 \u0443 \u0432\u0438\u0431\u043e\u0440\u0456 \u0447\u0430\u0441\u0443."
+            ],
+            "Making a reservation...": [
+                "\u0417\u0434\u0456\u0439\u0441\u043d\u0435\u043d\u043d\u044f \u0431\u0440\u043e\u043d\u044e\u0432\u0430\u043d\u043d\u044f..."
+            ],
+            "Sun": [
+                "\u041d\u0434"
+            ],
+            "Mon": [
+                "\u041f\u043d"
+            ],
+            "Tue": [
+                "\u0412\u0442"
+            ],
+            "Wed": [
+                "\u0421\u0440"
+            ],
+            "Thu": [
+                "\u0427\u0442"
+            ],
+            "Fri": [
+                "\u041f\u0442"
+            ],
+            "Sat": [
+                "\u0421\u0431"
+            ],
+            "Sunday": [
+                "\u041d\u0435\u0434\u0456\u043b\u044f"
+            ],
+            "Monday": [
+                "\u041f\u043e\u043d\u0435\u0434\u0456\u043b\u043e\u043a"
+            ],
+            "Tuesday": [
+                "\u0412\u0456\u0432\u0442\u043e\u0440\u043e\u043a"
+            ],
+            "Wednesday": [
+                "\u0421\u0435\u0440\u0435\u0434\u0430"
+            ],
+            "Thursday": [
+                "\u0427\u0435\u0442\u0432\u0435\u0440"
+            ],
+            "Friday": [
+                "\u041f\u2019\u044f\u0442\u043d\u0438\u0446\u044f"
+            ],
+            "Saturday": [
+                "\u0421\u0443\u0431\u043e\u0442\u0430"
+            ],
+            "Jan": [
+                "\u0421\u0456\u0447"
+            ],
+            "Feb": [
+                "\u041b\u044e\u0442"
+            ],
+            "Mar": [
+                "\u0411\u0435\u0440"
+            ],
+            "Apr": [
+                "\u041a\u0432\u0456\u0442"
+            ],
+            "Month (short)\u0004May": [
+                "\u0422\u0440\u0430"
+            ],
+            "Jun": [
+                "\u0427\u0435\u0440"
+            ],
+            "Jul": [
+                "\u041b\u0438\u043f"
+            ],
+            "Aug": [
+                "\u0421\u0435\u0440"
+            ],
+            "Sep": [
+                "\u0412\u0435\u0440"
+            ],
+            "Oct": [
+                "\u0416\u043e\u0432"
+            ],
+            "Nov": [
+                "\u041b\u0438\u0441"
+            ],
+            "Dec": [
+                "\u0413\u0440\u0443"
+            ],
+            "January": [
+                "\u0421\u0456\u0447\u0435\u043d\u044c"
+            ],
+            "February": [
+                "\u041b\u044e\u0442\u0438\u0439"
+            ],
+            "March": [
+                "\u0411\u0435\u0440\u0435\u0437\u0435\u043d\u044c"
+            ],
+            "April": [
+                "\u041a\u0432\u0456\u0442\u0435\u043d\u044c"
+            ],
+            "Month\u0004May": [
+                "\u0422\u0440\u0430\u0432\u0435\u043d\u044c"
+            ],
+            "June": [
+                "\u0427\u0435\u0440\u0432\u0435\u043d\u044c"
+            ],
+            "July": [
+                "\u041b\u0438\u043f\u0435\u043d\u044c"
+            ],
+            "August": [
+                "\u0421\u0435\u0440\u043f\u0435\u043d\u044c"
+            ],
+            "September": [
+                "\u0412\u0435\u0440\u0435\u0441\u0435\u043d\u044c"
+            ],
+            "October": [
+                "\u0416\u043e\u0432\u0442\u0435\u043d\u044c"
+            ],
+            "November": [
+                "\u041b\u0438\u0441\u0442\u043e\u043f\u0430\u0434"
+            ],
+            "December": [
+                "\u0413\u0440\u0443\u0434\u0435\u043d\u044c"
+            ],
+            "To enable this option, you need to check the '%s' box.": [
+                "\u0429\u043e\u0431 \u0443\u0432\u0456\u043c\u043a\u043d\u0443\u0442\u0438 \u0446\u044e \u043e\u043f\u0446\u0456\u044e, \u0432\u0430\u043c \u043f\u043e\u0442\u0440\u0456\u0431\u043d\u043e \u0432\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u0438 \u043f\u0440\u0430\u043f\u043e\u0440\u0435\u0446\u044c \"%s\"."
+            ],
+            "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
+                ""
+            ],
+            "Colors": [
+                "\u041a\u043e\u043b\u044c\u043e\u0440\u0438"
+            ],
+            "You will be redirected to a secure page to complete the payment.": [
+                "\u0412\u0438 \u0431\u0443\u0434\u0435\u0442\u0435 \u043f\u0435\u0440\u0435\u043d\u0430\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0456 \u043d\u0430 \u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0443 \u0441\u0442\u043e\u0440\u0456\u043d\u043a\u0443 \u0434\u043b\u044f \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043d\u044f \u043e\u043f\u043b\u0430\u0442\u0438."
+            ],
+            "Subtotal": [
+                "\u041f\u0440\u043e\u043c\u0456\u0436\u043d\u0438\u0439 \u043f\u0456\u0434\u0441\u0443\u043c\u043e\u043a"
+            ],
+            "Coupon: %s": [
+                "\u041a\u0443\u043f\u043e\u043d: %s"
+            ],
+            "Total": [
+                "\u0417\u0430\u0433\u0430\u043b\u043e\u043c"
+            ],
+            "Coupon code applied successfully.": [
+                "\u041a\u0443\u043f\u043e\u043d \u0431\u0443\u043b\u043e \u0443\u0441\u043f\u0456\u0448\u043d\u043e \u0437\u0430\u0441\u0442\u043e\u0441\u043e\u0432\u0430\u043d\u043e."
+            ],
+            "Sorry, your booking is not eligible for this coupon.": [
+                "\u041d\u0430 \u0436\u0430\u043b\u044c, \u0432\u0430\u0448\u0435 \u0431\u0440\u043e\u043d\u044e\u0432\u0430\u043d\u043d\u044f \u043d\u0435 \u043f\u0456\u0434\u0445\u043e\u0434\u0438\u0442\u044c \u0434\u043b\u044f \u0446\u044c\u043e\u0433\u043e \u043a\u0443\u043f\u043e\u043d\u0430."
+            ],
+            "Coupon code is empty.": [
+                "\u041f\u0443\u0441\u0442\u0438\u0439 \u043a\u043e\u0434 \u043a\u0443\u043f\u043e\u043d\u0443."
+            ],
+            "Phone number is invalid.": [
+                "\u041d\u043e\u043c\u0435\u0440 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0443 \u043d\u0435\u0434\u0456\u0439\u0441\u043d\u0438\u0439."
+            ],
+            "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
+                "\u041d\u0430\u0434\u0430\u044e\u0447\u0438 \u0432\u0430\u0448 IBAN \u0442\u0430 \u043f\u0456\u0434\u0442\u0432\u0435\u0440\u0434\u0436\u0443\u044e\u0447\u0438 \u0446\u0435\u0439 \u043f\u043b\u0430\u0442\u0456\u0436, \u0432\u0438 \u0430\u0432\u0442\u043e\u0440\u0438\u0437\u0443\u0454\u0442\u0435 (A) %s \u0442\u0430 Stripe, \u043d\u0430\u0448\u043e\u0433\u043e \u043f\u0440\u043e\u0432\u0430\u0439\u0434\u0435\u0440\u0430 \u043e\u043d\u043b\u0430\u0439\u043d-\u043f\u043b\u0430\u0442\u0435\u0436\u0456\u0432, \u043d\u0430\u0434\u0456\u0441\u043b\u0430\u0442\u0438 \u0440\u043e\u0437\u043f\u043e\u0440\u044f\u0434\u0436\u0435\u043d\u043d\u044f \u0432\u0430\u0448\u043e\u043c\u0443 \u0431\u0430\u043d\u043a\u0443 \u0441\u043f\u0438\u0441\u0430\u0442\u0438 \u0437 \u0432\u0430\u0448\u043e\u0433\u043e \u0440\u0430\u0445\u0443\u043d\u043a\u0443 \u0456 (B) \u0432\u0430\u0448 \u0431\u0430\u043d\u043a \u0441\u043f\u0438\u0448\u0435 \u0437 \u0432\u0430\u0448\u043e\u0433\u043e \u0440\u0430\u0445\u0443\u043d\u043a\u0443 \u0443 \u0432\u0456\u0434\u043f\u043e\u0432\u0456\u0434\u043d\u043e\u0441\u0442\u0456 \u0434\u043e \u0446\u044c\u043e\u0433\u043e \u0440\u043e\u0437\u043f\u043e\u0440\u044f\u0434\u0436\u0435\u043d\u043d\u044f. \u0412\u0438 \u043c\u0430\u0454\u0442\u0435 \u043f\u0440\u0430\u0432\u043e \u043d\u0430 \u043f\u043e\u0432\u0435\u0440\u043d\u0435\u043d\u043d\u044f \u043a\u043e\u0448\u0442\u0456\u0432 \u0432\u0456\u0434 \u0432\u0430\u0448\u043e\u0433\u043e \u0431\u0430\u043d\u043a\u0443 \u0432\u0456\u0434\u043f\u043e\u0432\u0456\u0434\u043d\u043e \u0434\u043e \u043f\u0440\u0430\u0432\u0438\u043b \u0442\u0430 \u0443\u043c\u043e\u0432 \u0443\u0433\u043e\u0434\u0438 \u0437 \u0432\u0430\u0448\u0438\u043c \u0431\u0430\u043d\u043a\u043e\u043c. \u0417\u0430\u043f\u0438\u0442 \u043d\u0430 \u043f\u043e\u0432\u0435\u0440\u043d\u0435\u043d\u043d\u044f \u043c\u0430\u0454 \u0431\u0443\u0442\u0438 \u0437\u0440\u043e\u0431\u043b\u0435\u043d\u043e \u043f\u0440\u043e\u0442\u044f\u0433\u043e\u043c 8 \u0442\u0438\u0436\u043d\u0456\u0432 \u0432\u0456\u0434 \u0434\u0430\u0442\u0438 \u0441\u043f\u0438\u0441\u0430\u043d\u043d\u044f \u0437 \u0432\u0430\u0448\u043e\u0433\u043e \u0440\u0430\u0445\u0443\u043d\u043a\u0443."
+            ],
+            "Credit or debit card": [
+                "\u041a\u0440\u0435\u0434\u0438\u0442\u043d\u0430 \u0430\u0431\u043e \u0434\u0435\u0431\u0435\u0442\u043e\u0432\u0430 \u043a\u0430\u0440\u0442\u043a\u0430"
+            ],
+            "or": [
+                "\u0430\u0431\u043e"
+            ],
+            "Select iDEAL Bank": [
+                "\u041e\u0431\u0440\u0430\u0442\u0438 iDEAL Bank"
+            ],
+            "IBAN": [
+                "IBAN"
+            ],
+            "Payment methods": [
+                "\u0421\u043f\u043e\u0441\u043e\u0431\u0438 \u043e\u043f\u043b\u0430\u0442\u0438"
+            ],
+            "Card": [
+                "\u041a\u0430\u0440\u0442\u043a\u0430"
+            ],
+            "SEPA Direct Debit": [
+                "SEPA Direct Debit"
+            ],
+            "Bancontact": [
+                "Bancontact"
+            ],
+            "iDEAL": [
+                "iDEAL"
+            ],
+            "Giropay": [
+                "Giropay"
+            ],
+            "SOFORT": [
+                "SOFORT"
+            ],
+            "Deposit": [
+                "\u0417\u0430\u0432\u0434\u0430\u0442\u043e\u043a"
+            ],
+            "Paying now": [
+                "\u041e\u043f\u043b\u0430\u0442\u0438\u0442\u0438 \u0437\u0430\u0440\u0430\u0437"
+            ],
+            "Sorry, but we were unable to allocate time slots for the date you selected.": [
+                "\u0412\u0438\u0431\u0430\u0447\u0442\u0435, \u0430\u043b\u0435 \u043c\u0438 \u043d\u0435 \u0437\u043c\u043e\u0433\u043b\u0438 \u0432\u0438\u0434\u0456\u043b\u0438\u0442\u0438 \u0447\u0430\u0441 \u043d\u0430 \u0432\u0438\u0431\u0440\u0430\u043d\u0443 \u0432\u0430\u043c\u0438 \u0434\u0430\u0442\u0443."
+            ],
+            "Sorry, there are no services, employees or locations to book.": [
+                "\u041d\u0430 \u0436\u0430\u043b\u044c, \u043d\u0435\u043c\u0430\u0454 \u043f\u043e\u0441\u043b\u0443\u0433, \u043f\u0440\u0430\u0446\u0456\u0432\u043d\u0438\u043a\u0456\u0432 \u0447\u0438 \u043c\u0456\u0441\u0446\u0435\u0437\u043d\u0430\u0445\u043e\u0434\u0436\u0435\u043d\u044c \u0434\u043b\u044f \u0431\u0440\u043e\u043d\u044e\u0432\u0430\u043d\u043d\u044f."
+            ]
+        }
+    }
+}

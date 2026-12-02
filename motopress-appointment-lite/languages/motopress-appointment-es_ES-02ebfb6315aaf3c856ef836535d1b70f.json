@@ -1,0 +1,108 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/service-categories\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Configuraci\u00f3n"
+            ],
+            "Order": [
+                "Pida"
+            ],
+            "Show featured image.": [
+                "Mostrar imagen destacada."
+            ],
+            "Columns Count": [
+                "Recuento de columnas"
+            ],
+            "The number of columns in the grid.": [
+                "El n\u00famero de columnas de la cuadr\u00edcula."
+            ],
+            "Order By": [
+                "Ordenar por"
+            ],
+            "No order": [
+                "Sin ordenar"
+            ],
+            "Page order": [
+                "Orden de p\u00e1ginas"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Comma-separated slugs or IDs of categories that will be shown.": [
+                "Slugs o IDs separados por comas de las categor\u00edas que se mostrar\u00e1n."
+            ],
+            "Show Services Count?": [
+                "\u00bfMostrar la cantidad de Servicios?"
+            ],
+            "Show Description?": [
+                "\u00bfMostrar Descripci\u00f3n?"
+            ],
+            "Parent": [
+                "Categor\u00eda principal"
+            ],
+            "Parent term slug or ID to retrieve direct-child terms from.": [
+                "T\u00e9rmino principal o ID para recuperar los t\u00e9rminos secundarios directos."
+            ],
+            "Exclude Categories": [
+                "Excluir categor\u00edas"
+            ],
+            "Comma-separated slugs or IDs of categories that will not be shown.": [
+                "Slugs o ID separados por comas de las categor\u00edas que no se mostrar\u00e1n."
+            ],
+            "Hide Empty": [
+                "Ocultar Vac\u00edo"
+            ],
+            "Depth": [
+                "Profundidad"
+            ],
+            "Display depth of child categories.": [
+                "Mostrar la profundidad de las categor\u00edas secundarias."
+            ],
+            "Number": [
+                "N\u00famero"
+            ],
+            "Maximum number of categories to show.": [
+                "N\u00famero m\u00e1ximo de categor\u00edas a mostrar."
+            ],
+            "Term name": [
+                "Nombre del t\u00e9rmino"
+            ],
+            "Term slug": [
+                "T\u00e9rmino slug"
+            ],
+            "Term ID": [
+                "T\u00e9rmino ID"
+            ],
+            "Parent ID": [
+                "ID de categor\u00eda principal"
+            ],
+            "Number of associated objects": [
+                "N\u00famero de objetos asociados"
+            ],
+            "Keep the order of \"IDs\" parameter": [
+                "Mantener el orden del par\u00e1metro \"ID\""
+            ],
+            "Term order": [
+                "Orden de plazos"
+            ],
+            "Hide terms not assigned to any posts.": [
+                "Ocultar t\u00e9rminos no asignados a ning\u00fan mensaje."
+            ]
+        }
+    }
+}

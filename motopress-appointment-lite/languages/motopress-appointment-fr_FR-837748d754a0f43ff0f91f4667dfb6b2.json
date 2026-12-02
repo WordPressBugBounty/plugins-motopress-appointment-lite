@@ -1,0 +1,102 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/employees-list\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Settings": [
+                "R\u00e9glages"
+            ],
+            "Employees": [
+                "Employ\u00e9s"
+            ],
+            "Order": [
+                "commande"
+            ],
+            "Show featured image.": [
+                "Afficher l'image de couverture."
+            ],
+            "Show post title.": [
+                "Afficher le titre du message."
+            ],
+            "Show post excerpt.": [
+                "Afficher l'extrait du message."
+            ],
+            "Show contact information.": [
+                "Afficher les informations de contact."
+            ],
+            "Show social networks.": [
+                "Afficher les r\u00e9seaux sociaux."
+            ],
+            "Show additional information.": [
+                "Afficher des informations suppl\u00e9mentaires."
+            ],
+            "Comma-separated slugs or IDs of employees that will be shown.": [
+                "Slugs s\u00e9par\u00e9s par des virgules ou identifiants des employ\u00e9s qui seront affich\u00e9s."
+            ],
+            "Locations": [
+                "Emplacements"
+            ],
+            "Comma-separated slugs or IDs of locations.": [
+                "Slugs s\u00e9par\u00e9s par des virgules ou identifiants d'emplacements."
+            ],
+            "Posts Per Page": [
+                "Messages par page"
+            ],
+            "Columns Count": [
+                "Nombre de colonnes"
+            ],
+            "The number of columns in the grid.": [
+                "Le nombre de colonnes dans la grille."
+            ],
+            "Order By": [
+                "commander par"
+            ],
+            "No order": [
+                "pas de commande"
+            ],
+            "Post ID": [
+                "Num\u00e9ro de poste"
+            ],
+            "Post author": [
+                "Auteur du message"
+            ],
+            "Post title": [
+                "Titre de l'article"
+            ],
+            "Post name (post slug)": [
+                "Nom du message (poste slug)"
+            ],
+            "Post date": [
+                "Date de publication"
+            ],
+            "Last modified date": [
+                "Date de la derni\u00e8re modification"
+            ],
+            "Random order": [
+                "Ordre al\u00e9atoire"
+            ],
+            "Relevance": [
+                "Pertinence"
+            ],
+            "Page order": [
+                "Ordre de la page"
+            ],
+            "Page order and post title": [
+                "Ordre des pages et titre du message"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ]
+        }
+    }
+}

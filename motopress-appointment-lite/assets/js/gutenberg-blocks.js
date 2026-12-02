@@ -941,7 +941,6 @@
 	  if (typeof date$1 == 'string') {
 	    return date$1; // Already stringified
 	  }
-
 	  if (dateFormat == 'internal') {
 	    return mpa_format_date(date$1, 'Y-m-d');
 	  } else if (dateFormat == 'public') {
@@ -1229,7 +1228,6 @@
 	        return false; // Stop the cycle
 	      }
 	    });
-
 	    return isApplicable;
 	  }
 
@@ -5263,12 +5261,10 @@
 	    if (this.steps.isEmpty()) {
 	      return; // Nowhere to go
 	    }
-
 	    let nextStepId = !this.currentStep ? this.steps.firstKey() : this.steps.findNextKey(this.currentStepId);
 	    if (nextStepId === this.currentStepId) {
 	      return; // Nowhere to go, already at the last step
 	    }
-
 	    this.switchStep(nextStepId);
 	    this.skipNextHiddenSteps();
 	  }
@@ -5291,12 +5287,10 @@
 	    if (this.steps.isEmpty()) {
 	      return; // Nowhere to go
 	    }
-
 	    let previousStepId = !this.currentStep ? '' : this.steps.findPreviousKey(this.currentStepId);
 	    if (!previousStepId || previousStepId === this.currentStepId) {
 	      return; // Nowhere to go, already at the beginning
 	    }
-
 	    this.switchStep(previousStepId);
 	    this.skipPreviousHiddenSteps();
 	  }
@@ -5381,7 +5375,6 @@
 	    if (newStep == null) {
 	      return; // Step not found
 	    }
-
 	    if (this.isFirstVisibleStepId(newStepId)) {
 	      newStep.hideButtonBack();
 	    }
@@ -9970,7 +9963,6 @@
 	        // AbstractStep may cancel submission
 	        );
 	      }
-
 	      return result;
 	    }
 	  }
@@ -10016,11 +10008,15 @@
 
 	  // Create instance
 	  let instance = null;
+	  let realElement = null;
 	  if (element instanceof jQuery) {
-	    instance = flatpickr(element[0], args);
+	    realElement = element[0];
 	  } else {
-	    instance = flatpickr(element, args);
+	    realElement = element;
 	  }
+	  const win = realElement.ownerDocument.defaultView;
+	  const localFlatpickr = win.flatpickr || flatpickr;
+	  instance = localFlatpickr(realElement, args);
 	  return instance;
 	}
 
@@ -10750,7 +10746,6 @@
 	    if (this.$categoriesSelect.length == 0) {
 	      return; // The select is disabled by parameter show_*
 	    }
-
 	    this.updateCategorySchema();
 	    let value = this.$categoriesSelect.val();
 	    let isHiddenSelect = this.isHiddenElementByProp(this.$categoriesSelect);
@@ -10773,7 +10768,6 @@
 	    if (this.$servicesSelect.length == 0) {
 	      return; // The select is disabled by parameter show_*
 	    }
-
 	    this.updateServiceSchema();
 	    let value = this.$servicesSelect.val();
 	    let isHiddenSelect = this.isHiddenElementByProp(this.$servicesSelect);
@@ -10796,7 +10790,6 @@
 	    if (this.$employeesSelect.length == 0) {
 	      return; // The select is disabled by parameter show_*
 	    }
-
 	    this.updateEmployeeSchema();
 	    let value = this.$employeesSelect.val();
 	    let isHiddenSelect = this.isHiddenElementByProp(this.$employeesSelect);
@@ -10819,7 +10812,6 @@
 	    if (this.$locationsSelect.length == 0) {
 	      return; // The select is disabled by parameter show_*
 	    }
-
 	    this.updateLocationSchema();
 	    let value = this.$locationsSelect.val();
 	    let isHiddenSelect = this.isHiddenElementByProp(this.$locationsSelect);
@@ -11040,7 +11032,6 @@
 	    } else {
 	      allowedSlugs = null; // show all
 	    }
-
 	    const flattened = mpa_flatten_service_category_tree(categoryTree, orderedIndexes, allowedSlugs);
 	    const selected = this.category || '';
 	    update_select_options(this.$categoriesSelect, {

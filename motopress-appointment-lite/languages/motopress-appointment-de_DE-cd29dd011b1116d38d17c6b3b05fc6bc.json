@@ -1,0 +1,24 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/employee-content\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "de_DE",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Einstellungen"
+            ],
+            "ID": [
+                "ID"
+            ],
+            "Post ID of an employee to display content from. Note: this parameter automatically uses the current post ID when a shortcode is inside the employee's post and is required otherwise.": [
+                "ID eines Mitarbeiters, von dem Inhalte angezeigt werden sollen, darstelken. Hinweis: Dieser Parameter verwendet automatisch die aktuelle Beitrags-ID, wenn sich ein Shortcode innerhalb des Beitrags des Mitarbeiters befindet und anderweitig erforderlich ist."
+            ]
+        }
+    }
+}

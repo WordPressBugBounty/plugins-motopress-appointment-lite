@@ -1,0 +1,120 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/services-list\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Configuraci\u00f3n"
+            ],
+            "Services": [
+                "Servicios"
+            ],
+            "Employees": [
+                "Empleados"
+            ],
+            "Price": [
+                "Precio"
+            ],
+            "Order": [
+                "Pida"
+            ],
+            "Comma-separated slugs or IDs of tags that will be shown.": [
+                "Slugs o ID separados por comas de las etiquetas que se mostrar\u00e1n."
+            ],
+            "Show featured image.": [
+                "Mostrar imagen destacada."
+            ],
+            "Show post title.": [
+                "Mostrar el t\u00edtulo del mensaje."
+            ],
+            "Show post excerpt.": [
+                "Mostrar el extracto del mensaje."
+            ],
+            "Posts Per Page": [
+                "Mensajes por p\u00e1gina"
+            ],
+            "Columns Count": [
+                "Recuento de columnas"
+            ],
+            "The number of columns in the grid.": [
+                "El n\u00famero de columnas de la cuadr\u00edcula."
+            ],
+            "Order By": [
+                "Ordenar por"
+            ],
+            "No order": [
+                "Sin ordenar"
+            ],
+            "Post ID": [
+                "ID del mensaje"
+            ],
+            "Post author": [
+                "Autor del mensaje"
+            ],
+            "Post title": [
+                "T\u00edtulo de entrada"
+            ],
+            "Post name (post slug)": [
+                "Nombre del mensaje (post slug)"
+            ],
+            "Post date": [
+                "Fecha de publicaci\u00f3n"
+            ],
+            "Last modified date": [
+                "Fecha de la \u00faltima modificaci\u00f3n"
+            ],
+            "Random order": [
+                "Orden aleatorio"
+            ],
+            "Relevance": [
+                "Relevancia"
+            ],
+            "Page order": [
+                "Orden de p\u00e1ginas"
+            ],
+            "Page order and post title": [
+                "Orden de las p\u00e1ginas y t\u00edtulo de los mensajes"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Comma-separated slugs or IDs of categories that will be shown.": [
+                "Slugs o IDs separados por comas de las categor\u00edas que se mostrar\u00e1n."
+            ],
+            "Show service price.": [
+                "Mostrar el precio del servicio."
+            ],
+            "Show service duration.": [
+                "Mostrar la duraci\u00f3n del servicio."
+            ],
+            "Show service capacity.": [
+                "Mostrar la capacidad de servicio."
+            ],
+            "Show service employees.": [
+                "Mostrar a los empleados del servicio."
+            ],
+            "Comma-separated slugs or IDs of services that will be shown.": [
+                "Slugs o ID separados por comas de los servicios que se mostrar\u00e1n."
+            ],
+            "Comma-separated slugs or IDs of employees that perform these services.": [
+                "Slugs o ID separadas por comas de los empleados que realizan estos servicios."
+            ],
+            "Tags": [
+                "Etiquetas"
+            ]
+        }
+    }
+}

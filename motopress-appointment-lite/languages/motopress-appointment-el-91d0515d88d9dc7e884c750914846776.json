@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2025-12-05 14:10",
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "assets\/js\/gutenberg-blocks.js",
     "domain": "messages",
@@ -388,21 +388,6 @@
             "Zero price\u0004Free": [
                 "\u0394\u03c9\u03c1\u03b5\u03ac\u03bd"
             ],
-            "Bancontact": [
-                ""
-            ],
-            "iDEAL": [
-                ""
-            ],
-            "Giropay": [
-                ""
-            ],
-            "SEPA Direct Debit": [
-                ""
-            ],
-            "SOFORT": [
-                ""
-            ],
             "The number of columns in the timepicker.": [
                 "\u039f \u03b1\u03c1\u03b9\u03b8\u03bc\u03cc\u03c2 \u03c4\u03c9\u03bd \u03c3\u03c4\u03b7\u03bb\u03ce\u03bd \u03c3\u03c4\u03bf\u03bd \u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ad\u03b1 \u03c7\u03c1\u03cc\u03bd\u03bf\u03c5."
             ],
@@ -523,7 +508,13 @@
             "December": [
                 ""
             ],
-            "Phone number is invalid.": [
+            "To enable this option, you need to check the '%s' box.": [
+                ""
+            ],
+            "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
+                ""
+            ],
+            "Colors": [
                 ""
             ],
             "You will be redirected to a secure page to complete the payment.": [
@@ -538,19 +529,16 @@
             "Total": [
                 "\u03a3\u03cd\u03bd\u03bf\u03bb\u03bf"
             ],
-            "Deposit": [
-                "\u039a\u03b1\u03c4\u03ac\u03b8\u03b5\u03c3\u03b7"
+            "Coupon code applied successfully.": [
+                ""
             ],
-            "Paying now": [
+            "Sorry, your booking is not eligible for this coupon.": [
                 ""
             ],
             "Coupon code is empty.": [
                 ""
             ],
-            "Coupon code applied successfully.": [
-                ""
-            ],
-            "Sorry, your booking is not eligible for this coupon.": [
+            "Phone number is invalid.": [
                 ""
             ],
             "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
@@ -574,19 +562,31 @@
             "Card": [
                 ""
             ],
+            "SEPA Direct Debit": [
+                ""
+            ],
+            "Bancontact": [
+                ""
+            ],
+            "iDEAL": [
+                ""
+            ],
+            "Giropay": [
+                ""
+            ],
+            "SOFORT": [
+                ""
+            ],
+            "Deposit": [
+                "\u039a\u03b1\u03c4\u03ac\u03b8\u03b5\u03c3\u03b7"
+            ],
+            "Paying now": [
+                ""
+            ],
             "Sorry, but we were unable to allocate time slots for the date you selected.": [
                 ""
             ],
             "Sorry, there are no services, employees or locations to book.": [
-                ""
-            ],
-            "To enable this option, you need to check the '%s' box.": [
-                ""
-            ],
-            "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
-                ""
-            ],
-            "Colors": [
                 ""
             ],
             "appointment": [

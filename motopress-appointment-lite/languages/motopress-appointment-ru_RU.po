@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2025-02-18T07:23:43+00:00\n"
-"PO-Revision-Date: 2025-02-25 13:09\n"
+"PO-Revision-Date: 2026-11-26T09:32:14+00:00\n"
 "Language: ru_RU\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: motopress-appointment\n"
@@ -19,34 +19,34 @@ msgstr ""
 "X-Crowdin-File: motopress-appointment.pot\n"
 "X-Crowdin-File-ID: 46\n"
 
-#: includes/functions/plugin.php:106
-#: includes/Plugin.php:507
-msgid "Appointment Booking"
+#. Plugin Name of the plugin
+#: motopress-appointment.php:3
+msgid "Appointment Booking Lite"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: motopress-appointment.php
+#: motopress-appointment.php:4
 msgid "https://motopress.com/products/appointment-booking/"
 msgstr ""
 
 #. Description of the plugin
-#: motopress-appointment.php
+#: motopress-appointment.php:5
 msgid "MotoPress Appointment Booking makes it easy for time and service-based businesses to accept bookings and appointments online."
 msgstr ""
 
 #. Author of the plugin
-#: motopress-appointment.php
+#: motopress-appointment.php:9
 msgid "MotoPress"
 msgstr ""
 
 #. Author URI of the plugin
-#: motopress-appointment.php
+#: motopress-appointment.php:10
 msgid "https://motopress.com/"
 msgstr ""
 
 #: includes/admin-pages/custom/AnalyticsPage.php:28
 #: includes/admin-pages/custom/AnalyticsPage.php:32
-#: assets/js/analytics-page.js:46612
+#: assets/js/analytics-page.js:46694
 msgid "Analytics"
 msgstr ""
 
@@ -57,7 +57,7 @@ msgstr ""
 
 #: includes/admin-pages/custom/CalendarPage.php:31
 #: includes/admin-pages/custom/CalendarPage.php:38
-#: assets/js/calendar-page.js:45526
+#: assets/js/calendar-page.js:45603
 msgid "Calendar"
 msgstr "Календарь"
 
@@ -201,21 +201,143 @@ msgstr "Сохранить изменения"
 #: includes/elementor/widgets/ServicesListWidget.php:35
 #: includes/metaboxes/notification/NotificationSettingsMetabox.php:26
 #: templates/private/pages/wizard.php:12
-#: assets/js/gutenberg-blocks.js:3245
-#: assets/js/gutenberg-blocks.js:11517
-#: assets/js/gutenberg-blocks.js:11812
-#: assets/js/gutenberg-blocks.js:12098
-#: assets/js/gutenberg-blocks.js:12416
-#: assets/js/gutenberg-blocks.js:12697
-#: assets/js/gutenberg-blocks.js:12820
-#: assets/js/gutenberg-blocks.js:12943
-#: assets/js/gutenberg-blocks.js:13066
-#: assets/js/gutenberg-blocks.js:13189
-#: assets/js/gutenberg-blocks.js:13312
-#: assets/js/gutenberg-blocks.js:13435
-#: assets/js/gutenberg-blocks.js:13558
+#: assets/blocks/appointment-form/index.js:3
+#: assets/blocks/employee-additional-information/index.js:1
+#: assets/blocks/employee-contacts/index.js:1
+#: assets/blocks/employee-content/index.js:1
+#: assets/blocks/employee-image/index.js:1
+#: assets/blocks/employee-schedule/index.js:1
+#: assets/blocks/employee-services-list/index.js:1
+#: assets/blocks/employee-social-networks/index.js:1
+#: assets/blocks/employee-title/index.js:1
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:3243
+#: assets/js/gutenberg-blocks.js:11508
+#: assets/js/gutenberg-blocks.js:11803
+#: assets/js/gutenberg-blocks.js:12089
+#: assets/js/gutenberg-blocks.js:12407
+#: assets/js/gutenberg-blocks.js:12688
+#: assets/js/gutenberg-blocks.js:12811
+#: assets/js/gutenberg-blocks.js:12934
+#: assets/js/gutenberg-blocks.js:13057
+#: assets/js/gutenberg-blocks.js:13180
+#: assets/js/gutenberg-blocks.js:13303
+#: assets/js/gutenberg-blocks.js:13426
+#: assets/js/gutenberg-blocks.js:13549
 msgid "Settings"
 msgstr "Настройки"
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:16
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:25
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:94
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:183
+msgid "Go Premium"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:85
+msgid "Upgrade to Appointment Booking Premium"
+msgstr ""
+
+#. translators: %1$s - <a ... link to demo website>, %2$s - </a>, %3$s - <strong>, %4$s - </strong>
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:103
+#, php-format
+msgid "Want to see and test the PRO features first-hand on the backend? %3$s %1$s Start a free trial %2$s with the PRO plugin version. %4$s"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:116
+msgid "Take full advantage of Appointment Booking with the premium plugin version. Compare the features:"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:123
+msgid "Lite Version"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:124
+msgid "Pro Version"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:130
+msgid "Technical support"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:131
+msgid "Priority support via live chat, email, and ticket system."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:133
+msgid "FAQ"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:134
+msgid "Email, tickets system (we even login to your WordPress to help)"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:138
+msgid "Built-in payment gateways"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:139
+msgid "Already integrated payment gateways for secure online payments and bookings."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:141
+#: includes/payments/gateways/CashPaymentGateway.php:23
+#: includes/payments/gateways/CashPaymentGateway.php:27
+#: includes/plugin/patches/PluginPatch_1_17_0.php:22
+msgid "Pay on-site"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:142
+msgid "Direct Bank Transfer, Stripe, Apple Pay, Google Pay, PayPal, more on the way"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:146
+msgid "Extendable with Appointment Booking addons"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:147
+msgid "The facility to connect any extra free or premium Appointment Booking extension."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:154
+msgid "Bookings synchronization to Google Calendar"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:155
+msgid "Sync website bookings to employee's Google Calendar for automatic schedule updates and notifications."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:162
+msgid "Adding bookings manually by site admins"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:163
+msgid "Register new customers manually via the site admin dashboard."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:170
+msgid "Reminders and notifications"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:171
+msgid "Send automated reminders and other notifications before and after the appointment."
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:173
+msgid "Admin, Employee and Custom Email Addresses"
+msgstr ""
+
+#: includes/admin-pages/custom/UpgradeToPremiumPage.php:174
+msgid "Customer, Admin, Employee and Custom Email Addresses"
+msgstr ""
+
+#: includes/admin-pages/custom/WizardPage.php:69
+#: includes/admin-pages/custom/WizardPage.php:76
+msgid "Wizard"
+msgstr ""
 
 #: includes/admin-pages/edit/EditCouponPage.php:28
 #: includes/crons/ExportBookingsCron.php:363
@@ -252,40 +374,43 @@ msgstr "Экспорт"
 msgid "Cancel Export"
 msgstr ""
 
-#: includes/admin-pages/manage/ManageBookingsPage.php:603
-#: includes/admin-pages/manage/ManageNotificationsPage.php:156
-#: includes/admin-pages/manage/ManagePaymentsPage.php:72
-#: includes/fields/complex/LicenseSettingsField.php:79
-#: templates/private/fields/payment-details.php:28
-#: templates/shortcodes/customer-account/bookings.php:18
-#: templates/shortcodes/customer-account/bookings.php:41
-msgid "Status"
-msgstr "Статус"
-
-#: includes/admin-pages/manage/ManageBookingsPage.php:604
-#: includes/admin-pages/manage/ManageNotificationsPage.php:214
-#: includes/list-tables/emails/CustomerEmailsListTable.php:32
-#: includes/metaboxes/notification/NotificationSettingsMetabox.php:86
-#: templates/private/pages/customer-edit.php:20
-#: assets/js/calendar-page.js:38110
-msgid "Customer"
-msgstr "Клиент"
-
-#: includes/admin-pages/manage/ManageBookingsPage.php:602
-#: includes/admin-pages/manage/ManageServicesPage.php:23
-#: includes/divi/modules/ServicesListModule.php:159
-#: includes/elementor/widgets/ServicesListWidget.php:193
-#: includes/functions/entity.php:399
-#: includes/metaboxes/service/ServiceSettingsMetabox.php:48
-#: includes/metaboxes/shortcode/ServicesListMetabox.php:51
-#: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:53
-#: templates/private/fields/service-variations-field.php:36
-#: templates/service/price.php:19
-#: templates/shortcodes/booking/step-admin-cart.php:36
-#: templates/shortcodes/booking/step-cart.php:64
-#: assets/js/gutenberg-blocks.js:12570
-msgid "Price"
-msgstr "Цена"
+#: includes/admin-pages/manage/ManageBookingsPage.php:597
+#: includes/admin-pages/manage/ManagePaymentsPage.php:71
+#: includes/crons/ExportBookingsCron.php:347
+#: includes/divi/modules/EmployeeAdditionalInfoModule.php:27
+#: includes/divi/modules/EmployeeContactsModule.php:27
+#: includes/divi/modules/EmployeeContentModule.php:27
+#: includes/divi/modules/EmployeeImageModule.php:27
+#: includes/divi/modules/EmployeeScheduleModule.php:27
+#: includes/divi/modules/EmployeeServicesListModule.php:27
+#: includes/divi/modules/EmployeeSocialNetworksModule.php:27
+#: includes/divi/modules/EmployeeTitleModule.php:27
+#: includes/elementor/widgets/EmployeeAdditionalInfoWidget.php:43
+#: includes/elementor/widgets/EmployeeContactsWidget.php:43
+#: includes/elementor/widgets/EmployeeContentWidget.php:43
+#: includes/elementor/widgets/EmployeeImageWidget.php:43
+#: includes/elementor/widgets/EmployeeScheduleWidget.php:43
+#: includes/elementor/widgets/EmployeeServicesListWidget.php:43
+#: includes/elementor/widgets/EmployeeSocialNetworksWidget.php:44
+#: includes/elementor/widgets/EmployeeTitleWidget.php:44
+#: assets/blocks/employee-additional-information/index.js:1
+#: assets/blocks/employee-contacts/index.js:1
+#: assets/blocks/employee-content/index.js:1
+#: assets/blocks/employee-image/index.js:1
+#: assets/blocks/employee-schedule/index.js:1
+#: assets/blocks/employee-services-list/index.js:1
+#: assets/blocks/employee-social-networks/index.js:1
+#: assets/blocks/employee-title/index.js:1
+#: assets/js/gutenberg-blocks.js:12691
+#: assets/js/gutenberg-blocks.js:12814
+#: assets/js/gutenberg-blocks.js:12937
+#: assets/js/gutenberg-blocks.js:13060
+#: assets/js/gutenberg-blocks.js:13183
+#: assets/js/gutenberg-blocks.js:13306
+#: assets/js/gutenberg-blocks.js:13429
+#: assets/js/gutenberg-blocks.js:13552
+msgid "ID"
+msgstr "ID"
 
 #: includes/admin-pages/manage/ManageBookingsPage.php:598
 #: includes/admin-pages/manage/ManageEmployeesPage.php:149
@@ -295,9 +420,10 @@ msgstr "Цена"
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:60
 #: includes/post-types/ServicePostType.php:79
 #: includes/post-types/ServicePostType.php:117
-#: assets/js/analytics-page.js:33395
-#: assets/js/calendar-page.js:45372
-#: assets/js/gutenberg-blocks.js:12475
+#: assets/blocks/services-list/index.js:1
+#: assets/js/analytics-page.js:33477
+#: assets/js/calendar-page.js:45449
+#: assets/js/gutenberg-blocks.js:12466
 msgid "Services"
 msgstr "Услуги"
 
@@ -320,13 +446,30 @@ msgstr "Услуги"
 #: templates/private/pages/wizard.php:11
 #: templates/shortcodes/booking/step-admin-cart.php:33
 #: templates/shortcodes/booking/step-service-form.php:102
-#: assets/js/calendar-page.js:38161
-#: assets/js/edit-post.js:9016
-#: assets/js/gutenberg-blocks.js:3256
-#: assets/js/gutenberg-blocks.js:3303
-#: assets/js/widgets-manage-page.js:2976
+#: assets/blocks/appointment-form/index.js:3
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/calendar-page.js:38155
+#: assets/js/edit-post.js:9008
+#: assets/js/gutenberg-blocks.js:3254
+#: assets/js/gutenberg-blocks.js:3301
+#: assets/js/widgets-manage-page.js:2974
 msgid "Service"
 msgstr "Услуга"
+
+#: includes/admin-pages/manage/ManageBookingsPage.php:599
+#: includes/crons/ExportBookingsCron.php:357
+#: templates/shortcodes/booking/step-admin-cart.php:37
+#: templates/shortcodes/template-parts/booking-details.php:99
+#: templates/shortcodes/template-parts/booking-details.php:133
+#: assets/js/calendar-page.js:38145
+msgid "Date"
+msgstr "Дата"
+
+#: includes/admin-pages/manage/ManageBookingsPage.php:600
+#: includes/crons/ExportBookingsCron.php:358
+#: templates/shortcodes/booking/step-admin-cart.php:38
+msgid "Time"
+msgstr "Время"
 
 #: includes/admin-pages/manage/ManageBookingsPage.php:601
 #: includes/divi/modules/EmployeesListModule.php:87
@@ -339,10 +482,12 @@ msgstr "Услуга"
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:66
 #: includes/post-types/EmployeePostType.php:23
 #: includes/post-types/EmployeePostType.php:52
-#: assets/js/analytics-page.js:33433
-#: assets/js/calendar-page.js:45410
-#: assets/js/gutenberg-blocks.js:11568
-#: assets/js/gutenberg-blocks.js:12484
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/analytics-page.js:33515
+#: assets/js/calendar-page.js:45487
+#: assets/js/gutenberg-blocks.js:11559
+#: assets/js/gutenberg-blocks.js:12475
 msgid "Employees"
 msgstr ""
 
@@ -370,17 +515,48 @@ msgstr ""
 #: templates/shortcodes/booking/step-admin-cart.php:34
 #: templates/shortcodes/booking/step-cart.php:55
 #: templates/shortcodes/booking/step-service-form.php:167
-#: assets/js/calendar-page.js:38170
-#: assets/js/gutenberg-blocks.js:3323
-#: assets/js/gutenberg-blocks.js:3367
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/calendar-page.js:38164
+#: assets/js/gutenberg-blocks.js:3321
+#: assets/js/gutenberg-blocks.js:3365
 msgid "Employee"
 msgstr ""
 
-#: includes/admin-pages/manage/ManageBookingsPage.php:600
-#: includes/crons/ExportBookingsCron.php:358
-#: templates/shortcodes/booking/step-admin-cart.php:38
-msgid "Time"
-msgstr "Время"
+#: includes/admin-pages/manage/ManageBookingsPage.php:602
+#: includes/admin-pages/manage/ManageServicesPage.php:23
+#: includes/divi/modules/ServicesListModule.php:159
+#: includes/elementor/widgets/ServicesListWidget.php:193
+#: includes/functions/entity.php:399
+#: includes/metaboxes/service/ServiceSettingsMetabox.php:48
+#: includes/metaboxes/shortcode/ServicesListMetabox.php:51
+#: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:53
+#: templates/private/fields/service-variations-field.php:36
+#: templates/service/price.php:19
+#: templates/shortcodes/booking/step-admin-cart.php:36
+#: templates/shortcodes/booking/step-cart.php:64
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12561
+msgid "Price"
+msgstr "Цена"
+
+#: includes/admin-pages/manage/ManageBookingsPage.php:603
+#: includes/admin-pages/manage/ManageNotificationsPage.php:156
+#: includes/admin-pages/manage/ManagePaymentsPage.php:72
+#: includes/fields/complex/LicenseSettingsField.php:79
+#: templates/private/fields/payment-details.php:28
+#: templates/shortcodes/customer-account/bookings.php:18
+#: templates/shortcodes/customer-account/bookings.php:41
+msgid "Status"
+msgstr "Статус"
+
+#: includes/admin-pages/manage/ManageBookingsPage.php:604
+#: includes/admin-pages/manage/ManageNotificationsPage.php:214
+#: includes/list-tables/emails/CustomerEmailsListTable.php:32
+#: includes/metaboxes/notification/NotificationSettingsMetabox.php:86
+#: templates/private/pages/customer-edit.php:20
+#: assets/js/calendar-page.js:38104
+msgid "Customer"
+msgstr "Клиент"
 
 #. Translators: %s: Paid amount.
 #: includes/admin-pages/manage/ManageBookingsPage.php:703
@@ -412,6 +588,33 @@ msgstr ""
 #: includes/admin-pages/manage/ManageEmployeesPage.php:148
 msgid "Contacts"
 msgstr ""
+
+#: includes/admin-pages/manage/ManageEmployeesPage.php:150
+#: includes/admin-pages/manage/ManageLocationsPage.php:24
+#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:94
+#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:111
+#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:134
+#: includes/admin-pages/manage/ManageServicesPage.php:25
+#: includes/divi/modules/EmployeesListModule.php:141
+#: includes/divi/modules/LocationsListModule.php:111
+#: includes/divi/modules/ServiceCategoriesModule.php:138
+#: includes/divi/modules/ServicesListModule.php:164
+#: includes/elementor/widgets/EmployeesListWidget.php:172
+#: includes/elementor/widgets/LocationsListWidget.php:142
+#: includes/elementor/widgets/ServiceCategoriesWidget.php:174
+#: includes/elementor/widgets/ServicesListWidget.php:202
+#: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:67
+#: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:62
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11636
+#: assets/js/gutenberg-blocks.js:11907
+#: assets/js/gutenberg-blocks.js:12216
+#: assets/js/gutenberg-blocks.js:12564
+msgid "Order"
+msgstr "Порядок"
 
 #: includes/admin-pages/manage/ManageNotificationsPage.php:78
 msgid "Last execution — just now. Sending notifications..."
@@ -509,13 +712,13 @@ msgstr "Сумма"
 #: templates/shortcodes/customer-account/bookings.php:17
 #: templates/shortcodes/customer-account/bookings.php:35
 #: templates/shortcodes/template-parts/booking-details.php:95
-#: assets/js/calendar-page.js:38095
+#: assets/js/calendar-page.js:38089
 msgid "Booking"
 msgstr "Бронирование"
 
 #: includes/admin-pages/manage/ManagePaymentsPage.php:75
 #: includes/metaboxes/payment/PaymentDetailsMetabox.php:89
-#: assets/js/analytics-page.js:46478
+#: assets/js/analytics-page.js:46560
 msgid "Payment Gateway"
 msgstr ""
 
@@ -551,9 +754,10 @@ msgstr "ID транзакции"
 #: templates/shortcodes/booking/step-admin-cart.php:35
 #: templates/shortcodes/booking/step-cart.php:39
 #: templates/shortcodes/booking/step-service-form.php:134
-#: assets/js/calendar-page.js:38179
-#: assets/js/gutenberg-blocks.js:3313
-#: assets/js/gutenberg-blocks.js:3359
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/calendar-page.js:38173
+#: assets/js/gutenberg-blocks.js:3311
+#: assets/js/gutenberg-blocks.js:3357
 msgid "Location"
 msgstr "Место"
 
@@ -616,7 +820,7 @@ msgstr ""
 #: includes/crons/ExportBookingsCron.php:367
 #: includes/post-types/PaymentPostType.php:80
 #: includes/post-types/PaymentPostType.php:109
-#: assets/js/analytics-page.js:46662
+#: assets/js/analytics-page.js:46744
 msgid "Payments"
 msgstr "Платежи"
 
@@ -780,9 +984,10 @@ msgstr ""
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:68
 #: includes/shortcodes/AppointmentFormShortcode.php:94
 #: includes/widgets/AppointmentFormWidget.php:201
-#: assets/js/edit-post.js:9066
-#: assets/js/gutenberg-blocks.js:3333
-#: assets/js/widgets-manage-page.js:3069
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/edit-post.js:9058
+#: assets/js/gutenberg-blocks.js:3331
+#: assets/js/widgets-manage-page.js:3067
 msgid "— Select —"
 msgstr "— Выбрать —"
 
@@ -1001,14 +1206,16 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:326
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:23
 #: includes/widgets/AppointmentFormWidget.php:272
-#: assets/js/gutenberg-blocks.js:3431
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3429
 msgid "Form Width"
 msgstr ""
 
 #: includes/bundles/SettingsBundle.php:549
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:24
 #: includes/widgets/AppointmentFormWidget.php:273
-#: assets/js/gutenberg-blocks.js:3432
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3430
 msgid "Example: 100%"
 msgstr ""
 
@@ -1017,7 +1224,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:346
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:28
 #: includes/widgets/AppointmentFormWidget.php:277
-#: assets/js/gutenberg-blocks.js:3404
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3402
 msgid "Primary Text Color"
 msgstr ""
 
@@ -1026,7 +1234,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:357
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:33
 #: includes/widgets/AppointmentFormWidget.php:282
-#: assets/js/gutenberg-blocks.js:3412
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3410
 msgid "Primary Background Color"
 msgstr ""
 
@@ -1035,7 +1244,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:368
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:38
 #: includes/widgets/AppointmentFormWidget.php:287
-#: assets/js/gutenberg-blocks.js:3420
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3418
 msgid "Secondary Text Color"
 msgstr ""
 
@@ -1044,7 +1254,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:379
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:43
 #: includes/widgets/AppointmentFormWidget.php:292
-#: assets/js/gutenberg-blocks.js:3428
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3426
 msgid "Secondary Background Color"
 msgstr ""
 
@@ -1053,50 +1264,22 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:390
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:48
 #: includes/widgets/AppointmentFormWidget.php:297
-#: assets/js/gutenberg-blocks.js:3440
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3438
 msgid "Buttons Padding"
 msgstr ""
 
 #: includes/bundles/SettingsBundle.php:574
 #: includes/metaboxes/shortcode/AppointmentFormStylesMetabox.php:49
 #: includes/widgets/AppointmentFormWidget.php:298
-#: assets/js/gutenberg-blocks.js:3441
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3439
 msgid "Example: 5px 10px"
 msgstr ""
 
 #: includes/crons/AbandonPendingPaymentCron.php:40
 msgid "The customer didn't complete the payment in time."
 msgstr ""
-
-#: includes/admin-pages/manage/ManageBookingsPage.php:597
-#: includes/admin-pages/manage/ManagePaymentsPage.php:71
-#: includes/crons/ExportBookingsCron.php:347
-#: includes/divi/modules/EmployeeAdditionalInfoModule.php:27
-#: includes/divi/modules/EmployeeContactsModule.php:27
-#: includes/divi/modules/EmployeeContentModule.php:27
-#: includes/divi/modules/EmployeeImageModule.php:27
-#: includes/divi/modules/EmployeeScheduleModule.php:27
-#: includes/divi/modules/EmployeeServicesListModule.php:27
-#: includes/divi/modules/EmployeeSocialNetworksModule.php:27
-#: includes/divi/modules/EmployeeTitleModule.php:27
-#: includes/elementor/widgets/EmployeeAdditionalInfoWidget.php:43
-#: includes/elementor/widgets/EmployeeContactsWidget.php:43
-#: includes/elementor/widgets/EmployeeContentWidget.php:43
-#: includes/elementor/widgets/EmployeeImageWidget.php:43
-#: includes/elementor/widgets/EmployeeScheduleWidget.php:43
-#: includes/elementor/widgets/EmployeeServicesListWidget.php:43
-#: includes/elementor/widgets/EmployeeSocialNetworksWidget.php:44
-#: includes/elementor/widgets/EmployeeTitleWidget.php:44
-#: assets/js/gutenberg-blocks.js:12700
-#: assets/js/gutenberg-blocks.js:12823
-#: assets/js/gutenberg-blocks.js:12946
-#: assets/js/gutenberg-blocks.js:13069
-#: assets/js/gutenberg-blocks.js:13192
-#: assets/js/gutenberg-blocks.js:13315
-#: assets/js/gutenberg-blocks.js:13438
-#: assets/js/gutenberg-blocks.js:13561
-msgid "ID"
-msgstr "ID"
 
 #: includes/crons/ExportBookingsCron.php:348
 msgid "Booking status"
@@ -1130,15 +1313,6 @@ msgstr ""
 #: includes/handlers/WizardHandler.php:484
 msgid "Employee name"
 msgstr ""
-
-#: includes/admin-pages/manage/ManageBookingsPage.php:599
-#: includes/crons/ExportBookingsCron.php:357
-#: templates/shortcodes/booking/step-admin-cart.php:37
-#: templates/shortcodes/template-parts/booking-details.php:99
-#: templates/shortcodes/template-parts/booking-details.php:133
-#: assets/js/calendar-page.js:38151
-msgid "Date"
-msgstr "Дата"
 
 #: includes/crons/ExportBookingsCron.php:359
 #: includes/emails/tags/reservation/ReservationClientsNumberTag.php:19
@@ -1206,18 +1380,19 @@ msgstr "Бронирование получено"
 #: includes/shortcodes/AppointmentFormShortcode.php:32
 #: includes/widgets/AppointmentFormWidget.php:32
 #: includes/widgets/AppointmentFormWidget.php:149
-#: assets/js/gutenberg-blocks.js:11369
+#: assets/js/gutenberg-blocks.js:11360
 msgid "Appointment Form"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:25
 #: includes/elementor/widgets/AppointmentFormWidget.php:36
-#: includes/gutenberg/Init.php:65
+#: includes/gutenberg/Init.php:107
 #: includes/metaboxes/shortcode/AppointmentFormDefaultsMetabox.php:36
 #: includes/metaboxes/shortcode/AppointmentFormDefaultsMetabox.php:37
 #: includes/widgets/AppointmentFormWidget.php:142
 #: includes/widgets/AppointmentFormWidget.php:143
-#: assets/js/gutenberg-blocks.js:3203
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3201
 msgid "— Unselected —"
 msgstr ""
 
@@ -1225,20 +1400,23 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:79
 #: includes/metaboxes/shortcode/AppointmentFormMetabox.php:46
 #: includes/widgets/AppointmentFormWidget.php:154
-#: assets/js/gutenberg-blocks.js:3248
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3246
 msgid "Form Title"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:65
 #: includes/elementor/widgets/AppointmentFormWidget.php:89
 #: includes/shortcodes/AppointmentFormShortcode.php:110
-#: assets/js/gutenberg-blocks.js:3257
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3255
 msgid "ID of the selected service."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:72
 #: includes/elementor/widgets/AppointmentFormWidget.php:99
-#: assets/js/gutenberg-blocks.js:3207
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3205
 msgid "Show Category?"
 msgstr ""
 
@@ -1246,7 +1424,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:100
 #: includes/elementor/widgets/AppointmentFormWidget.php:111
 #: includes/shortcodes/AppointmentFormShortcode.php:48
-#: assets/js/gutenberg-blocks.js:3208
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3206
 msgid "Show the service category field in the form."
 msgstr ""
 
@@ -1314,46 +1493,54 @@ msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:83
 #: includes/elementor/widgets/AppointmentFormWidget.php:110
-#: assets/js/gutenberg-blocks.js:3220
-#: assets/js/gutenberg-blocks.js:3227
+#: assets/blocks/appointment-form/index.js:3
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3218
+#: assets/js/gutenberg-blocks.js:3225
 msgid "Show Service?"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:84
 #: includes/shortcodes/AppointmentFormShortcode.php:53
-#: assets/js/gutenberg-blocks.js:3228
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/gutenberg-blocks.js:3226
 msgid "Show the service field in the form."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:94
 #: includes/elementor/widgets/AppointmentFormWidget.php:121
-#: assets/js/gutenberg-blocks.js:3264
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3262
 msgid "Show Location?"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:95
 #: includes/elementor/widgets/AppointmentFormWidget.php:122
 #: includes/shortcodes/AppointmentFormShortcode.php:58
-#: assets/js/gutenberg-blocks.js:3265
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3263
 msgid "Show the location field in the form."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:105
 #: includes/elementor/widgets/AppointmentFormWidget.php:132
-#: assets/js/gutenberg-blocks.js:3273
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3271
 msgid "Show Employee?"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:106
 #: includes/elementor/widgets/AppointmentFormWidget.php:133
 #: includes/shortcodes/AppointmentFormShortcode.php:63
-#: assets/js/gutenberg-blocks.js:3274
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3272
 msgid "Show the employee field in the form."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:116
 #: includes/elementor/widgets/AppointmentFormWidget.php:143
-#: assets/js/gutenberg-blocks.js:3291
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3289
 msgid "Category Field Label"
 msgstr ""
 
@@ -1372,54 +1559,62 @@ msgstr ""
 #: includes/widgets/AppointmentFormWidget.php:176
 #: includes/widgets/AppointmentFormWidget.php:218
 #: templates/shortcodes/booking/step-service-form.php:76
-#: assets/js/gutenberg-blocks.js:3293
-#: assets/js/gutenberg-blocks.js:3351
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3291
+#: assets/js/gutenberg-blocks.js:3349
 msgid "Service Category"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:120
 #: includes/elementor/widgets/AppointmentFormWidget.php:147
 #: includes/shortcodes/AppointmentFormShortcode.php:68
-#: assets/js/gutenberg-blocks.js:3292
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3290
 msgid "Custom label for the service category field."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:123
 #: includes/elementor/widgets/AppointmentFormWidget.php:154
-#: assets/js/gutenberg-blocks.js:3301
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3299
 msgid "Service Field Label"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:127
 #: includes/elementor/widgets/AppointmentFormWidget.php:158
 #: includes/shortcodes/AppointmentFormShortcode.php:74
-#: assets/js/gutenberg-blocks.js:3302
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3300
 msgid "Custom label for the service field."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:130
 #: includes/elementor/widgets/AppointmentFormWidget.php:165
-#: assets/js/gutenberg-blocks.js:3311
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3309
 msgid "Location Field Label"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:134
 #: includes/elementor/widgets/AppointmentFormWidget.php:169
 #: includes/shortcodes/AppointmentFormShortcode.php:80
-#: assets/js/gutenberg-blocks.js:3312
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3310
 msgid "Custom label for the location field."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:137
 #: includes/elementor/widgets/AppointmentFormWidget.php:176
-#: assets/js/gutenberg-blocks.js:3321
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3319
 msgid "Employee Field Label"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:141
 #: includes/elementor/widgets/AppointmentFormWidget.php:180
 #: includes/shortcodes/AppointmentFormShortcode.php:86
-#: assets/js/gutenberg-blocks.js:3322
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3320
 msgid "Custom label for the employee field."
 msgstr ""
 
@@ -1427,7 +1622,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:187
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:66
 #: includes/widgets/AppointmentFormWidget.php:199
-#: assets/js/gutenberg-blocks.js:3331
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3329
 msgid "Unselected Service"
 msgstr ""
 
@@ -1436,7 +1632,8 @@ msgstr ""
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:67
 #: includes/shortcodes/AppointmentFormShortcode.php:92
 #: includes/widgets/AppointmentFormWidget.php:200
-#: assets/js/gutenberg-blocks.js:3332
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3330
 msgid "Custom label for the unselected service field."
 msgstr ""
 
@@ -1444,7 +1641,8 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:198
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:74
 #: includes/widgets/AppointmentFormWidget.php:206
-#: assets/js/gutenberg-blocks.js:3341
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3339
 msgid "Unselected Option"
 msgstr ""
 
@@ -1454,12 +1652,14 @@ msgstr ""
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:76
 #: includes/shortcodes/AppointmentFormShortcode.php:100
 #: includes/widgets/AppointmentFormWidget.php:208
-#: assets/js/edit-post.js:9068
+#: assets/blocks/appointment-form/index.js:3
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/edit-post.js:9060
+#: assets/js/gutenberg-blocks.js:3200
 #: assets/js/gutenberg-blocks.js:3202
-#: assets/js/gutenberg-blocks.js:3204
-#: assets/js/gutenberg-blocks.js:3205
-#: assets/js/gutenberg-blocks.js:3343
-#: assets/js/widgets-manage-page.js:3071
+#: assets/js/gutenberg-blocks.js:3203
+#: assets/js/gutenberg-blocks.js:3341
+#: assets/js/widgets-manage-page.js:3069
 msgid "— Any —"
 msgstr "— Любой —"
 
@@ -1468,40 +1668,46 @@ msgstr "— Любой —"
 #: includes/elementor/widgets/ServicesListWidget.php:146
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:79
 #: includes/shortcodes/ServicesListShortcode.php:91
-#: assets/js/gutenberg-blocks.js:12503
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12494
 msgid "Comma-separated slugs or IDs of tags that will be shown."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:159
 #: includes/elementor/widgets/AppointmentFormWidget.php:210
 #: includes/shortcodes/AppointmentFormShortcode.php:104
-#: assets/js/gutenberg-blocks.js:3352
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3350
 msgid "Slug of the selected service category."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:167
 #: includes/elementor/widgets/AppointmentFormWidget.php:222
 #: includes/shortcodes/AppointmentFormShortcode.php:116
-#: assets/js/gutenberg-blocks.js:3360
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3358
 msgid "ID of the selected location."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:175
 #: includes/elementor/widgets/AppointmentFormWidget.php:233
 #: includes/shortcodes/AppointmentFormShortcode.php:122
-#: assets/js/gutenberg-blocks.js:3368
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3366
 msgid "ID of the selected employee."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:182
 #: includes/elementor/widgets/AppointmentFormWidget.php:244
-#: assets/js/gutenberg-blocks.js:3375
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3373
 msgid "Timepicker Columns Count"
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:193
 #: includes/elementor/widgets/AppointmentFormWidget.php:257
-#: assets/js/gutenberg-blocks.js:3384
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3382
 msgid "Show End Time?"
 msgstr ""
 
@@ -1510,7 +1716,8 @@ msgstr ""
 #: includes/metaboxes/shortcode/AppointmentFormTimepicker.php:50
 #: includes/shortcodes/AppointmentFormShortcode.php:133
 #: includes/widgets/AppointmentFormWidget.php:256
-#: assets/js/gutenberg-blocks.js:3385
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3383
 msgid "Show the time when the appointment ends."
 msgstr ""
 
@@ -1518,14 +1725,16 @@ msgstr ""
 #: includes/elementor/widgets/AppointmentFormWidget.php:268
 #: includes/shortcodes/AppointmentFormShortcode.php:138
 #: includes/widgets/AppointmentFormWidget.php:261
-#: assets/js/gutenberg-blocks.js:3282
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3280
 msgid "Show 'Add to Your Calendar?' section."
 msgstr ""
 
 #: includes/divi/modules/AppointmentFormModule.php:205
 #: includes/elementor/widgets/AppointmentFormWidget.php:269
 #: includes/widgets/AppointmentFormWidget.php:262
-#: assets/js/gutenberg-blocks.js:3283
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3281
 msgid "Allow customers to add an appointment to their own Google, Apple, Outlook, or Yahoo calendar."
 msgstr ""
 
@@ -1545,7 +1754,7 @@ msgstr ""
 #: includes/divi/modules/EmployeeAdditionalInfoModule.php:20
 #: includes/elementor/widgets/EmployeeAdditionalInfoWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeAdditionalInfoShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13615
+#: assets/js/gutenberg-blocks.js:13606
 msgid "Employee Additional Information"
 msgstr ""
 
@@ -1566,49 +1775,57 @@ msgstr ""
 #: includes/elementor/widgets/EmployeeSocialNetworksWidget.php:47
 #: includes/elementor/widgets/EmployeeTitleWidget.php:47
 #: includes/shortcodes/single-employee/AbstractSingleEmployeeShortcode.php:25
-#: assets/js/gutenberg-blocks.js:12701
-#: assets/js/gutenberg-blocks.js:12824
-#: assets/js/gutenberg-blocks.js:12947
-#: assets/js/gutenberg-blocks.js:13070
-#: assets/js/gutenberg-blocks.js:13193
-#: assets/js/gutenberg-blocks.js:13316
-#: assets/js/gutenberg-blocks.js:13439
-#: assets/js/gutenberg-blocks.js:13562
+#: assets/blocks/employee-additional-information/index.js:1
+#: assets/blocks/employee-contacts/index.js:1
+#: assets/blocks/employee-content/index.js:1
+#: assets/blocks/employee-image/index.js:1
+#: assets/blocks/employee-schedule/index.js:1
+#: assets/blocks/employee-services-list/index.js:1
+#: assets/blocks/employee-social-networks/index.js:1
+#: assets/blocks/employee-title/index.js:1
+#: assets/js/gutenberg-blocks.js:12692
+#: assets/js/gutenberg-blocks.js:12815
+#: assets/js/gutenberg-blocks.js:12938
+#: assets/js/gutenberg-blocks.js:13061
+#: assets/js/gutenberg-blocks.js:13184
+#: assets/js/gutenberg-blocks.js:13307
+#: assets/js/gutenberg-blocks.js:13430
+#: assets/js/gutenberg-blocks.js:13553
 msgid "Post ID of an employee to display content from. Note: this parameter automatically uses the current post ID when a shortcode is inside the employee's post and is required otherwise."
 msgstr ""
 
 #: includes/divi/modules/EmployeeContactsModule.php:20
 #: includes/elementor/widgets/EmployeeContactsWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeContactsShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13369
+#: assets/js/gutenberg-blocks.js:13360
 msgid "Employee Contact Information"
 msgstr ""
 
 #: includes/divi/modules/EmployeeContentModule.php:20
 #: includes/elementor/widgets/EmployeeContentWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeContentShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13246
+#: assets/js/gutenberg-blocks.js:13237
 msgid "Employee Content"
 msgstr ""
 
 #: includes/divi/modules/EmployeeImageModule.php:20
 #: includes/elementor/widgets/EmployeeImageWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeImageShortcode.php:29
-#: assets/js/gutenberg-blocks.js:12754
+#: assets/js/gutenberg-blocks.js:12745
 msgid "Employee Image"
 msgstr ""
 
 #: includes/divi/modules/EmployeeScheduleModule.php:20
 #: includes/elementor/widgets/EmployeeScheduleWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeScheduleShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13123
+#: assets/js/gutenberg-blocks.js:13114
 msgid "Employee Schedule"
 msgstr ""
 
 #: includes/divi/modules/EmployeeServicesListModule.php:20
 #: includes/elementor/widgets/EmployeeServicesListWidget.php:24
 #: includes/shortcodes/single-employee/EmployeeServicesListShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13000
+#: assets/js/gutenberg-blocks.js:12991
 msgid "Employee Services List"
 msgstr ""
 
@@ -1616,7 +1833,7 @@ msgstr ""
 #: includes/elementor/widgets/EmployeesListWidget.php:25
 #: includes/metaboxes/shortcode/EmployeesListMetabox.php:29
 #: includes/shortcodes/EmployeesListShortcode.php:29
-#: assets/js/gutenberg-blocks.js:11703
+#: assets/js/gutenberg-blocks.js:11694
 msgid "Employees List"
 msgstr ""
 
@@ -1632,10 +1849,14 @@ msgstr ""
 #: includes/shortcodes/LocationsListShortcode.php:41
 #: includes/shortcodes/ServiceCategoriesShortcode.php:43
 #: includes/shortcodes/ServicesListShortcode.php:41
-#: assets/js/gutenberg-blocks.js:11520
-#: assets/js/gutenberg-blocks.js:11815
-#: assets/js/gutenberg-blocks.js:12101
-#: assets/js/gutenberg-blocks.js:12419
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11511
+#: assets/js/gutenberg-blocks.js:11806
+#: assets/js/gutenberg-blocks.js:12092
+#: assets/js/gutenberg-blocks.js:12410
 msgid "Show featured image."
 msgstr ""
 
@@ -1648,9 +1869,12 @@ msgstr ""
 #: includes/shortcodes/EmployeesListShortcode.php:46
 #: includes/shortcodes/LocationsListShortcode.php:46
 #: includes/shortcodes/ServicesListShortcode.php:46
-#: assets/js/gutenberg-blocks.js:11528
-#: assets/js/gutenberg-blocks.js:11823
-#: assets/js/gutenberg-blocks.js:12427
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11519
+#: assets/js/gutenberg-blocks.js:11814
+#: assets/js/gutenberg-blocks.js:12418
 msgid "Show post title."
 msgstr ""
 
@@ -1663,30 +1887,36 @@ msgstr ""
 #: includes/shortcodes/EmployeesListShortcode.php:51
 #: includes/shortcodes/LocationsListShortcode.php:51
 #: includes/shortcodes/ServicesListShortcode.php:51
-#: assets/js/gutenberg-blocks.js:11536
-#: assets/js/gutenberg-blocks.js:11831
-#: assets/js/gutenberg-blocks.js:12435
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11527
+#: assets/js/gutenberg-blocks.js:11822
+#: assets/js/gutenberg-blocks.js:12426
 msgid "Show post excerpt."
 msgstr ""
 
 #: includes/divi/modules/EmployeesListModule.php:57
 #: includes/elementor/widgets/EmployeesListWidget.php:74
 #: includes/shortcodes/EmployeesListShortcode.php:56
-#: assets/js/gutenberg-blocks.js:11544
+#: assets/blocks/employees-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11535
 msgid "Show contact information."
 msgstr ""
 
 #: includes/divi/modules/EmployeesListModule.php:67
 #: includes/elementor/widgets/EmployeesListWidget.php:84
 #: includes/shortcodes/EmployeesListShortcode.php:61
-#: assets/js/gutenberg-blocks.js:11552
+#: assets/blocks/employees-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11543
 msgid "Show social networks."
 msgstr ""
 
 #: includes/divi/modules/EmployeesListModule.php:77
 #: includes/elementor/widgets/EmployeesListWidget.php:94
 #: includes/shortcodes/EmployeesListShortcode.php:66
-#: assets/js/gutenberg-blocks.js:11560
+#: assets/blocks/employees-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11551
 msgid "Show additional information."
 msgstr ""
 
@@ -1694,7 +1924,8 @@ msgstr ""
 #: includes/elementor/widgets/EmployeesListWidget.php:107
 #: includes/metaboxes/shortcode/EmployeesListMetabox.php:60
 #: includes/shortcodes/EmployeesListShortcode.php:71
-#: assets/js/gutenberg-blocks.js:11569
+#: assets/blocks/employees-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11560
 msgid "Comma-separated slugs or IDs of employees that will be shown."
 msgstr ""
 
@@ -1706,10 +1937,12 @@ msgstr ""
 #: includes/metaboxes/shortcode/LocationsListMetabox.php:56
 #: includes/post-types/LocationPostType.php:39
 #: includes/post-types/LocationPostType.php:77
-#: assets/js/analytics-page.js:33416
-#: assets/js/calendar-page.js:45393
-#: assets/js/gutenberg-blocks.js:11577
-#: assets/js/gutenberg-blocks.js:11839
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/js/analytics-page.js:33498
+#: assets/js/calendar-page.js:45470
+#: assets/js/gutenberg-blocks.js:11568
+#: assets/js/gutenberg-blocks.js:11830
 msgid "Locations"
 msgstr "Места"
 
@@ -1717,8 +1950,10 @@ msgstr "Места"
 #: includes/elementor/widgets/EmployeesListWidget.php:117
 #: includes/metaboxes/shortcode/EmployeesListMetabox.php:66
 #: includes/shortcodes/EmployeesListShortcode.php:76
-#: assets/js/gutenberg-blocks.js:11578
-#: assets/js/gutenberg-blocks.js:11840
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11569
+#: assets/js/gutenberg-blocks.js:11831
 msgid "Comma-separated slugs or IDs of locations."
 msgstr ""
 
@@ -1731,9 +1966,12 @@ msgstr ""
 #: includes/metaboxes/shortcode/EmployeesListMetabox.php:71
 #: includes/metaboxes/shortcode/LocationsListMetabox.php:68
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:84
-#: assets/js/gutenberg-blocks.js:11586
-#: assets/js/gutenberg-blocks.js:11857
-#: assets/js/gutenberg-blocks.js:12511
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11577
+#: assets/js/gutenberg-blocks.js:11848
+#: assets/js/gutenberg-blocks.js:12502
 msgid "Posts Per Page"
 msgstr ""
 
@@ -1751,10 +1989,14 @@ msgstr ""
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:96
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:91
 #: includes/widgets/AppointmentFormWidget.php:247
-#: assets/js/gutenberg-blocks.js:11595
-#: assets/js/gutenberg-blocks.js:11866
-#: assets/js/gutenberg-blocks.js:12181
-#: assets/js/gutenberg-blocks.js:12520
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11586
+#: assets/js/gutenberg-blocks.js:11857
+#: assets/js/gutenberg-blocks.js:12172
+#: assets/js/gutenberg-blocks.js:12511
 msgid "Columns Count"
 msgstr "Количество столбцов"
 
@@ -1772,10 +2014,14 @@ msgstr "Количество столбцов"
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:92
 #: includes/shortcodes/AbstractPostsListShortcode.php:29
 #: includes/shortcodes/AbstractTermsListShortcode.php:30
-#: assets/js/gutenberg-blocks.js:11596
-#: assets/js/gutenberg-blocks.js:11867
-#: assets/js/gutenberg-blocks.js:12182
-#: assets/js/gutenberg-blocks.js:12521
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11587
+#: assets/js/gutenberg-blocks.js:11858
+#: assets/js/gutenberg-blocks.js:12173
+#: assets/js/gutenberg-blocks.js:12512
 msgid "The number of columns in the grid."
 msgstr ""
 
@@ -1789,10 +2035,14 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:178
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:59
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:54
-#: assets/js/gutenberg-blocks.js:11605
-#: assets/js/gutenberg-blocks.js:11876
-#: assets/js/gutenberg-blocks.js:12191
-#: assets/js/gutenberg-blocks.js:12530
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11596
+#: assets/js/gutenberg-blocks.js:11867
+#: assets/js/gutenberg-blocks.js:12182
+#: assets/js/gutenberg-blocks.js:12521
 msgid "Order By"
 msgstr "Упорядочить по"
 
@@ -1806,10 +2056,14 @@ msgstr "Упорядочить по"
 #: includes/elementor/widgets/ServicesListWidget.php:182
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:39
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:40
-#: assets/js/gutenberg-blocks.js:11612
-#: assets/js/gutenberg-blocks.js:11883
-#: assets/js/gutenberg-blocks.js:12198
-#: assets/js/gutenberg-blocks.js:12537
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11603
+#: assets/js/gutenberg-blocks.js:11874
+#: assets/js/gutenberg-blocks.js:12189
+#: assets/js/gutenberg-blocks.js:12528
 msgid "No order"
 msgstr "Без сортировки"
 
@@ -1820,9 +2074,12 @@ msgstr "Без сортировки"
 #: includes/elementor/widgets/LocationsListWidget.php:124
 #: includes/elementor/widgets/ServicesListWidget.php:183
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:40
-#: assets/js/gutenberg-blocks.js:11615
-#: assets/js/gutenberg-blocks.js:11886
-#: assets/js/gutenberg-blocks.js:12540
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11606
+#: assets/js/gutenberg-blocks.js:11877
+#: assets/js/gutenberg-blocks.js:12531
 msgid "Post ID"
 msgstr "ID записи"
 
@@ -1833,9 +2090,12 @@ msgstr "ID записи"
 #: includes/elementor/widgets/LocationsListWidget.php:125
 #: includes/elementor/widgets/ServicesListWidget.php:184
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:41
-#: assets/js/gutenberg-blocks.js:11618
-#: assets/js/gutenberg-blocks.js:11889
-#: assets/js/gutenberg-blocks.js:12543
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11609
+#: assets/js/gutenberg-blocks.js:11880
+#: assets/js/gutenberg-blocks.js:12534
 msgid "Post author"
 msgstr "Автор записи"
 
@@ -1849,9 +2109,12 @@ msgstr "Автор записи"
 #: includes/metaboxes/shortcode/LocationsListMetabox.php:49
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:49
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:42
-#: assets/js/gutenberg-blocks.js:11621
-#: assets/js/gutenberg-blocks.js:11892
-#: assets/js/gutenberg-blocks.js:12546
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11612
+#: assets/js/gutenberg-blocks.js:11883
+#: assets/js/gutenberg-blocks.js:12537
 msgid "Post title"
 msgstr "Название заголовка"
 
@@ -1862,9 +2125,12 @@ msgstr "Название заголовка"
 #: includes/elementor/widgets/LocationsListWidget.php:127
 #: includes/elementor/widgets/ServicesListWidget.php:186
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:43
-#: assets/js/gutenberg-blocks.js:11624
-#: assets/js/gutenberg-blocks.js:11895
-#: assets/js/gutenberg-blocks.js:12549
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11615
+#: assets/js/gutenberg-blocks.js:11886
+#: assets/js/gutenberg-blocks.js:12540
 msgid "Post name (post slug)"
 msgstr "Имя записи (слаг записи)"
 
@@ -1875,9 +2141,12 @@ msgstr "Имя записи (слаг записи)"
 #: includes/elementor/widgets/LocationsListWidget.php:128
 #: includes/elementor/widgets/ServicesListWidget.php:187
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:44
-#: assets/js/gutenberg-blocks.js:11627
-#: assets/js/gutenberg-blocks.js:11898
-#: assets/js/gutenberg-blocks.js:12552
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11618
+#: assets/js/gutenberg-blocks.js:11889
+#: assets/js/gutenberg-blocks.js:12543
 msgid "Post date"
 msgstr "Дата записи"
 
@@ -1888,9 +2157,12 @@ msgstr "Дата записи"
 #: includes/elementor/widgets/LocationsListWidget.php:129
 #: includes/elementor/widgets/ServicesListWidget.php:188
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:45
-#: assets/js/gutenberg-blocks.js:11630
-#: assets/js/gutenberg-blocks.js:11901
-#: assets/js/gutenberg-blocks.js:12555
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11621
+#: assets/js/gutenberg-blocks.js:11892
+#: assets/js/gutenberg-blocks.js:12546
 msgid "Last modified date"
 msgstr "Дата последнего изменения"
 
@@ -1901,9 +2173,12 @@ msgstr "Дата последнего изменения"
 #: includes/elementor/widgets/LocationsListWidget.php:130
 #: includes/elementor/widgets/ServicesListWidget.php:189
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:46
-#: assets/js/gutenberg-blocks.js:11633
-#: assets/js/gutenberg-blocks.js:11904
-#: assets/js/gutenberg-blocks.js:12558
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11624
+#: assets/js/gutenberg-blocks.js:11895
+#: assets/js/gutenberg-blocks.js:12549
 msgid "Random order"
 msgstr "Случайный порядок"
 
@@ -1914,9 +2189,12 @@ msgstr "Случайный порядок"
 #: includes/elementor/widgets/LocationsListWidget.php:131
 #: includes/elementor/widgets/ServicesListWidget.php:190
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:47
-#: assets/js/gutenberg-blocks.js:11636
-#: assets/js/gutenberg-blocks.js:11907
-#: assets/js/gutenberg-blocks.js:12561
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11627
+#: assets/js/gutenberg-blocks.js:11898
+#: assets/js/gutenberg-blocks.js:12552
 msgid "Relevance"
 msgstr "Релевантность"
 
@@ -1930,10 +2208,14 @@ msgstr "Релевантность"
 #: includes/elementor/widgets/ServicesListWidget.php:191
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:48
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:48
-#: assets/js/gutenberg-blocks.js:11639
-#: assets/js/gutenberg-blocks.js:11910
-#: assets/js/gutenberg-blocks.js:12222
-#: assets/js/gutenberg-blocks.js:12564
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11630
+#: assets/js/gutenberg-blocks.js:11901
+#: assets/js/gutenberg-blocks.js:12213
+#: assets/js/gutenberg-blocks.js:12555
 msgid "Page order"
 msgstr "Порядок страницы"
 
@@ -1944,34 +2226,14 @@ msgstr "Порядок страницы"
 #: includes/elementor/widgets/LocationsListWidget.php:133
 #: includes/elementor/widgets/ServicesListWidget.php:192
 #: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:49
-#: assets/js/gutenberg-blocks.js:11642
-#: assets/js/gutenberg-blocks.js:11913
-#: assets/js/gutenberg-blocks.js:12567
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11633
+#: assets/js/gutenberg-blocks.js:11904
+#: assets/js/gutenberg-blocks.js:12558
 msgid "Page order and post title"
 msgstr ""
-
-#: includes/admin-pages/manage/ManageEmployeesPage.php:150
-#: includes/admin-pages/manage/ManageLocationsPage.php:24
-#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:94
-#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:111
-#: includes/admin-pages/manage/ManageServiceCategoriesPage.php:134
-#: includes/admin-pages/manage/ManageServicesPage.php:25
-#: includes/divi/modules/EmployeesListModule.php:141
-#: includes/divi/modules/LocationsListModule.php:111
-#: includes/divi/modules/ServiceCategoriesModule.php:138
-#: includes/divi/modules/ServicesListModule.php:164
-#: includes/elementor/widgets/EmployeesListWidget.php:172
-#: includes/elementor/widgets/LocationsListWidget.php:142
-#: includes/elementor/widgets/ServiceCategoriesWidget.php:174
-#: includes/elementor/widgets/ServicesListWidget.php:202
-#: includes/metaboxes/shortcode/ShortcodeOrderMetabox.php:67
-#: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:62
-#: assets/js/gutenberg-blocks.js:11645
-#: assets/js/gutenberg-blocks.js:11916
-#: assets/js/gutenberg-blocks.js:12225
-#: assets/js/gutenberg-blocks.js:12573
-msgid "Order"
-msgstr "Порядок"
 
 #: includes/divi/modules/EmployeesListModule.php:145
 #: includes/divi/modules/LocationsListModule.php:115
@@ -1981,10 +2243,14 @@ msgstr "Порядок"
 #: includes/elementor/widgets/LocationsListWidget.php:146
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:178
 #: includes/elementor/widgets/ServicesListWidget.php:206
-#: assets/js/gutenberg-blocks.js:11652
-#: assets/js/gutenberg-blocks.js:11923
-#: assets/js/gutenberg-blocks.js:12232
-#: assets/js/gutenberg-blocks.js:12580
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11643
+#: assets/js/gutenberg-blocks.js:11914
+#: assets/js/gutenberg-blocks.js:12223
+#: assets/js/gutenberg-blocks.js:12571
 msgid "DESC"
 msgstr ""
 
@@ -1998,24 +2264,28 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:207
 #: includes/shortcodes/AbstractPostsListShortcode.php:42
 #: includes/shortcodes/AbstractTermsListShortcode.php:43
-#: assets/js/gutenberg-blocks.js:11655
-#: assets/js/gutenberg-blocks.js:11926
-#: assets/js/gutenberg-blocks.js:12235
-#: assets/js/gutenberg-blocks.js:12583
+#: assets/blocks/employees-list/index.js:1
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11646
+#: assets/js/gutenberg-blocks.js:11917
+#: assets/js/gutenberg-blocks.js:12226
+#: assets/js/gutenberg-blocks.js:12574
 msgid "ASC"
 msgstr ""
 
 #: includes/divi/modules/EmployeeSocialNetworksModule.php:20
 #: includes/elementor/widgets/EmployeeSocialNetworksWidget.php:25
 #: includes/shortcodes/single-employee/EmployeeSocialNetworksShortcode.php:29
-#: assets/js/gutenberg-blocks.js:13492
+#: assets/js/gutenberg-blocks.js:13483
 msgid "Employee Social Networks"
 msgstr ""
 
 #: includes/divi/modules/EmployeeTitleModule.php:20
 #: includes/elementor/widgets/EmployeeTitleWidget.php:25
 #: includes/shortcodes/single-employee/EmployeeTitleShortcode.php:29
-#: assets/js/gutenberg-blocks.js:12877
+#: assets/js/gutenberg-blocks.js:12868
 msgid "Employee Title"
 msgstr ""
 
@@ -2023,7 +2293,7 @@ msgstr ""
 #: includes/elementor/widgets/LocationsListWidget.php:25
 #: includes/metaboxes/shortcode/LocationsListMetabox.php:29
 #: includes/shortcodes/LocationsListShortcode.php:29
-#: assets/js/gutenberg-blocks.js:11974
+#: assets/js/gutenberg-blocks.js:11965
 msgid "Locations List"
 msgstr ""
 
@@ -2045,9 +2315,12 @@ msgstr ""
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:72
 #: includes/post-types/LocationPostType.php:124
 #: includes/post-types/ServicePostType.php:164
-#: assets/js/gutenberg-blocks.js:11848
-#: assets/js/gutenberg-blocks.js:12134
-#: assets/js/gutenberg-blocks.js:12493
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11839
+#: assets/js/gutenberg-blocks.js:12125
+#: assets/js/gutenberg-blocks.js:12484
 msgid "Categories"
 msgstr "Категории"
 
@@ -2063,9 +2336,12 @@ msgstr "Категории"
 #: includes/shortcodes/LocationsListShortcode.php:61
 #: includes/shortcodes/ServiceCategoriesShortcode.php:64
 #: includes/shortcodes/ServicesListShortcode.php:86
-#: assets/js/gutenberg-blocks.js:11849
-#: assets/js/gutenberg-blocks.js:12135
-#: assets/js/gutenberg-blocks.js:12494
+#: assets/blocks/locations-list/index.js:1
+#: assets/blocks/service-categories/index.js:1
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:11840
+#: assets/js/gutenberg-blocks.js:12126
+#: assets/js/gutenberg-blocks.js:12485
 msgid "Comma-separated slugs or IDs of categories that will be shown."
 msgstr ""
 
@@ -2075,26 +2351,29 @@ msgstr ""
 #: includes/post-types/ServicePostType.php:149
 #: includes/post-types/ServicePostType.php:252
 #: includes/shortcodes/ServiceCategoriesShortcode.php:31
-#: assets/js/gutenberg-blocks.js:12283
+#: assets/js/gutenberg-blocks.js:12274
 msgid "Service Categories"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:37
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:53
-#: assets/js/gutenberg-blocks.js:12109
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12100
 msgid "Show Services Count?"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:47
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:63
-#: assets/js/gutenberg-blocks.js:12117
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12108
 msgid "Show Description?"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:57
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:73
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:56
-#: assets/js/gutenberg-blocks.js:12125
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12116
 msgid "Parent"
 msgstr ""
 
@@ -2102,14 +2381,16 @@ msgstr ""
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:76
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:57
 #: includes/shortcodes/ServiceCategoriesShortcode.php:58
-#: assets/js/gutenberg-blocks.js:12126
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12117
 msgid "Parent term slug or ID to retrieve direct-child terms from."
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:69
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:93
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:68
-#: assets/js/gutenberg-blocks.js:12143
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12134
 msgid "Exclude Categories"
 msgstr ""
 
@@ -2117,21 +2398,24 @@ msgstr ""
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:96
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:69
 #: includes/shortcodes/ServiceCategoriesShortcode.php:69
-#: assets/js/gutenberg-blocks.js:12144
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12135
 msgid "Comma-separated slugs or IDs of categories that will not be shown."
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:75
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:103
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:74
-#: assets/js/gutenberg-blocks.js:12152
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12143
 msgid "Hide Empty"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:85
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:114
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:80
-#: assets/js/gutenberg-blocks.js:12161
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12152
 msgid "Depth"
 msgstr ""
 
@@ -2139,14 +2423,16 @@ msgstr ""
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:115
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:81
 #: includes/shortcodes/ServiceCategoriesShortcode.php:79
-#: assets/js/gutenberg-blocks.js:12162
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12153
 msgid "Display depth of child categories."
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:97
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:127
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:88
-#: assets/js/gutenberg-blocks.js:12171
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12162
 msgid "Number"
 msgstr ""
 
@@ -2154,56 +2440,64 @@ msgstr ""
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:128
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:89
 #: includes/shortcodes/AbstractTermsListShortcode.php:24
-#: assets/js/gutenberg-blocks.js:12172
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12163
 msgid "Maximum number of categories to show."
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:126
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:158
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:41
-#: assets/js/gutenberg-blocks.js:12201
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12192
 msgid "Term name"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:127
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:159
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:42
-#: assets/js/gutenberg-blocks.js:12204
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12195
 msgid "Term slug"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:128
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:160
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:43
-#: assets/js/gutenberg-blocks.js:12207
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12198
 msgid "Term ID"
 msgstr "ID термина"
 
 #: includes/divi/modules/ServiceCategoriesModule.php:129
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:161
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:44
-#: assets/js/gutenberg-blocks.js:12210
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12201
 msgid "Parent ID"
 msgstr "Родительский ID"
 
 #: includes/divi/modules/ServiceCategoriesModule.php:130
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:162
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:45
-#: assets/js/gutenberg-blocks.js:12213
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12204
 msgid "Number of associated objects"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:131
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:163
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:46
-#: assets/js/gutenberg-blocks.js:12216
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12207
 msgid "Keep the order of \"IDs\" parameter"
 msgstr ""
 
 #: includes/divi/modules/ServiceCategoriesModule.php:132
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:164
 #: includes/metaboxes/shortcode/ShortcodeTermsOrderMetabox.php:47
-#: assets/js/gutenberg-blocks.js:12219
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12210
 msgid "Term order"
 msgstr ""
 
@@ -2211,35 +2505,39 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:24
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:29
 #: includes/shortcodes/ServicesListShortcode.php:29
-#: assets/js/gutenberg-blocks.js:12631
+#: assets/js/gutenberg-blocks.js:12622
 msgid "Services List"
 msgstr ""
 
 #: includes/divi/modules/ServicesListModule.php:57
 #: includes/elementor/widgets/ServicesListWidget.php:73
 #: includes/shortcodes/ServicesListShortcode.php:56
-#: assets/js/gutenberg-blocks.js:12443
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12434
 msgid "Show service price."
 msgstr ""
 
 #: includes/divi/modules/ServicesListModule.php:67
 #: includes/elementor/widgets/ServicesListWidget.php:83
 #: includes/shortcodes/ServicesListShortcode.php:61
-#: assets/js/gutenberg-blocks.js:12451
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12442
 msgid "Show service duration."
 msgstr ""
 
 #: includes/divi/modules/ServicesListModule.php:77
 #: includes/elementor/widgets/ServicesListWidget.php:93
 #: includes/shortcodes/ServicesListShortcode.php:66
-#: assets/js/gutenberg-blocks.js:12459
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12450
 msgid "Show service capacity."
 msgstr ""
 
 #: includes/divi/modules/ServicesListModule.php:87
 #: includes/elementor/widgets/ServicesListWidget.php:103
 #: includes/shortcodes/ServicesListShortcode.php:71
-#: assets/js/gutenberg-blocks.js:12467
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12458
 msgid "Show service employees."
 msgstr ""
 
@@ -2247,7 +2545,8 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:116
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:61
 #: includes/shortcodes/ServicesListShortcode.php:76
-#: assets/js/gutenberg-blocks.js:12476
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12467
 msgid "Comma-separated slugs or IDs of services that will be shown."
 msgstr ""
 
@@ -2255,7 +2554,8 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:126
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:67
 #: includes/shortcodes/ServicesListShortcode.php:81
-#: assets/js/gutenberg-blocks.js:12485
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12476
 msgid "Comma-separated slugs or IDs of employees that perform these services."
 msgstr ""
 
@@ -2263,7 +2563,8 @@ msgstr ""
 #: includes/elementor/widgets/ServicesListWidget.php:143
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:78
 #: includes/post-types/ServicePostType.php:210
-#: assets/js/gutenberg-blocks.js:12502
+#: assets/blocks/services-list/index.js:1
+#: assets/js/gutenberg-blocks.js:12493
 msgid "Tags"
 msgstr "Теги"
 
@@ -2271,7 +2572,8 @@ msgstr "Теги"
 #: includes/metaboxes/shortcode/AppointmentFormLabelsMetabox.php:75
 #: includes/shortcodes/AppointmentFormShortcode.php:98
 #: includes/widgets/AppointmentFormWidget.php:207
-#: assets/js/gutenberg-blocks.js:3342
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3340
 msgid "Custom label for the unselected service category, location and employee fields."
 msgstr ""
 
@@ -2355,14 +2657,16 @@ msgid "Style"
 msgstr "Стиль"
 
 #: includes/elementor/widgets/AppointmentFormWidget.php:318
-#: assets/js/gutenberg-blocks.js:3394
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3392
 msgid "These options only affect what you see on the front end."
 msgstr ""
 
 #: includes/elementor/widgets/ServiceCategoriesWidget.php:105
 #: includes/metaboxes/shortcode/ServiceCategoriesMetabox.php:75
 #: includes/shortcodes/ServiceCategoriesShortcode.php:74
-#: assets/js/gutenberg-blocks.js:12153
+#: assets/blocks/service-categories/index.js:1
+#: assets/js/gutenberg-blocks.js:12144
 msgid "Hide terms not assigned to any posts."
 msgstr ""
 
@@ -2600,7 +2904,7 @@ msgid "Already paid"
 msgstr ""
 
 #: includes/emails/tags/booking/BookingCouponDiscountTag.php:17
-#: assets/js/analytics-page.js:46544
+#: assets/js/analytics-page.js:46626
 msgid "Amount of Discount by Coupon Code"
 msgstr ""
 
@@ -2620,10 +2924,11 @@ msgstr "ID бронирования"
 #: includes/emails/tags/booking/BookingLeftToPayTag.php:19
 #: templates/emails/admin/admin-approved-booking-email.php:29
 #: templates/emails/customer/customer-approved-payment-email.php:24
-#: assets/js/divi-modules.js:6029
-#: assets/js/elementor-widgets.js:6029
-#: assets/js/gutenberg-blocks.js:6468
-#: assets/js/public.js:6029
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:6022
+#: assets/js/elementor-widgets.js:6022
+#: assets/js/gutenberg-blocks.js:6461
+#: assets/js/public.js:6022
 msgid "Left to pay"
 msgstr ""
 
@@ -2842,12 +3147,13 @@ msgstr "Пожалуйста, укажите правильный адрес э�
 #: templates/shortcodes/booking/step-admin-cart.php:39
 #: templates/shortcodes/booking/step-cart.php:48
 #: templates/shortcodes/template-parts/booking-details.php:51
-#: assets/js/calendar-page.js:38066
-#: assets/js/divi-modules.js:2869
-#: assets/js/edit-post.js:4325
-#: assets/js/elementor-widgets.js:2869
+#: assets/blocks/appointment-form/index.js:1
+#: assets/js/calendar-page.js:38060
+#: assets/js/divi-modules.js:2868
+#: assets/js/edit-post.js:4328
+#: assets/js/elementor-widgets.js:2868
 #: assets/js/gutenberg-blocks.js:431
-#: assets/js/public.js:2869
+#: assets/js/public.js:2868
 #: assets/js/widgets-manage-page.js:300
 msgid "Clients"
 msgstr ""
@@ -2908,15 +3214,16 @@ msgstr ""
 #: includes/fields/complex/TimetableField.php:217
 #: includes/fields/complex/TimetableField.php:313
 #: includes/structures/TimePeriod.php:294
-#: assets/js/calendar-page.js:38141
-#: assets/js/divi-modules.js:3580
-#: assets/js/edit-post.js:2101
-#: assets/js/edit-post.js:4857
-#: assets/js/edit-post.js:8811
-#: assets/js/elementor-widgets.js:3580
-#: assets/js/gutenberg-blocks.js:1855
-#: assets/js/public.js:3580
-#: assets/js/widgets-manage-page.js:1620
+#: assets/blocks/appointment-form/index.js:3
+#: assets/js/calendar-page.js:38135
+#: assets/js/divi-modules.js:3578
+#: assets/js/edit-post.js:2104
+#: assets/js/edit-post.js:4859
+#: assets/js/edit-post.js:8803
+#: assets/js/elementor-widgets.js:3578
+#: assets/js/gutenberg-blocks.js:1853
+#: assets/js/public.js:3578
+#: assets/js/widgets-manage-page.js:1618
 msgid "All day"
 msgstr "Весь день"
 
@@ -2924,12 +3231,13 @@ msgstr "Весь день"
 #: includes/fields/complex/DaysOffField.php:100
 #: templates/shortcodes/booking/cart/admin-cart-item.php:113
 #: templates/shortcodes/booking/step-cart.php:72
-#: assets/js/divi-modules.js:5986
-#: assets/js/edit-post.js:2051
-#: assets/js/edit-post.js:2283
-#: assets/js/elementor-widgets.js:5986
-#: assets/js/gutenberg-blocks.js:6425
-#: assets/js/public.js:5986
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:5979
+#: assets/js/edit-post.js:2054
+#: assets/js/edit-post.js:2286
+#: assets/js/elementor-widgets.js:5979
+#: assets/js/gutenberg-blocks.js:6418
+#: assets/js/public.js:5979
 msgid "Remove"
 msgstr "Удалить"
 
@@ -3036,7 +3344,7 @@ msgstr "Отменить"
 
 #. Translators: %s: Location name, like "Barbershop".
 #: includes/fields/complex/TimetableField.php:241
-#: assets/js/edit-post.js:8826
+#: assets/js/edit-post.js:8818
 #, php-format,js-format
 msgctxt "Working at %s"
 msgid "at %s"
@@ -3095,6 +3403,22 @@ msgctxt "X days before the appointment"
 msgid "the appointment"
 msgstr ""
 
+#. translators: %s - is link to the Upgrade to Premium page in admin area.
+#: includes/functions.php:36
+#, php-format
+msgid "<a href=\"%s\">Upgrade to Premium</a> to enable this feature."
+msgstr "<a href=\"%s\">Перейдите на премиум-версию</a>, чтобы воспользоваться этой функцией."
+
+#. translators: $1$s - Plugin name: Appointment Booking Lite, $2$s - WP.org review link, $3$s - WP.org review link.
+#: includes/functions.php:88
+#, php-format
+msgid "Please rate %1$s <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">&#9733;&#9733;&#9733;&#9733;&#9733;</a> on <a href=\"%3$s\" target=\"_blank\" rel=\"noopener\">WordPress.org</a> to make it available to more users. Thank you!"
+msgstr ""
+
+#: includes/functions.php:115
+msgid "Upgrade"
+msgstr "Pro Версия"
+
 #: includes/functions/entity.php:413
 #: includes/metaboxes/shortcode/ServicesListMetabox.php:53
 msgid "Capacity"
@@ -3110,6 +3434,11 @@ msgstr "Бронирование #%d"
 #: includes/functions/misc.php:404
 msgctxt "Product name for payment gateway (no booking ID)"
 msgid "Service booking"
+msgstr ""
+
+#: includes/functions/plugin.php:106
+#: includes/Plugin.php:524
+msgid "Appointment Booking"
 msgstr ""
 
 #: includes/functions/template.php:345
@@ -3213,6 +3542,94 @@ msgstr ""
 msgid "Appointment Customer"
 msgstr ""
 
+#: includes/handlers/WizardHandler.php:77
+#: templates/private/pages/shortcodes-list.php:21
+msgid "Set up your Appointment Booking plugin in just a few simple steps! This wizard will guide you through adding your first service with the necessary settings. You can add unlimited services, staff members, and locations later."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:79
+#: templates/private/pages/shortcodes-list.php:21
+msgid "Run Wizard"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:80
+msgid "Skip"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:213
+msgid "Failed to create a location."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:218
+msgid "Failed to create an employee."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:225
+msgid "Failed to create a service."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:438
+msgid "Welcome to MotoPress Appointment Booking!"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:439
+msgid "It's great to have you here with us! We'll be guiding you through the setup process to help you get started easily."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:464
+msgid "Where does an appointment take place?"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:465
+msgid "A location is where an appointment takes place, such as a city, area, building, room, or online. Adding a location is required, though you can choose to hide it in the booking form later."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:490
+msgid "Who provides a service?"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:491
+msgid "An employee is the service provider responsible for the appointment, typically listed by name. Adding an employee is required, though you can choose to hide it in the booking form later."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:493
+msgid "A schedule for this employee is generated automatically and can be edited later in the Schedules menu."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:527
+msgid "Describe your service"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:528
+msgid "A service is the specific offering provided during an appointment. It can be a haircut, consultation, medical checkup, training session, or any other activity booked by a customer."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:601
+msgid "Booking Page"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:602
+msgid "Create a draft website page with an appointment booking form."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:610
+msgid "Define some key configurations for your appointment booking system. The Confirmation Mode option specifies how booking requests are approved."
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:625
+msgid "Setup Complete – Ready to Go!"
+msgstr ""
+
+#: includes/handlers/WizardHandler.php:626
+msgid "Your appointment system is set up with default settings and ready for bookings. You can now also add more services, employees, locations, and customize settings and schedules."
+msgstr ""
+
+#. translators: %1$s is Placeholder for the draft page link.
+#: includes/handlers/WizardHandler.php:628
+#, php-format
+msgid "Your draft page with the form: %1$s"
+msgstr ""
+
 #: includes/helpers/EmailTagsHelper.php:18
 msgid "General tags"
 msgstr ""
@@ -3259,11 +3676,12 @@ msgstr ""
 
 #: includes/helpers/PriceCalculationHelper.php:50
 #: includes/helpers/PriceCalculationHelper.php:122
-#: assets/js/divi-modules.js:6067
-#: assets/js/edit-post.js:1602
-#: assets/js/elementor-widgets.js:6067
-#: assets/js/gutenberg-blocks.js:6506
-#: assets/js/public.js:6067
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:6060
+#: assets/js/edit-post.js:1605
+#: assets/js/elementor-widgets.js:6060
+#: assets/js/gutenberg-blocks.js:6499
+#: assets/js/public.js:6060
 msgctxt "Zero price"
 msgid "Free"
 msgstr "Свободно"
@@ -3290,7 +3708,7 @@ msgstr "Удалить"
 #: includes/post-types/BookingPostType.php:78
 #: includes/post-types/BookingPostType.php:116
 #: templates/shortcodes/customer-account/menu.php:14
-#: assets/js/calendar-page.js:38130
+#: assets/js/calendar-page.js:38124
 msgid "Bookings"
 msgstr "Бронирования"
 
@@ -3624,7 +4042,7 @@ msgid "Schedule Settings"
 msgstr ""
 
 #: includes/metaboxes/schedule/ScheduleTimetableMetabox.php:44
-#: assets/js/calendar-page.js:45449
+#: assets/js/calendar-page.js:45526
 msgid "Timetable"
 msgstr ""
 
@@ -3907,13 +4325,6 @@ msgstr ""
 msgid "Make your payment directly into our bank account. Please use your Booking ID as the payment reference."
 msgstr "Прямой денежный перевод на наш банковский счет. Пожалуйста, указывайте ID бронирования в назначении платежа."
 
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:141
-#: includes/payments/gateways/CashPaymentGateway.php:23
-#: includes/payments/gateways/CashPaymentGateway.php:27
-#: includes/plugin/patches/PluginPatch_1_17_0.php:22
-msgid "Pay on-site"
-msgstr ""
-
 #: includes/payments/gateways/FreePaymentGateway.php:31
 msgid "Free Payment"
 msgstr ""
@@ -3949,41 +4360,6 @@ msgstr ""
 #: includes/payments/gateways/StripePaymentGateway.php:105
 msgid "Pay with your credit card via Stripe. Use the card number 4242424242424242 with CVC 123, a valid expiration date and random 5-digit ZIP-code to test a payment."
 msgstr ""
-
-#: assets/js/divi-modules.js:8395
-#: assets/js/elementor-widgets.js:8395
-#: assets/js/gutenberg-blocks.js:8834
-#: assets/js/public.js:8395
-msgid "Bancontact"
-msgstr "Bancontact"
-
-#: assets/js/divi-modules.js:8422
-#: assets/js/elementor-widgets.js:8422
-#: assets/js/gutenberg-blocks.js:8861
-#: assets/js/public.js:8422
-msgid "iDEAL"
-msgstr "iDEAL"
-
-#: assets/js/divi-modules.js:8460
-#: assets/js/elementor-widgets.js:8460
-#: assets/js/gutenberg-blocks.js:8899
-#: assets/js/public.js:8460
-msgid "Giropay"
-msgstr "Giropay"
-
-#: assets/js/divi-modules.js:8360
-#: assets/js/elementor-widgets.js:8360
-#: assets/js/gutenberg-blocks.js:8799
-#: assets/js/public.js:8360
-msgid "SEPA Direct Debit"
-msgstr "SEPA Direct Debit"
-
-#: assets/js/divi-modules.js:8487
-#: assets/js/elementor-widgets.js:8487
-#: assets/js/gutenberg-blocks.js:8926
-#: assets/js/public.js:8487
-msgid "SOFORT"
-msgstr "SOFORT"
 
 #: includes/payments/gateways/TestPaymentGateway.php:23
 msgid "Test Payment"
@@ -4073,7 +4449,7 @@ msgid "Edit Booking"
 msgstr "Редактировать бронирование"
 
 #: includes/post-types/BookingPostType.php:112
-#: assets/js/calendar-page.js:38277
+#: assets/js/calendar-page.js:38271
 msgid "View Booking"
 msgstr "Посмотреть бронирование"
 
@@ -4091,7 +4467,7 @@ msgstr "Ни одного бронирования не найдено в кор
 
 #: includes/post-types/CouponPostType.php:53
 #: includes/post-types/CouponPostType.php:85
-#: assets/js/analytics-page.js:46657
+#: assets/js/analytics-page.js:46739
 msgid "Coupons"
 msgstr "Купоны"
 
@@ -4353,7 +4729,7 @@ msgstr "Ни одного платежа не найдено в корзине"
 
 #: includes/post-types/ReservationPostType.php:26
 #: includes/post-types/ReservationPostType.php:47
-#: assets/js/analytics-page.js:46652
+#: assets/js/analytics-page.js:46734
 msgid "Reservations"
 msgstr ""
 
@@ -4770,10 +5146,16 @@ msgstr ""
 msgid "Reservation #%d"
 msgstr "Бронирование #%d"
 
+#: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:130
+#: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:287
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:139
+msgid "Unable to make a reservation. Your request did not pass the security check."
+msgstr ""
+
 #: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:158
 #: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:174
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:130
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:179
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:145
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:194
 msgid "Sorry! Failed to make a reservation at the moment."
 msgstr ""
 
@@ -4856,19 +5238,20 @@ msgstr ""
 msgid "This phone is already registered."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:117
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:114
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:174
+msgid "Payment method is not valid."
+msgstr "Способ оплаты неверный."
+
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:132
 msgid "Payment details have not been passed."
 msgstr ""
 
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:134
+#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:149
 #: templates/emails/customer/customer-approved-payment-email.php:14
 #: templates/emails/customer/customer-new-booking-email.php:14
 msgid "Your appointment has been booked."
 msgstr ""
-
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:159
-msgid "Payment method is not valid."
-msgstr "Способ оплаты неверный."
 
 #: includes/rest/controllers/motopress/appointment/v1/SchedulesRestController.php:56
 msgid "Invalid parameter: schedule ID is not set."
@@ -4943,7 +5326,8 @@ msgid "name"
 msgstr "имя"
 
 #: includes/shortcodes/AppointmentFormShortcode.php:128
-#: assets/js/gutenberg-blocks.js:3376
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3374
 msgid "The number of columns in the timepicker."
 msgstr ""
 
@@ -5012,119 +5396,6 @@ msgstr "Детали"
 #, php-format
 msgid "Display %s"
 msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:16
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:25
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:94
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:183
-msgid "Go Premium"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:85
-msgid "Upgrade to Appointment Booking Premium"
-msgstr ""
-
-#. translators: %1$s - <a ... link to demo website>, %2$s - </a>, %3$s - <strong>, %4$s - </strong>
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:103
-#, php-format
-msgid "Want to see and test the PRO features first-hand on the backend? %3$s %1$s Start a free trial %2$s with the PRO plugin version. %4$s"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:116
-msgid "Take full advantage of Appointment Booking with the premium plugin version. Compare the features:"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:123
-msgid "Lite Version"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:124
-msgid "Pro Version"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:130
-msgid "Technical support"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:131
-msgid "Priority support via live chat, email, and ticket system."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:133
-msgid "FAQ"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:134
-msgid "Email, tickets system (we even login to your WordPress to help)"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:138
-msgid "Built-in payment gateways"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:139
-msgid "Already integrated payment gateways for secure online payments and bookings."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:142
-msgid "Direct Bank Transfer, Stripe, Apple Pay, Google Pay, PayPal, more on the way"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:146
-msgid "Extendable with Appointment Booking addons"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:147
-msgid "The facility to connect any extra free or premium Appointment Booking extension."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:154
-msgid "Bookings synchronization to Google Calendar"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:155
-msgid "Sync website bookings to employee's Google Calendar for automatic schedule updates and notifications."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:162
-msgid "Adding bookings manually by site admins"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:163
-msgid "Register new customers manually via the site admin dashboard."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:170
-msgid "Reminders and notifications"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:171
-msgid "Send automated reminders and other notifications before and after the appointment."
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:173
-msgid "Admin, Employee and Custom Email Addresses"
-msgstr ""
-
-#: includes/admin-pages/custom/UpgradeToPremiumPage.php:174
-msgid "Customer, Admin, Employee and Custom Email Addresses"
-msgstr ""
-
-#. translators: %s - is link to the Upgrade to Premium page in admin area.
-#: includes/functions.php:36
-#, php-format
-msgid "<a href=\"%s\">Upgrade to Premium</a> to enable this feature."
-msgstr "<a href=\"%s\">Перейдите на премиум-версию</a>, чтобы воспользоваться этой функцией."
-
-#. translators: $1$s - Plugin name: Appointment Booking Lite, $2$s - WP.org review link, $3$s - WP.org review link.
-#: includes/functions.php:88
-#, php-format
-msgid "Please rate %1$s <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">&#9733;&#9733;&#9733;&#9733;&#9733;</a> on <a href=\"%3$s\" target=\"_blank\" rel=\"noopener\">WordPress.org</a> to make it available to more users. Thank you!"
-msgstr ""
-
-#: includes/functions.php:115
-msgid "Upgrade"
-msgstr "Pro Версия"
 
 #: templates/emails/admin/admin-approved-booking-email.php:12
 #: templates/emails/admin/admin-cancelled-booking-email.php:12
@@ -5266,8 +5537,8 @@ msgid "Service Notice %d"
 msgstr ""
 
 #: templates/emails/notification/default-notification.php:35
-#: assets/js/calendar-page.js:38287
-#: assets/js/calendar-page.js:38297
+#: assets/js/calendar-page.js:38281
+#: assets/js/calendar-page.js:38291
 msgid "Reservation details"
 msgstr ""
 
@@ -5358,6 +5629,26 @@ msgstr "Обязательно для заполнения."
 msgid "empty string"
 msgstr "Пустая строка"
 
+#: templates/private/pages/wizard.php:8
+msgid "Welcome"
+msgstr ""
+
+#: templates/private/pages/wizard.php:13
+msgid "Complete"
+msgstr ""
+
+#: templates/private/pages/wizard.php:71
+msgid "Continue"
+msgstr ""
+
+#: templates/private/pages/wizard.php:74
+msgid "Finish Setup"
+msgstr ""
+
+#: templates/private/pages/wizard.php:84
+msgid "Skip Wizard"
+msgstr ""
+
 #. Translators: %d: Just a number.
 #: templates/service/employees.php:78
 #, php-format
@@ -5426,10 +5717,11 @@ msgid "Edit Reservations"
 msgstr ""
 
 #: templates/shortcodes/booking/step-booking.php:24
-#: assets/js/divi-modules.js:5656
-#: assets/js/elementor-widgets.js:5656
-#: assets/js/gutenberg-blocks.js:6095
-#: assets/js/public.js:5656
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/divi-modules.js:5649
+#: assets/js/elementor-widgets.js:5649
+#: assets/js/gutenberg-blocks.js:6088
+#: assets/js/public.js:5649
 msgid "Making a reservation..."
 msgstr ""
 
@@ -5455,7 +5747,7 @@ msgstr ""
 #: templates/shortcodes/booking/step-checkout.php:126
 #: templates/shortcodes/booking/step-period.php:68
 #: templates/shortcodes/booking/step-service-form.php:192
-#: assets/js/calendar-page.js:45443
+#: assets/js/calendar-page.js:45520
 msgid "Next"
 msgstr ""
 
@@ -5524,202 +5816,7 @@ msgstr "Мы рады сообщить, что ваш запрос на брон
 msgid "No categories matching criteria."
 msgstr ""
 
-#: assets/js/analytics-page.js:16166
-msgid "By year"
-msgstr ""
-
-#: assets/js/analytics-page.js:16172
-msgid "By quarter"
-msgstr ""
-
-#: assets/js/analytics-page.js:16178
-msgid "By month"
-msgstr ""
-
-#: assets/js/analytics-page.js:16184
-msgid "By week"
-msgstr ""
-
-#: assets/js/analytics-page.js:16190
-msgid "By day"
-msgstr ""
-
-#: assets/js/analytics-page.js:16196
-msgid "By hour"
-msgstr ""
-
-#: assets/js/analytics-page.js:16208
-#: assets/js/calendar-page.js:45445
-msgid "Today"
-msgstr "Cегодня"
-
-#: assets/js/analytics-page.js:16211
-msgid "Yesterday"
-msgstr "Вчера"
-
-#: assets/js/analytics-page.js:16214
-msgid "Last week"
-msgstr "Прошлая неделя"
-
-#: assets/js/analytics-page.js:16217
-msgid "Last month"
-msgstr "Прошлый месяц"
-
-#: assets/js/analytics-page.js:16220
-msgid "Last quarter"
-msgstr "Прошлый квартал"
-
-#: assets/js/analytics-page.js:16223
-msgid "This Year"
-msgstr ""
-
-#: assets/js/analytics-page.js:16246
-#: assets/js/analytics-page.js:16294
-#: assets/js/analytics-page.js:16295
-#: assets/js/analytics-page.js:16297
-#: assets/js/analytics-page.js:16300
-msgid "Custom range"
-msgstr ""
-
-#: assets/js/analytics-page.js:33404
-#: assets/js/analytics-page.js:33425
-#: assets/js/analytics-page.js:33443
-#: assets/js/analytics-page.js:33458
-#: assets/js/calendar-page.js:45381
-#: assets/js/calendar-page.js:45402
-#: assets/js/calendar-page.js:45420
-#: assets/js/calendar-page.js:45435
-msgid "All"
-msgstr "Все"
-
-#: assets/js/analytics-page.js:33451
-#: assets/js/calendar-page.js:45428
-msgid "Statuses"
-msgstr ""
-
-#: assets/js/analytics-page.js:45689
-msgid "No data for the selected date range"
-msgstr ""
-
-#: assets/js/analytics-page.js:46240
-#: assets/js/analytics-page.js:46260
-#: assets/js/analytics-page.js:46280
-#: assets/js/analytics-page.js:46300
-#: assets/js/analytics-page.js:46477
-msgid "Total Revenue"
-msgstr ""
-
-#: assets/js/analytics-page.js:46241
-#: assets/js/analytics-page.js:46261
-#: assets/js/analytics-page.js:46281
-#: assets/js/analytics-page.js:46301
-#: assets/js/analytics-page.js:46647
-msgid "Revenue"
-msgstr ""
-
-#: assets/js/analytics-page.js:46320
-#: assets/js/analytics-page.js:46339
-#: assets/js/analytics-page.js:46358
-#: assets/js/analytics-page.js:46377
-msgid "Total Number of Reservations"
-msgstr ""
-
-#: assets/js/analytics-page.js:46321
-#: assets/js/analytics-page.js:46340
-#: assets/js/analytics-page.js:46359
-#: assets/js/analytics-page.js:46378
-msgid "Number of Reservations"
-msgstr ""
-
-#: assets/js/analytics-page.js:46397
-#: assets/js/analytics-page.js:46437
-#: assets/js/analytics-page.js:46535
-msgid "Total Number of Coupons Used"
-msgstr ""
-
-#: assets/js/analytics-page.js:46398
-#: assets/js/analytics-page.js:46438
-msgid "Coupons Usage"
-msgstr ""
-
-#: assets/js/analytics-page.js:46416
-#: assets/js/analytics-page.js:46457
-#: assets/js/analytics-page.js:46538
-msgid "Total Discount Amount"
-msgstr ""
-
-#: assets/js/analytics-page.js:46417
-#: assets/js/analytics-page.js:46458
-msgid "Amount of Discounts"
-msgstr ""
-
-#: assets/js/analytics-page.js:46497
-#: assets/js/analytics-page.js:46550
-msgid "Total Number of Payments"
-msgstr ""
-
-#: assets/js/analytics-page.js:46498
-msgid "Number of Payments"
-msgstr ""
-
-#: assets/js/analytics-page.js:46505
-#: assets/js/analytics-page.js:46520
-msgid "Total Overview"
-msgstr ""
-
-#: assets/js/analytics-page.js:46508
-#: assets/js/analytics-page.js:46523
-msgid "By Services"
-msgstr ""
-
-#: assets/js/analytics-page.js:46511
-#: assets/js/analytics-page.js:46526
-msgid "By Employees"
-msgstr ""
-
-#: assets/js/analytics-page.js:46514
-#: assets/js/analytics-page.js:46529
-msgid "By Locations"
-msgstr ""
-
-#: assets/js/analytics-page.js:46541
-msgid "Number of Coupons Used by Coupon Code"
-msgstr ""
-
-#: assets/js/analytics-page.js:46553
-msgid "Amount by Payment Gateway"
-msgstr ""
-
-#: assets/js/calendar-page.js:38280
-msgid "View Bookings"
-msgstr ""
-
-#: assets/js/calendar-page.js:45444
-msgid "Previous"
-msgstr ""
-
-#: assets/js/calendar-page.js:45446
-msgid "Month"
-msgstr "Месяц"
-
-#: assets/js/calendar-page.js:45447
-msgid "Week"
-msgstr "Неделя"
-
-#: assets/js/calendar-page.js:45448
-msgid "Day"
-msgstr "День"
-
-#: assets/js/calendar-page.js:45450
-msgid "There are no events in this range."
-msgstr "В этом диапазоне нет событий."
-
-#. Translators: %d: Count of hide calendar events.
-#: assets/js/calendar-page.js:45453
-#, js-format
-msgid "+%d more"
-msgstr ""
-
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5731,6 +5828,7 @@ msgstr ""
 msgid "Sun"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5742,6 +5840,7 @@ msgstr ""
 msgid "Mon"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5753,6 +5852,7 @@ msgstr ""
 msgid "Tue"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5764,6 +5864,7 @@ msgstr ""
 msgid "Wed"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5775,6 +5876,7 @@ msgstr ""
 msgid "Thu"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5786,6 +5888,7 @@ msgstr ""
 msgid "Fri"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:475
 #: assets/js/divi-modules.js:526
 #: assets/js/edit-post.js:491
@@ -5797,6 +5900,7 @@ msgstr ""
 msgid "Sat"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5808,6 +5912,7 @@ msgstr ""
 msgid "Sunday"
 msgstr "Воскресенье"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5819,6 +5924,7 @@ msgstr "Воскресенье"
 msgid "Monday"
 msgstr "Понедельник"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5830,6 +5936,7 @@ msgstr "Понедельник"
 msgid "Tuesday"
 msgstr "Вторник"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5841,6 +5948,7 @@ msgstr "Вторник"
 msgid "Wednesday"
 msgstr "Среда"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5852,6 +5960,7 @@ msgstr "Среда"
 msgid "Thursday"
 msgstr "Четверг"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5863,6 +5972,7 @@ msgstr "Четверг"
 msgid "Friday"
 msgstr "Пятница"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:476
 #: assets/js/divi-modules.js:527
 #: assets/js/edit-post.js:492
@@ -5874,6 +5984,7 @@ msgstr "Пятница"
 msgid "Saturday"
 msgstr "Суббота"
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:479
 #: assets/js/divi-modules.js:530
 #: assets/js/edit-post.js:495
@@ -5885,6 +5996,7 @@ msgstr "Суббота"
 msgid "Jan"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:479
 #: assets/js/divi-modules.js:530
 #: assets/js/edit-post.js:495
@@ -5896,6 +6008,7 @@ msgstr ""
 msgid "Feb"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:479
 #: assets/js/divi-modules.js:530
 #: assets/js/edit-post.js:495
@@ -5907,6 +6020,7 @@ msgstr ""
 msgid "Mar"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:1
 #: assets/js/customers-page.js:479
 #: assets/js/divi-modules.js:530
 #: assets/js/edit-post.js:495
@@ -5919,6 +6033,7 @@ msgid "Apr"
 msgstr ""
 
 #. Translators: Month name (short variant, like "Apr").
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5931,6 +6046,7 @@ msgctxt "Month (short)"
 msgid "May"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5942,6 +6058,7 @@ msgstr ""
 msgid "Jun"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5953,6 +6070,7 @@ msgstr ""
 msgid "Jul"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5964,6 +6082,7 @@ msgstr ""
 msgid "Aug"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5975,6 +6094,7 @@ msgstr ""
 msgid "Sep"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5986,6 +6106,7 @@ msgstr ""
 msgid "Oct"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -5997,6 +6118,7 @@ msgstr ""
 msgid "Nov"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:481
 #: assets/js/divi-modules.js:532
 #: assets/js/edit-post.js:497
@@ -6008,6 +6130,7 @@ msgstr ""
 msgid "Dec"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6019,6 +6142,7 @@ msgstr ""
 msgid "January"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6030,6 +6154,7 @@ msgstr ""
 msgid "February"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6041,6 +6166,7 @@ msgstr ""
 msgid "March"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6052,6 +6178,7 @@ msgstr ""
 msgid "April"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6064,6 +6191,7 @@ msgctxt "Month"
 msgid "May"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6075,6 +6203,7 @@ msgstr ""
 msgid "June"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6086,6 +6215,7 @@ msgstr ""
 msgid "July"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6097,6 +6227,7 @@ msgstr ""
 msgid "August"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6108,6 +6239,7 @@ msgstr ""
 msgid "September"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6119,6 +6251,7 @@ msgstr ""
 msgid "October"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6130,6 +6263,7 @@ msgstr ""
 msgid "November"
 msgstr ""
 
+#: assets/blocks/appointment-form/index.js:3
 #: assets/js/customers-page.js:482
 #: assets/js/divi-modules.js:533
 #: assets/js/edit-post.js:498
@@ -6141,314 +6275,533 @@ msgstr ""
 msgid "December"
 msgstr ""
 
-#: assets/js/customers-page.js:497
-#: assets/js/divi-modules.js:6661
-#: assets/js/edit-post.js:1100
-#: assets/js/elementor-widgets.js:6661
-#: assets/js/gutenberg-blocks.js:7100
-#: assets/js/public.js:6661
-#: assets/js/settings-page.js:685
-#: assets/js/widgets-manage-page.js:2911
-msgid "Phone number is invalid."
-msgstr ""
-
-#: assets/js/divi-modules.js:5760
-#: assets/js/divi-modules.js:7644
-#: assets/js/elementor-widgets.js:5760
-#: assets/js/elementor-widgets.js:7644
-#: assets/js/gutenberg-blocks.js:6199
-#: assets/js/gutenberg-blocks.js:8083
-#: assets/js/public.js:5760
-#: assets/js/public.js:7644
-msgid "You will be redirected to a secure page to complete the payment."
-msgstr "Вас будет перенаправлено на защищенную страницу для завершения платежа."
-
-#: assets/js/divi-modules.js:5971
-#: assets/js/elementor-widgets.js:5971
-#: assets/js/gutenberg-blocks.js:6410
-#: assets/js/public.js:5971
-msgid "Subtotal"
-msgstr "Промежуточный итог"
-
-#. Translators: %s: Coupon code.
-#: assets/js/divi-modules.js:5981
-#: assets/js/elementor-widgets.js:5981
-#: assets/js/gutenberg-blocks.js:6420
-#: assets/js/public.js:5981
-#, js-format
-msgid "Coupon: %s"
-msgstr "Купон на скидку: %s"
-
-#: assets/js/divi-modules.js:5993
-#: assets/js/divi-modules.js:8146
-#: assets/js/divi-modules.js:8661
-#: assets/js/elementor-widgets.js:5993
-#: assets/js/elementor-widgets.js:8146
-#: assets/js/elementor-widgets.js:8661
-#: assets/js/gutenberg-blocks.js:6432
-#: assets/js/gutenberg-blocks.js:8585
-#: assets/js/gutenberg-blocks.js:9100
-#: assets/js/public.js:5993
-#: assets/js/public.js:8146
-#: assets/js/public.js:8661
-msgid "Total"
-msgstr "Всего"
-
-#: assets/js/divi-modules.js:6016
-#: assets/js/elementor-widgets.js:6016
-#: assets/js/gutenberg-blocks.js:6455
-#: assets/js/public.js:6016
-msgid "Deposit"
-msgstr "Задаток"
-
-#: assets/js/divi-modules.js:6021
-#: assets/js/elementor-widgets.js:6021
-#: assets/js/gutenberg-blocks.js:6460
-#: assets/js/public.js:6021
-msgid "Paying now"
-msgstr ""
-
-#: assets/js/divi-modules.js:6559
-#: assets/js/elementor-widgets.js:6559
-#: assets/js/gutenberg-blocks.js:6998
-#: assets/js/public.js:6559
-msgid "Coupon code is empty."
-msgstr "Скидочный купон пустой."
-
-#: assets/js/divi-modules.js:6568
-#: assets/js/elementor-widgets.js:6568
-#: assets/js/gutenberg-blocks.js:7007
-#: assets/js/public.js:6568
-msgid "Coupon code applied successfully."
-msgstr ""
-
-#: assets/js/divi-modules.js:6570
-#: assets/js/elementor-widgets.js:6570
-#: assets/js/gutenberg-blocks.js:7009
-#: assets/js/public.js:6570
-msgid "Sorry, your booking is not eligible for this coupon."
-msgstr ""
-
-#. Translators: %s: Business name.
-#: assets/js/divi-modules.js:7574
-#: assets/js/elementor-widgets.js:7574
-#: assets/js/gutenberg-blocks.js:8013
-#: assets/js/public.js:7574
-#, js-format
-msgid "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited."
-msgstr ""
-
-#: assets/js/divi-modules.js:7595
-#: assets/js/elementor-widgets.js:7595
-#: assets/js/gutenberg-blocks.js:8034
-#: assets/js/public.js:7595
-msgid "Credit or debit card"
-msgstr "Кредитная или дебетовая карта"
-
-#: assets/js/divi-modules.js:7599
-#: assets/js/elementor-widgets.js:7599
-#: assets/js/gutenberg-blocks.js:8038
-#: assets/js/public.js:7599
-msgid "or"
-msgstr "или"
-
-#: assets/js/divi-modules.js:7614
-#: assets/js/elementor-widgets.js:7614
-#: assets/js/gutenberg-blocks.js:8053
-#: assets/js/public.js:7614
-msgid "Select iDEAL Bank"
-msgstr "Выберите iDEAL Bank"
-
-#: assets/js/divi-modules.js:7629
-#: assets/js/elementor-widgets.js:7629
-#: assets/js/gutenberg-blocks.js:8068
-#: assets/js/public.js:7629
-msgid "IBAN"
-msgstr "IBAN"
-
-#: assets/js/divi-modules.js:7893
-#: assets/js/elementor-widgets.js:7893
-#: assets/js/gutenberg-blocks.js:8332
-#: assets/js/public.js:7893
-msgid "Payment methods"
-msgstr ""
-
-#: assets/js/divi-modules.js:8105
-#: assets/js/elementor-widgets.js:8105
-#: assets/js/gutenberg-blocks.js:8544
-#: assets/js/public.js:8105
-msgid "Card"
-msgstr "Карта"
-
-#: assets/js/divi-modules.js:10141
-#: assets/js/edit-post.js:7688
-#: assets/js/elementor-widgets.js:10141
-#: assets/js/gutenberg-blocks.js:10580
-#: assets/js/public.js:10141
-msgid "Sorry, but we were unable to allocate time slots for the date you selected."
-msgstr ""
-
-#: assets/js/divi-modules.js:10788
-#: assets/js/elementor-widgets.js:10788
-#: assets/js/gutenberg-blocks.js:11227
-#: assets/js/public.js:10788
-msgid "Sorry, there are no services, employees or locations to book."
-msgstr ""
-
+#. Translators: %s: checkbox label.
 #. Translators: %s: Checkbox label.
-#: assets/js/edit-post.js:9016
-#: assets/js/gutenberg-blocks.js:3220
-#: assets/js/widgets-manage-page.js:2976
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/edit-post.js:9008
+#: assets/js/gutenberg-blocks.js:3218
+#: assets/js/widgets-manage-page.js:2974
 #, js-format
 msgid "To enable this option, you need to check the '%s' box."
 msgstr ""
 
-#: assets/js/edit-post.js:9017
-#: assets/js/gutenberg-blocks.js:3238
-#: assets/js/widgets-manage-page.js:2977
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/edit-post.js:9009
+#: assets/js/gutenberg-blocks.js:3236
+#: assets/js/widgets-manage-page.js:2975
 msgid "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here."
 msgstr ""
 
-#: assets/js/gutenberg-blocks.js:3396
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/gutenberg-blocks.js:3394
 msgid "Colors"
 msgstr ""
 
-#: assets/js/gutenberg-blocks.js:11411
-#: assets/js/gutenberg-blocks.js:11721
-#: assets/js/gutenberg-blocks.js:11992
-#: assets/js/gutenberg-blocks.js:12295
-#: assets/js/gutenberg-blocks.js:12649
-#: assets/js/gutenberg-blocks.js:12772
-#: assets/js/gutenberg-blocks.js:12895
-#: assets/js/gutenberg-blocks.js:13018
-#: assets/js/gutenberg-blocks.js:13141
-#: assets/js/gutenberg-blocks.js:13264
-#: assets/js/gutenberg-blocks.js:13387
-#: assets/js/gutenberg-blocks.js:13510
-#: assets/js/gutenberg-blocks.js:13633
+#: assets/blocks/appointment-form/index.js:6
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:5753
+#: assets/js/divi-modules.js:7637
+#: assets/js/elementor-widgets.js:5753
+#: assets/js/elementor-widgets.js:7637
+#: assets/js/gutenberg-blocks.js:6192
+#: assets/js/gutenberg-blocks.js:8076
+#: assets/js/public.js:5753
+#: assets/js/public.js:7637
+msgid "You will be redirected to a secure page to complete the payment."
+msgstr "Вас будет перенаправлено на защищенную страницу для завершения платежа."
+
+#: assets/blocks/appointment-form/index.js:6
+#: assets/js/divi-modules.js:5964
+#: assets/js/elementor-widgets.js:5964
+#: assets/js/gutenberg-blocks.js:6403
+#: assets/js/public.js:5964
+msgid "Subtotal"
+msgstr "Промежуточный итог"
+
+#. Translators: %s: Coupon code.
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:5974
+#: assets/js/elementor-widgets.js:5974
+#: assets/js/gutenberg-blocks.js:6413
+#: assets/js/public.js:5974
+#, js-format
+msgid "Coupon: %s"
+msgstr "Купон на скидку: %s"
+
+#: assets/blocks/appointment-form/index.js:8
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:5986
+#: assets/js/divi-modules.js:8139
+#: assets/js/divi-modules.js:8654
+#: assets/js/elementor-widgets.js:5986
+#: assets/js/elementor-widgets.js:8139
+#: assets/js/elementor-widgets.js:8654
+#: assets/js/gutenberg-blocks.js:6425
+#: assets/js/gutenberg-blocks.js:8578
+#: assets/js/gutenberg-blocks.js:9093
+#: assets/js/public.js:5986
+#: assets/js/public.js:8139
+#: assets/js/public.js:8654
+msgid "Total"
+msgstr "Всего"
+
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:6561
+#: assets/js/elementor-widgets.js:6561
+#: assets/js/gutenberg-blocks.js:7000
+#: assets/js/public.js:6561
+msgid "Coupon code applied successfully."
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:6563
+#: assets/js/elementor-widgets.js:6563
+#: assets/js/gutenberg-blocks.js:7002
+#: assets/js/public.js:6563
+msgid "Sorry, your booking is not eligible for this coupon."
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/divi-modules.js:6552
+#: assets/js/elementor-widgets.js:6552
+#: assets/js/gutenberg-blocks.js:6991
+#: assets/js/public.js:6552
+msgid "Coupon code is empty."
+msgstr "Скидочный купон пустой."
+
+#: assets/blocks/appointment-form/index.js:8
+#: assets/js/customers-page.js:497
+#: assets/js/divi-modules.js:6654
+#: assets/js/edit-post.js:1103
+#: assets/js/elementor-widgets.js:6654
+#: assets/js/gutenberg-blocks.js:7093
+#: assets/js/public.js:6654
+#: assets/js/settings-page.js:685
+#: assets/js/widgets-manage-page.js:2909
+msgid "Phone number is invalid."
+msgstr ""
+
+#. Translators: %s: Business name.
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7567
+#: assets/js/elementor-widgets.js:7567
+#: assets/js/gutenberg-blocks.js:8006
+#: assets/js/public.js:7567
+#, js-format
+msgid "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited."
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7588
+#: assets/js/elementor-widgets.js:7588
+#: assets/js/gutenberg-blocks.js:8027
+#: assets/js/public.js:7588
+msgid "Credit or debit card"
+msgstr "Кредитная или дебетовая карта"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7592
+#: assets/js/elementor-widgets.js:7592
+#: assets/js/gutenberg-blocks.js:8031
+#: assets/js/public.js:7592
+msgid "or"
+msgstr "или"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7607
+#: assets/js/elementor-widgets.js:7607
+#: assets/js/gutenberg-blocks.js:8046
+#: assets/js/public.js:7607
+msgid "Select iDEAL Bank"
+msgstr "Выберите iDEAL Bank"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7622
+#: assets/js/elementor-widgets.js:7622
+#: assets/js/gutenberg-blocks.js:8061
+#: assets/js/public.js:7622
+msgid "IBAN"
+msgstr "IBAN"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:7886
+#: assets/js/elementor-widgets.js:7886
+#: assets/js/gutenberg-blocks.js:8325
+#: assets/js/public.js:7886
+msgid "Payment methods"
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8098
+#: assets/js/elementor-widgets.js:8098
+#: assets/js/gutenberg-blocks.js:8537
+#: assets/js/public.js:8098
+msgid "Card"
+msgstr "Карта"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8353
+#: assets/js/elementor-widgets.js:8353
+#: assets/js/gutenberg-blocks.js:8792
+#: assets/js/public.js:8353
+msgid "SEPA Direct Debit"
+msgstr "SEPA Direct Debit"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8388
+#: assets/js/elementor-widgets.js:8388
+#: assets/js/gutenberg-blocks.js:8827
+#: assets/js/public.js:8388
+msgid "Bancontact"
+msgstr "Bancontact"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8415
+#: assets/js/elementor-widgets.js:8415
+#: assets/js/gutenberg-blocks.js:8854
+#: assets/js/public.js:8415
+msgid "iDEAL"
+msgstr "iDEAL"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8453
+#: assets/js/elementor-widgets.js:8453
+#: assets/js/gutenberg-blocks.js:8892
+#: assets/js/public.js:8453
+msgid "Giropay"
+msgstr "Giropay"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:8480
+#: assets/js/elementor-widgets.js:8480
+#: assets/js/gutenberg-blocks.js:8919
+#: assets/js/public.js:8480
+msgid "SOFORT"
+msgstr "SOFORT"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:6009
+#: assets/js/elementor-widgets.js:6009
+#: assets/js/gutenberg-blocks.js:6448
+#: assets/js/public.js:6009
+msgid "Deposit"
+msgstr "Задаток"
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:6014
+#: assets/js/elementor-widgets.js:6014
+#: assets/js/gutenberg-blocks.js:6453
+#: assets/js/public.js:6014
+msgid "Paying now"
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:10137
+#: assets/js/edit-post.js:7685
+#: assets/js/elementor-widgets.js:10137
+#: assets/js/gutenberg-blocks.js:10576
+#: assets/js/public.js:10137
+msgid "Sorry, but we were unable to allocate time slots for the date you selected."
+msgstr ""
+
+#: assets/blocks/appointment-form/index.js:10
+#: assets/js/divi-modules.js:10779
+#: assets/js/elementor-widgets.js:10779
+#: assets/js/gutenberg-blocks.js:11218
+#: assets/js/public.js:10779
+msgid "Sorry, there are no services, employees or locations to book."
+msgstr ""
+
+#: assets/js/analytics-page.js:16165
+msgid "By year"
+msgstr ""
+
+#: assets/js/analytics-page.js:16171
+msgid "By quarter"
+msgstr ""
+
+#: assets/js/analytics-page.js:16177
+msgid "By month"
+msgstr ""
+
+#: assets/js/analytics-page.js:16183
+msgid "By week"
+msgstr ""
+
+#: assets/js/analytics-page.js:16189
+msgid "By day"
+msgstr ""
+
+#: assets/js/analytics-page.js:16195
+msgid "By hour"
+msgstr ""
+
+#: assets/js/analytics-page.js:16207
+#: assets/js/calendar-page.js:45522
+msgid "Today"
+msgstr "Cегодня"
+
+#: assets/js/analytics-page.js:16210
+msgid "Yesterday"
+msgstr "Вчера"
+
+#: assets/js/analytics-page.js:16213
+msgid "Last week"
+msgstr "Прошлая неделя"
+
+#: assets/js/analytics-page.js:16216
+msgid "Last month"
+msgstr "Прошлый месяц"
+
+#: assets/js/analytics-page.js:16219
+msgid "Last quarter"
+msgstr "Прошлый квартал"
+
+#: assets/js/analytics-page.js:16222
+msgid "This Year"
+msgstr ""
+
+#: assets/js/analytics-page.js:16245
+#: assets/js/analytics-page.js:16293
+#: assets/js/analytics-page.js:16294
+#: assets/js/analytics-page.js:16296
+#: assets/js/analytics-page.js:16299
+msgid "Custom range"
+msgstr ""
+
+#: assets/js/analytics-page.js:33486
+#: assets/js/analytics-page.js:33507
+#: assets/js/analytics-page.js:33525
+#: assets/js/analytics-page.js:33540
+#: assets/js/calendar-page.js:45458
+#: assets/js/calendar-page.js:45479
+#: assets/js/calendar-page.js:45497
+#: assets/js/calendar-page.js:45512
+msgid "All"
+msgstr "Все"
+
+#: assets/js/analytics-page.js:33533
+#: assets/js/calendar-page.js:45505
+msgid "Statuses"
+msgstr ""
+
+#: assets/js/analytics-page.js:45771
+msgid "No data for the selected date range"
+msgstr ""
+
+#: assets/js/analytics-page.js:46322
+#: assets/js/analytics-page.js:46342
+#: assets/js/analytics-page.js:46362
+#: assets/js/analytics-page.js:46382
+#: assets/js/analytics-page.js:46559
+msgid "Total Revenue"
+msgstr ""
+
+#: assets/js/analytics-page.js:46323
+#: assets/js/analytics-page.js:46343
+#: assets/js/analytics-page.js:46363
+#: assets/js/analytics-page.js:46383
+#: assets/js/analytics-page.js:46729
+msgid "Revenue"
+msgstr ""
+
+#: assets/js/analytics-page.js:46402
+#: assets/js/analytics-page.js:46421
+#: assets/js/analytics-page.js:46440
+#: assets/js/analytics-page.js:46459
+msgid "Total Number of Reservations"
+msgstr ""
+
+#: assets/js/analytics-page.js:46403
+#: assets/js/analytics-page.js:46422
+#: assets/js/analytics-page.js:46441
+#: assets/js/analytics-page.js:46460
+msgid "Number of Reservations"
+msgstr ""
+
+#: assets/js/analytics-page.js:46479
+#: assets/js/analytics-page.js:46519
+#: assets/js/analytics-page.js:46617
+msgid "Total Number of Coupons Used"
+msgstr ""
+
+#: assets/js/analytics-page.js:46480
+#: assets/js/analytics-page.js:46520
+msgid "Coupons Usage"
+msgstr ""
+
+#: assets/js/analytics-page.js:46498
+#: assets/js/analytics-page.js:46539
+#: assets/js/analytics-page.js:46620
+msgid "Total Discount Amount"
+msgstr ""
+
+#: assets/js/analytics-page.js:46499
+#: assets/js/analytics-page.js:46540
+msgid "Amount of Discounts"
+msgstr ""
+
+#: assets/js/analytics-page.js:46579
+#: assets/js/analytics-page.js:46632
+msgid "Total Number of Payments"
+msgstr ""
+
+#: assets/js/analytics-page.js:46580
+msgid "Number of Payments"
+msgstr ""
+
+#: assets/js/analytics-page.js:46587
+#: assets/js/analytics-page.js:46602
+msgid "Total Overview"
+msgstr ""
+
+#: assets/js/analytics-page.js:46590
+#: assets/js/analytics-page.js:46605
+msgid "By Services"
+msgstr ""
+
+#: assets/js/analytics-page.js:46593
+#: assets/js/analytics-page.js:46608
+msgid "By Employees"
+msgstr ""
+
+#: assets/js/analytics-page.js:46596
+#: assets/js/analytics-page.js:46611
+msgid "By Locations"
+msgstr ""
+
+#: assets/js/analytics-page.js:46623
+msgid "Number of Coupons Used by Coupon Code"
+msgstr ""
+
+#: assets/js/analytics-page.js:46635
+msgid "Amount by Payment Gateway"
+msgstr ""
+
+#: assets/js/calendar-page.js:38274
+msgid "View Bookings"
+msgstr ""
+
+#: assets/js/calendar-page.js:45521
+msgid "Previous"
+msgstr ""
+
+#: assets/js/calendar-page.js:45523
+msgid "Month"
+msgstr "Месяц"
+
+#: assets/js/calendar-page.js:45524
+msgid "Week"
+msgstr "Неделя"
+
+#: assets/js/calendar-page.js:45525
+msgid "Day"
+msgstr "День"
+
+#: assets/js/calendar-page.js:45527
+msgid "There are no events in this range."
+msgstr "В этом диапазоне нет событий."
+
+#. Translators: %d: Count of hide calendar events.
+#: assets/js/calendar-page.js:45530
+#, js-format
+msgid "+%d more"
+msgstr ""
+
+#: assets/js/gutenberg-blocks.js:11402
+#: assets/js/gutenberg-blocks.js:11712
+#: assets/js/gutenberg-blocks.js:11983
+#: assets/js/gutenberg-blocks.js:12286
+#: assets/js/gutenberg-blocks.js:12640
+#: assets/js/gutenberg-blocks.js:12763
+#: assets/js/gutenberg-blocks.js:12886
+#: assets/js/gutenberg-blocks.js:13009
+#: assets/js/gutenberg-blocks.js:13132
+#: assets/js/gutenberg-blocks.js:13255
+#: assets/js/gutenberg-blocks.js:13378
+#: assets/js/gutenberg-blocks.js:13501
+#: assets/js/gutenberg-blocks.js:13624
 msgid "appointment"
 msgstr ""
 
-#: includes/admin-pages/custom/WizardPage.php:69
-#: includes/admin-pages/custom/WizardPage.php:76
-msgid "Wizard"
+#: assets/blocks/appointment-form/block.json
+msgctxt "block title"
+msgid "Appointment Form"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:77
-#: templates/private/pages/shortcodes-list.php:21
-msgid "Set up your Appointment Booking plugin in just a few simple steps! This wizard will guide you through adding your first service with the necessary settings. You can add unlimited services, staff members, and locations later."
+#: assets/blocks/appointment-form/block.json
+#: assets/blocks/employee-additional-information/block.json
+#: assets/blocks/employee-contacts/block.json
+#: assets/blocks/employee-content/block.json
+#: assets/blocks/employee-image/block.json
+#: assets/blocks/employee-schedule/block.json
+#: assets/blocks/employee-services-list/block.json
+#: assets/blocks/employee-social-networks/block.json
+#: assets/blocks/employee-title/block.json
+#: assets/blocks/employees-list/block.json
+#: assets/blocks/locations-list/block.json
+#: assets/blocks/service-categories/block.json
+#: assets/blocks/services-list/block.json
+msgctxt "block keyword"
+msgid "appointment"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:79
-#: templates/private/pages/shortcodes-list.php:21
-msgid "Run Wizard"
+#: assets/blocks/employee-additional-information/block.json
+msgctxt "block title"
+msgid "Employee Additional Information"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:80
-msgid "Skip"
+#: assets/blocks/employee-contacts/block.json
+msgctxt "block title"
+msgid "Employee Contact Information"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:213
-msgid "Failed to create a location."
+#: assets/blocks/employee-content/block.json
+msgctxt "block title"
+msgid "Employee Content"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:218
-msgid "Failed to create an employee."
+#: assets/blocks/employee-image/block.json
+msgctxt "block title"
+msgid "Employee Image"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:225
-msgid "Failed to create a service."
+#: assets/blocks/employee-schedule/block.json
+msgctxt "block title"
+msgid "Employee Schedule"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:438
-msgid "Welcome to MotoPress Appointment Booking!"
+#: assets/blocks/employee-services-list/block.json
+msgctxt "block title"
+msgid "Employee Services List"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:439
-msgid "It's great to have you here with us! We'll be guiding you through the setup process to help you get started easily."
+#: assets/blocks/employee-social-networks/block.json
+msgctxt "block title"
+msgid "Employee Social Networks"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:464
-msgid "Where does an appointment take place?"
+#: assets/blocks/employee-title/block.json
+msgctxt "block title"
+msgid "Employee Title"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:465
-msgid "A location is where an appointment takes place, such as a city, area, building, room, or online. Adding a location is required, though you can choose to hide it in the booking form later."
+#: assets/blocks/employees-list/block.json
+msgctxt "block title"
+msgid "Employees List"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:490
-msgid "Who provides a service?"
+#: assets/blocks/locations-list/block.json
+msgctxt "block title"
+msgid "Locations List"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:491
-msgid "An employee is the service provider responsible for the appointment, typically listed by name. Adding an employee is required, though you can choose to hide it in the booking form later."
+#: assets/blocks/service-categories/block.json
+msgctxt "block title"
+msgid "Service Categories"
 msgstr ""
 
-#: includes/handlers/WizardHandler.php:493
-msgid "A schedule for this employee is generated automatically and can be edited later in the Schedules menu."
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:527
-msgid "Describe your service"
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:528
-msgid "A service is the specific offering provided during an appointment. It can be a haircut, consultation, medical checkup, training session, or any other activity booked by a customer."
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:601
-msgid "Booking Page"
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:602
-msgid "Create a draft website page with an appointment booking form."
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:610
-msgid "Define some key configurations for your appointment booking system. The Confirmation Mode option specifies how booking requests are approved."
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:625
-msgid "Setup Complete – Ready to Go!"
-msgstr ""
-
-#: includes/handlers/WizardHandler.php:626
-msgid "Your appointment system is set up with default settings and ready for bookings. You can now also add more services, employees, locations, and customize settings and schedules."
-msgstr ""
-
-#. translators: %1$s is Placeholder for the draft page link.
-#: includes/handlers/WizardHandler.php:628
-#, php-format
-msgid "Your draft page with the form: %1$s"
-msgstr ""
-
-#: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:130
-#: includes/rest/controllers/motopress/appointment/v1/BookingsRestController.php:287
-#: includes/rest/controllers/motopress/appointment/v1/PaymentsRestController.php:124
-msgid "Unable to make a reservation. Your request did not pass the security check."
-msgstr ""
-
-#: templates/private/pages/wizard.php:8
-msgid "Welcome"
-msgstr ""
-
-#: templates/private/pages/wizard.php:13
-msgid "Complete"
-msgstr ""
-
-#: templates/private/pages/wizard.php:71
-msgid "Continue"
-msgstr ""
-
-#: templates/private/pages/wizard.php:74
-msgid "Finish Setup"
-msgstr ""
-
-#: templates/private/pages/wizard.php:84
-msgid "Skip Wizard"
-msgstr ""
-
-#. Plugin Name of the plugin
-#: motopress-appointment.php
-msgid "Appointment Booking Lite"
+#: assets/blocks/services-list/block.json
+msgctxt "block title"
+msgid "Services List"
 msgstr ""

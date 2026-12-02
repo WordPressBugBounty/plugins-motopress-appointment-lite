@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2025-12-05 14:10",
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "assets\/js\/elementor-widgets.js",
     "domain": "messages",
@@ -24,21 +24,6 @@
             ],
             "Zero price\u0004Free": [
                 "\u0394\u03c9\u03c1\u03b5\u03ac\u03bd"
-            ],
-            "Bancontact": [
-                ""
-            ],
-            "iDEAL": [
-                ""
-            ],
-            "Giropay": [
-                ""
-            ],
-            "SEPA Direct Debit": [
-                ""
-            ],
-            "SOFORT": [
-                ""
             ],
             "Making a reservation...": [
                 ""
@@ -157,9 +142,6 @@
             "December": [
                 ""
             ],
-            "Phone number is invalid.": [
-                ""
-            ],
             "You will be redirected to a secure page to complete the payment.": [
                 ""
             ],
@@ -172,19 +154,16 @@
             "Total": [
                 "\u03a3\u03cd\u03bd\u03bf\u03bb\u03bf"
             ],
-            "Deposit": [
-                "\u039a\u03b1\u03c4\u03ac\u03b8\u03b5\u03c3\u03b7"
+            "Coupon code applied successfully.": [
+                ""
             ],
-            "Paying now": [
+            "Sorry, your booking is not eligible for this coupon.": [
                 ""
             ],
             "Coupon code is empty.": [
                 ""
             ],
-            "Coupon code applied successfully.": [
-                ""
-            ],
-            "Sorry, your booking is not eligible for this coupon.": [
+            "Phone number is invalid.": [
                 ""
             ],
             "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
@@ -206,6 +185,27 @@
                 ""
             ],
             "Card": [
+                ""
+            ],
+            "SEPA Direct Debit": [
+                ""
+            ],
+            "Bancontact": [
+                ""
+            ],
+            "iDEAL": [
+                ""
+            ],
+            "Giropay": [
+                ""
+            ],
+            "SOFORT": [
+                ""
+            ],
+            "Deposit": [
+                "\u039a\u03b1\u03c4\u03ac\u03b8\u03b5\u03c3\u03b7"
+            ],
+            "Paying now": [
                 ""
             ],
             "Sorry, but we were unable to allocate time slots for the date you selected.": [

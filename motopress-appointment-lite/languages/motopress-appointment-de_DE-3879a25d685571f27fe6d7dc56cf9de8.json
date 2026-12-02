@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2025-12-05 14:10",
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "assets\/js\/elementor-widgets.js",
     "domain": "messages",
@@ -24,21 +24,6 @@
             ],
             "Zero price\u0004Free": [
                 "Frei"
-            ],
-            "Bancontact": [
-                "Bankverbindung"
-            ],
-            "iDEAL": [
-                "iDEAL"
-            ],
-            "Giropay": [
-                "Giropay"
-            ],
-            "SEPA Direct Debit": [
-                "SEPA-Lastschrift"
-            ],
-            "SOFORT": [
-                "SOFORT"
             ],
             "Making a reservation...": [
                 "Eine Reservierung vornehmen... "
@@ -157,9 +142,6 @@
             "December": [
                 "Dezember"
             ],
-            "Phone number is invalid.": [
-                ""
-            ],
             "You will be redirected to a secure page to complete the payment.": [
                 "Sie werden auf eine sichere Seite weitergeleitet, um Ihre Zahlung abzuschlie\u00dfen."
             ],
@@ -172,20 +154,17 @@
             "Total": [
                 "Gesamt"
             ],
-            "Deposit": [
-                "Anzahlung"
-            ],
-            "Paying now": [
-                ""
-            ],
-            "Coupon code is empty.": [
-                "Der Gutscheincode ist leer."
-            ],
             "Coupon code applied successfully.": [
                 "Gutschein erfolgreich angewendet."
             ],
             "Sorry, your booking is not eligible for this coupon.": [
                 "Ihre Buchung ist leider nicht f\u00fcr diesen Gutschein berechtigt."
+            ],
+            "Coupon code is empty.": [
+                "Der Gutscheincode ist leer."
+            ],
+            "Phone number is invalid.": [
+                ""
             ],
             "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
                 "Indem Sie Ihre IBAN angeben und diese Zahlung best\u00e4tigen, erm\u00e4chtigen Sie (A) %s und Stripe, unseren Zahlungsdienstleister, Anweisungen an Ihre Bank zu senden, um Ihr Konto zu belasten, und (B) Ihre Bank, Ihr Konto gem\u00e4\u00df diesen Anweisungen zu belasten. Sie haben Anspruch auf eine R\u00fcckerstattung von Ihrer Bank gem\u00e4\u00df den Gesch\u00e4ftsbedingungen Ihrer Vereinbarung mit Ihrer Bank. Eine R\u00fcckerstattung muss innerhalb von 8 Wochen ab dem Datum, an dem Ihr Konto belastet wurde, beantragt werden."
@@ -207,6 +186,27 @@
             ],
             "Card": [
                 "Karte"
+            ],
+            "SEPA Direct Debit": [
+                "SEPA-Lastschrift"
+            ],
+            "Bancontact": [
+                "Bankverbindung"
+            ],
+            "iDEAL": [
+                "iDEAL"
+            ],
+            "Giropay": [
+                "Giropay"
+            ],
+            "SOFORT": [
+                "SOFORT"
+            ],
+            "Deposit": [
+                "Anzahlung"
+            ],
+            "Paying now": [
+                ""
             ],
             "Sorry, but we were unable to allocate time slots for the date you selected.": [
                 "Es tut uns leid, aber wir konnten keine Termine f\u00fcr das ausgew\u00e4hlte Datum reservieren."

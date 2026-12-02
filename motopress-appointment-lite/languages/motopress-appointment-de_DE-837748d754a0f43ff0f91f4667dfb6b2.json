@@ -1,0 +1,102 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/employees-list\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "de_DE",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Einstellungen"
+            ],
+            "Employees": [
+                "Mitarbeiter"
+            ],
+            "Order": [
+                "Reihenfolge"
+            ],
+            "Show featured image.": [
+                "Das hervorgehobene Bild anzeigen."
+            ],
+            "Show post title.": [
+                "Den Titel des Beitrags anzeigen."
+            ],
+            "Show post excerpt.": [
+                "Einen Auszug aus dem Beitrag anzeigen."
+            ],
+            "Show contact information.": [
+                "Kontakt-Informationen anzeigen."
+            ],
+            "Show social networks.": [
+                "Soziale Netzwerke anzeigen."
+            ],
+            "Show additional information.": [
+                "Zusatzinformationen anzeigen."
+            ],
+            "Comma-separated slugs or IDs of employees that will be shown.": [
+                "Durch Komma getrennte Slugs oder IDs von Mitarbeitern, die gezeigt werden."
+            ],
+            "Locations": [
+                "Standorte"
+            ],
+            "Comma-separated slugs or IDs of locations.": [
+                "Durch Komma getrennte Slugs oder IDs von Standorten."
+            ],
+            "Posts Per Page": [
+                "Posten pro Seite"
+            ],
+            "Columns Count": [
+                "Spaltenanzahl"
+            ],
+            "The number of columns in the grid.": [
+                "Die Anzahl der Spalten im Raster."
+            ],
+            "Order By": [
+                "Sortieren nach"
+            ],
+            "No order": [
+                "Keine Reihenfolge"
+            ],
+            "Post ID": [
+                "Beitrags-ID"
+            ],
+            "Post author": [
+                "Beitragsautor"
+            ],
+            "Post title": [
+                "Beitragstitel"
+            ],
+            "Post name (post slug)": [
+                "Beitragsname (Beitrag-Slug)"
+            ],
+            "Post date": [
+                "Ver\u00f6ffentlicht"
+            ],
+            "Last modified date": [
+                "Zuletzt ge\u00e4ndert"
+            ],
+            "Random order": [
+                "Zuf\u00e4llige Reihenfolge"
+            ],
+            "Relevance": [
+                "Relevanz"
+            ],
+            "Page order": [
+                "Seitenreihenfolge"
+            ],
+            "Page order and post title": [
+                "Seitenreihenfolge und Titel des Beitrags"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ]
+        }
+    }
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "motopress-appointment/appointment-form",
+  "version": "2.4.10",
+  "title": "Appointment Form",
+  "category": "mpa-gutenberg-blocks",
+  "keywords": [
+    "appointment"
+  ],
+  "textdomain": "motopress-appointment",
+  "supports": {
+    "anchor": true,
+    "customClassName": true
+  },
+  "attributes": {
+    "form_title": {
+      "type": "string",
+      "default": ""
+    },
+    "show_category": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_service": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_location": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_employee": {
+      "type": "boolean",
+      "default": true
+    },
+    "label_category": {
+      "type": "string",
+      "default": ""
+    },
+    "label_service": {
+      "type": "string",
+      "default": ""
+    },
+    "label_location": {
+      "type": "string",
+      "default": ""
+    },
+    "label_employee": {
+      "type": "string",
+      "default": ""
+    },
+    "label_unselected": {
+      "type": "string",
+      "default": ""
+    },
+    "label_option": {
+      "type": "string",
+      "default": ""
+    },
+    "default_category": {
+      "type": "string",
+      "default": ""
+    },
+    "default_service": {
+      "type": "string",
+      "default": ""
+    },
+    "default_location": {
+      "type": "string",
+      "default": ""
+    },
+    "default_employee": {
+      "type": "string",
+      "default": ""
+    },
+    "timepicker_columns": {
+      "type": "number",
+      "default": 3
+    },
+    "show_timepicker_end_time": {
+      "type": "boolean",
+      "default": false
+    },
+    "show_add_to_calendar": {
+      "type": "boolean",
+      "default": true
+    },
+    "form_width": {
+      "type": "string",
+      "default": ""
+    },
+    "primary_color": {
+      "type": "string",
+      "default": ""
+    },
+    "primary_bg_color": {
+      "type": "string",
+      "default": ""
+    },
+    "secondary_color": {
+      "type": "string",
+      "default": ""
+    },
+    "secondary_bg_color": {
+      "type": "string",
+      "default": ""
+    },
+    "buttons_padding": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

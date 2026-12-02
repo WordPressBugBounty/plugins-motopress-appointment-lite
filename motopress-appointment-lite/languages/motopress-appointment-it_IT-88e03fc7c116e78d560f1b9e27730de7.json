@@ -1,0 +1,372 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/appointment-form\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "it_IT",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Impostazioni"
+            ],
+            "Service": [
+                "Servizio"
+            ],
+            "Employee": [
+                "Dipendente"
+            ],
+            "Location": [
+                "Localit\u00e0"
+            ],
+            "\u2014 Select \u2014": [
+                "\u2014 Selezionare \u2014"
+            ],
+            "Form Width": [
+                ""
+            ],
+            "Example: 100%": [
+                ""
+            ],
+            "Primary Text Color": [
+                ""
+            ],
+            "Primary Background Color": [
+                ""
+            ],
+            "Secondary Text Color": [
+                ""
+            ],
+            "Secondary Background Color": [
+                ""
+            ],
+            "Buttons Padding": [
+                ""
+            ],
+            "Example: 5px 10px": [
+                ""
+            ],
+            "\u2014 Unselected \u2014": [
+                "\u2014 Deselezionato \u2014"
+            ],
+            "Form Title": [
+                "Titolo del modulo"
+            ],
+            "ID of the selected service.": [
+                "ID del servizio selezionato."
+            ],
+            "Show Category?": [
+                "Mostrare categoria?"
+            ],
+            "Show the service category field in the form.": [
+                "Mostra il campo della categoria servizio nel modulo."
+            ],
+            "Show Service?": [
+                ""
+            ],
+            "Show the service field in the form.": [
+                ""
+            ],
+            "Show Location?": [
+                "Mostrare la posizione?"
+            ],
+            "Show the location field in the form.": [
+                "Mostra il campo della posizione nel modulo."
+            ],
+            "Show Employee?": [
+                "Mostrare il dipendente?"
+            ],
+            "Show the employee field in the form.": [
+                "Mostra il campo del dipendente nel modulo."
+            ],
+            "Category Field Label": [
+                "Etichetta del campo della categoria"
+            ],
+            "Service Category": [
+                "Categoria servizio"
+            ],
+            "Custom label for the service category field.": [
+                "Etichetta personalizzata per il campo della categoria servizio."
+            ],
+            "Service Field Label": [
+                "Etichetta del campo del servizio"
+            ],
+            "Custom label for the service field.": [
+                "Etichetta personalizzata per il campo del servizio."
+            ],
+            "Location Field Label": [
+                "Etichetta del campo della posizione"
+            ],
+            "Custom label for the location field.": [
+                "Etichetta personalizzata per il campo della posizione."
+            ],
+            "Employee Field Label": [
+                "Etichetta del campo del dipendente"
+            ],
+            "Custom label for the employee field.": [
+                "Etichetta personalizzata per il campo del dipendente."
+            ],
+            "Unselected Service": [
+                "Deseleziona il servizio"
+            ],
+            "Custom label for the unselected service field.": [
+                "Etichetta personalizzata per il campo del servizio deselezionato."
+            ],
+            "Unselected Option": [
+                "Opzione deselezionata"
+            ],
+            "\u2014 Any \u2014": [
+                "\u2014 Qualsiasi \u2014"
+            ],
+            "Slug of the selected service category.": [
+                "Slug della categoria del servizio selezionata."
+            ],
+            "ID of the selected location.": [
+                "ID della posizione selezionata."
+            ],
+            "ID of the selected employee.": [
+                "ID del dipendente selezionato."
+            ],
+            "Timepicker Columns Count": [
+                "Conteggio delle colonne del selettore temporale"
+            ],
+            "Show End Time?": [
+                "Mostrare la data di fine?"
+            ],
+            "Show the time when the appointment ends.": [
+                "Mostra l'orario al termine dell'appuntamento."
+            ],
+            "Show 'Add to Your Calendar?' section.": [
+                ""
+            ],
+            "Allow customers to add an appointment to their own Google, Apple, Outlook, or Yahoo calendar.": [
+                ""
+            ],
+            "Custom label for the unselected service category, location and employee fields.": [
+                "Etichetta personalizzata per la categoria, la posizione e il dipendente del servizio deselezionato."
+            ],
+            "These options only affect what you see on the front end.": [
+                ""
+            ],
+            "Left to pay": [
+                "Da pagare"
+            ],
+            "Clients": [
+                "Clienti"
+            ],
+            "All day": [
+                "Tutto il giorno"
+            ],
+            "Remove": [
+                "Rimuovere"
+            ],
+            "Zero price\u0004Free": [
+                "Liberamente"
+            ],
+            "The number of columns in the timepicker.": [
+                "Il numero di colonne del selettore temporale."
+            ],
+            "Making a reservation...": [
+                "Prenotazione in corso..."
+            ],
+            "Sun": [
+                "Dom"
+            ],
+            "Mon": [
+                "Lun"
+            ],
+            "Tue": [
+                "Mar"
+            ],
+            "Wed": [
+                "Mer"
+            ],
+            "Thu": [
+                "Gio"
+            ],
+            "Fri": [
+                "Ven"
+            ],
+            "Sat": [
+                "Sab"
+            ],
+            "Sunday": [
+                "Domenica"
+            ],
+            "Monday": [
+                "Luned\u00ec"
+            ],
+            "Tuesday": [
+                "Marted\u00ec"
+            ],
+            "Wednesday": [
+                "Mercoled\u00ec"
+            ],
+            "Thursday": [
+                "Gioved\u00ec"
+            ],
+            "Friday": [
+                "Venerd\u00ec"
+            ],
+            "Saturday": [
+                "Sabato"
+            ],
+            "Jan": [
+                "Gen"
+            ],
+            "Feb": [
+                "Feb"
+            ],
+            "Mar": [
+                "Mar"
+            ],
+            "Apr": [
+                "Apr"
+            ],
+            "Month (short)\u0004May": [
+                "Mag"
+            ],
+            "Jun": [
+                "Giu"
+            ],
+            "Jul": [
+                "Lug"
+            ],
+            "Aug": [
+                "Ago"
+            ],
+            "Sep": [
+                "Sett"
+            ],
+            "Oct": [
+                "Ott"
+            ],
+            "Nov": [
+                "Nov"
+            ],
+            "Dec": [
+                "Dic"
+            ],
+            "January": [
+                "Gennaio"
+            ],
+            "February": [
+                "Febbraio"
+            ],
+            "March": [
+                "Marzo"
+            ],
+            "April": [
+                "Aprile"
+            ],
+            "Month\u0004May": [
+                "Maggio"
+            ],
+            "June": [
+                "Giugno"
+            ],
+            "July": [
+                "Luglio"
+            ],
+            "August": [
+                "Agosto"
+            ],
+            "September": [
+                "Settembre"
+            ],
+            "October": [
+                "Ottobre"
+            ],
+            "November": [
+                "Novembre"
+            ],
+            "December": [
+                "Dicembre"
+            ],
+            "To enable this option, you need to check the '%s' box.": [
+                ""
+            ],
+            "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
+                ""
+            ],
+            "Colors": [
+                ""
+            ],
+            "You will be redirected to a secure page to complete the payment.": [
+                "Sarai reindirizzato ad una pagina sicura per completare il pagamento."
+            ],
+            "Subtotal": [
+                "Subtotale"
+            ],
+            "Coupon: %s": [
+                "Codice: %s"
+            ],
+            "Total": [
+                "Totale"
+            ],
+            "Coupon code applied successfully.": [
+                "Codice coupon applicato con successo."
+            ],
+            "Sorry, your booking is not eligible for this coupon.": [
+                "Ci dispiace, la tua prenotazione non \u00e8 idonea per questo coupon."
+            ],
+            "Coupon code is empty.": [
+                "Codice sconto vuoto."
+            ],
+            "Phone number is invalid.": [
+                ""
+            ],
+            "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
+                "Fornendo il tuo IBAN e confermando questo pagamento, autorizzi (A) %s e Stripe, il nostro fornitore di servizi di pagamento, a inviare istruzioni alla tua banca per addebitare il tuo conto e (B) la tua banca ad addebitare il tuo conto in conformit\u00e0 con tali istruzioni. Hai diritto a un rimborso dalla tua banca in base ai termini e alle condizioni del tuo accordo con la tua banca. Un rimborso deve essere richiesto entro 8 settimane dalla data in cui il tuo conto \u00e8 stato addebitato."
+            ],
+            "Credit or debit card": [
+                "Carta di credito o di debito"
+            ],
+            "or": [
+                "o"
+            ],
+            "Select iDEAL Bank": [
+                "Seleziona iDEAL Bank"
+            ],
+            "IBAN": [
+                "IBAN"
+            ],
+            "Payment methods": [
+                ""
+            ],
+            "Card": [
+                "Carta"
+            ],
+            "SEPA Direct Debit": [
+                "Addebito diretto SEPA"
+            ],
+            "Bancontact": [
+                "Bancontact"
+            ],
+            "iDEAL": [
+                "iDEAL"
+            ],
+            "Giropay": [
+                "Giropay"
+            ],
+            "SOFORT": [
+                "SOFORT"
+            ],
+            "Deposit": [
+                "Deposito"
+            ],
+            "Paying now": [
+                ""
+            ],
+            "Sorry, but we were unable to allocate time slots for the date you selected.": [
+                "Siamo spiacenti, ma non siamo stati in grado di assegnare le fasce orarie per la data selezionata."
+            ],
+            "Sorry, there are no services, employees or locations to book.": [
+                "Siamo spiacenti, non ci sono servizi, dipendenti o luoghi da prenotare."
+            ]
+        }
+    }
+}

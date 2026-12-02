@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "motopress-appointment/locations-list",
+  "version": "2.4.10",
+  "title": "Locations List",
+  "category": "mpa-gutenberg-blocks",
+  "keywords": [
+    "appointment"
+  ],
+  "textdomain": "motopress-appointment",
+  "supports": {
+    "anchor": true,
+    "customClassName": true
+  },
+  "attributes": {
+    "show_image": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_title": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_excerpt": {
+      "type": "boolean",
+      "default": true
+    },
+    "locations": {
+      "type": "string",
+      "default": ""
+    },
+    "categories": {
+      "type": "string",
+      "default": ""
+    },
+    "posts_per_page": {
+      "type": "number",
+      "default": 3
+    },
+    "columns_count": {
+      "type": "number",
+      "default": 3
+    },
+    "orderby": {
+      "type": "string",
+      "default": "none"
+    },
+    "order": {
+      "type": "string",
+      "default": "desc"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,372 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/appointment-form\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Settings": [
+                "R\u00e9glages"
+            ],
+            "Service": [
+                "Service"
+            ],
+            "Employee": [
+                "Employ\u00e9"
+            ],
+            "Location": [
+                "Localisation"
+            ],
+            "\u2014 Select \u2014": [
+                "\u2014 S\u00e9lectionner \u2014"
+            ],
+            "Form Width": [
+                ""
+            ],
+            "Example: 100%": [
+                ""
+            ],
+            "Primary Text Color": [
+                ""
+            ],
+            "Primary Background Color": [
+                ""
+            ],
+            "Secondary Text Color": [
+                ""
+            ],
+            "Secondary Background Color": [
+                ""
+            ],
+            "Buttons Padding": [
+                ""
+            ],
+            "Example: 5px 10px": [
+                ""
+            ],
+            "\u2014 Unselected \u2014": [
+                "\u2014 D\u00e9s\u00e9lectionn\u00e9 \u2014"
+            ],
+            "Form Title": [
+                "Titre du formulaire"
+            ],
+            "ID of the selected service.": [
+                "ID du service s\u00e9lectionn\u00e9."
+            ],
+            "Show Category?": [
+                "Afficher la cat\u00e9gorie ?"
+            ],
+            "Show the service category field in the form.": [
+                "Afficher le champ de la cat\u00e9gorie de service dans le formulaire."
+            ],
+            "Show Service?": [
+                ""
+            ],
+            "Show the service field in the form.": [
+                ""
+            ],
+            "Show Location?": [
+                "Afficher l'emplacement ?"
+            ],
+            "Show the location field in the form.": [
+                "Afficher le champ de localisation dans le formulaire."
+            ],
+            "Show Employee?": [
+                "Afficher l'employ\u00e9 ?"
+            ],
+            "Show the employee field in the form.": [
+                "Afficher le champ des employ\u00e9s dans le formulaire."
+            ],
+            "Category Field Label": [
+                "\u00c9tiquette de champ de cat\u00e9gorie"
+            ],
+            "Service Category": [
+                "Cat\u00e9gorie de service"
+            ],
+            "Custom label for the service category field.": [
+                "\u00c9tiquette personnalis\u00e9e pour le champ de cat\u00e9gorie de service."
+            ],
+            "Service Field Label": [
+                "Libell\u00e9 du champ de service"
+            ],
+            "Custom label for the service field.": [
+                "Libell\u00e9 personnalis\u00e9 pour le champ service."
+            ],
+            "Location Field Label": [
+                "Libell\u00e9 du champ d'emplacement"
+            ],
+            "Custom label for the location field.": [
+                "Libell\u00e9 personnalis\u00e9 pour le champ d'emplacement."
+            ],
+            "Employee Field Label": [
+                "Libell\u00e9 du champ Employ\u00e9"
+            ],
+            "Custom label for the employee field.": [
+                "Libell\u00e9 personnalis\u00e9 pour le champ Employ\u00e9."
+            ],
+            "Unselected Service": [
+                "Service non s\u00e9lectionn\u00e9"
+            ],
+            "Custom label for the unselected service field.": [
+                "Libell\u00e9 personnalis\u00e9 pour le champ de service non s\u00e9lectionn\u00e9."
+            ],
+            "Unselected Option": [
+                "Option non s\u00e9lectionn\u00e9e"
+            ],
+            "\u2014 Any \u2014": [
+                "\u2014 N'importe quel \u2014"
+            ],
+            "Slug of the selected service category.": [
+                "Slug de la cat\u00e9gorie de service s\u00e9lectionn\u00e9e."
+            ],
+            "ID of the selected location.": [
+                "ID de l'emplacement s\u00e9lectionn\u00e9."
+            ],
+            "ID of the selected employee.": [
+                "ID de l'employ\u00e9 s\u00e9lectionn\u00e9."
+            ],
+            "Timepicker Columns Count": [
+                "Nombre de colonnes du s\u00e9lecteur de temps"
+            ],
+            "Show End Time?": [
+                "Afficher l'heure de fin ?"
+            ],
+            "Show the time when the appointment ends.": [
+                "Montrer l'heure \u00e0 laquelle le rendez-vous se termine."
+            ],
+            "Show 'Add to Your Calendar?' section.": [
+                ""
+            ],
+            "Allow customers to add an appointment to their own Google, Apple, Outlook, or Yahoo calendar.": [
+                ""
+            ],
+            "Custom label for the unselected service category, location and employee fields.": [
+                "Libell\u00e9 personnalis\u00e9 pour la cat\u00e9gorie de service, l'emplacement et les champs employ\u00e9s non s\u00e9lectionn\u00e9s."
+            ],
+            "These options only affect what you see on the front end.": [
+                ""
+            ],
+            "Left to pay": [
+                "Reste \u00e0 payer"
+            ],
+            "Clients": [
+                "Clients"
+            ],
+            "All day": [
+                "Toute la journ\u00e9e"
+            ],
+            "Remove": [
+                "Supprimer"
+            ],
+            "Zero price\u0004Free": [
+                "Disponible"
+            ],
+            "The number of columns in the timepicker.": [
+                "Le nombre de colonnes dans le s\u00e9lecteur de temps."
+            ],
+            "Making a reservation...": [
+                "Faire une r\u00e9servation..."
+            ],
+            "Sun": [
+                "Dim"
+            ],
+            "Mon": [
+                "Lun"
+            ],
+            "Tue": [
+                "Mar"
+            ],
+            "Wed": [
+                "Mer"
+            ],
+            "Thu": [
+                "Jeu"
+            ],
+            "Fri": [
+                "Ven"
+            ],
+            "Sat": [
+                "Sam"
+            ],
+            "Sunday": [
+                "Dimanche"
+            ],
+            "Monday": [
+                "Lundi"
+            ],
+            "Tuesday": [
+                "Mardi"
+            ],
+            "Wednesday": [
+                "Mercredi"
+            ],
+            "Thursday": [
+                "Jeudi"
+            ],
+            "Friday": [
+                "Vendredi"
+            ],
+            "Saturday": [
+                "Samedi"
+            ],
+            "Jan": [
+                "janv."
+            ],
+            "Feb": [
+                "f\u00e9vr."
+            ],
+            "Mar": [
+                "mars"
+            ],
+            "Apr": [
+                "avr."
+            ],
+            "Month (short)\u0004May": [
+                "mai"
+            ],
+            "Jun": [
+                "juin"
+            ],
+            "Jul": [
+                "juil."
+            ],
+            "Aug": [
+                "ao\u00fbt"
+            ],
+            "Sep": [
+                "sept."
+            ],
+            "Oct": [
+                "oct."
+            ],
+            "Nov": [
+                "nov."
+            ],
+            "Dec": [
+                "d\u00e9c."
+            ],
+            "January": [
+                "Janvier"
+            ],
+            "February": [
+                "F\u00e9vrier"
+            ],
+            "March": [
+                "Mars"
+            ],
+            "April": [
+                "Avril"
+            ],
+            "Month\u0004May": [
+                "Mai"
+            ],
+            "June": [
+                "Juin"
+            ],
+            "July": [
+                "Juillet"
+            ],
+            "August": [
+                "Ao\u00fbt"
+            ],
+            "September": [
+                "Septembre"
+            ],
+            "October": [
+                "Octobre"
+            ],
+            "November": [
+                "Novembre"
+            ],
+            "December": [
+                "D\u00e9cembre"
+            ],
+            "To enable this option, you need to check the '%s' box.": [
+                ""
+            ],
+            "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
+                ""
+            ],
+            "Colors": [
+                ""
+            ],
+            "You will be redirected to a secure page to complete the payment.": [
+                "Vous allez \u00eatre redirig\u00e9 vers une page s\u00e9curis\u00e9e pour terminer le paiement."
+            ],
+            "Subtotal": [
+                "Sous-total"
+            ],
+            "Coupon: %s": [
+                "Coupon : %s"
+            ],
+            "Total": [
+                "Total"
+            ],
+            "Coupon code applied successfully.": [
+                "Code de coupon appliqu\u00e9 avec succ\u00e8s."
+            ],
+            "Sorry, your booking is not eligible for this coupon.": [
+                "D\u00e9sol\u00e9, votre r\u00e9servation n'est pas \u00e9ligible pour ce coupon."
+            ],
+            "Coupon code is empty.": [
+                "Le code de coupon est vide."
+            ],
+            "Phone number is invalid.": [
+                ""
+            ],
+            "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
+                "En fournissant votre IBAN et en confirmant ce paiement, vous autorisez (A) %s et Stripe, notre prestataire de services de paiement, \u00e0 envoyer des instructions \u00e0 votre banque pour d\u00e9biter votre compte et (B) votre banque \u00e0 d\u00e9biter votre compte conform\u00e9ment \u00e0 ces instructions. Vous avez droit \u00e0 un remboursement de votre banque selon les termes et conditions de votre accord avec votre banque. Un remboursement doit \u00eatre r\u00e9clam\u00e9 dans les 8 semaines suivant la date \u00e0 laquelle votre compte a \u00e9t\u00e9 d\u00e9bit\u00e9."
+            ],
+            "Credit or debit card": [
+                "Carte de cr\u00e9dit ou de d\u00e9bit"
+            ],
+            "or": [
+                "ou"
+            ],
+            "Select iDEAL Bank": [
+                "S\u00e9lectionnez iDEAL Bank"
+            ],
+            "IBAN": [
+                "IBAN"
+            ],
+            "Payment methods": [
+                ""
+            ],
+            "Card": [
+                "Carte"
+            ],
+            "SEPA Direct Debit": [
+                "Pr\u00e9l\u00e8vement SEPA"
+            ],
+            "Bancontact": [
+                "Bancontact"
+            ],
+            "iDEAL": [
+                "iDEAL"
+            ],
+            "Giropay": [
+                "Giropay"
+            ],
+            "SOFORT": [
+                "SOFORT"
+            ],
+            "Deposit": [
+                "Acompte"
+            ],
+            "Paying now": [
+                ""
+            ],
+            "Sorry, but we were unable to allocate time slots for the date you selected.": [
+                "D\u00e9sol\u00e9, mais nous n'avons pas pu attribuer de cr\u00e9neaux horaires pour la date que vous avez s\u00e9lectionn\u00e9e."
+            ],
+            "Sorry, there are no services, employees or locations to book.": [
+                "D\u00e9sol\u00e9, il n'y a pas de services, d'employ\u00e9s ou d'endroits \u00e0 r\u00e9server."
+            ]
+        }
+    }
+}

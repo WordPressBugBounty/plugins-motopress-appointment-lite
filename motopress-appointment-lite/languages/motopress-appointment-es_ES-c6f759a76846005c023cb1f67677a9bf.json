@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2025-12-05 14:10",
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "assets\/js\/divi-modules.js",
     "domain": "messages",
@@ -24,21 +24,6 @@
             ],
             "Zero price\u0004Free": [
                 "Disponible"
-            ],
-            "Bancontact": [
-                "Bancontact"
-            ],
-            "iDEAL": [
-                "iDEAL"
-            ],
-            "Giropay": [
-                "Giropay"
-            ],
-            "SEPA Direct Debit": [
-                "D\u00e9bito directo SEPA"
-            ],
-            "SOFORT": [
-                "SOFORT"
             ],
             "Making a reservation...": [
                 "Hacer una reserva..."
@@ -157,9 +142,6 @@
             "December": [
                 "Diciembre"
             ],
-            "Phone number is invalid.": [
-                ""
-            ],
             "You will be redirected to a secure page to complete the payment.": [
                 "Ser\u00e1s redirigido a una p\u00e1gina segura para completar el pago."
             ],
@@ -172,20 +154,17 @@
             "Total": [
                 "Total"
             ],
-            "Deposit": [
-                "Dep\u00f3sito"
-            ],
-            "Paying now": [
-                ""
-            ],
-            "Coupon code is empty.": [
-                "El c\u00f3digo del cup\u00f3n est\u00e1 vacio."
-            ],
             "Coupon code applied successfully.": [
                 "C\u00f3digo de cup\u00f3n aplicado con \u00e9xito."
             ],
             "Sorry, your booking is not eligible for this coupon.": [
                 "Lo sentimos, su reserva no es elegible para este cup\u00f3n."
+            ],
+            "Coupon code is empty.": [
+                "El c\u00f3digo del cup\u00f3n est\u00e1 vacio."
+            ],
+            "Phone number is invalid.": [
+                ""
             ],
             "By providing your IBAN and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.": [
                 "Al proporcionar su IBAN y confirmar este pago, usted autoriza (A) %s y Stripe, nuestro proveedor de servicios de pago, a enviar instrucciones a su banco para que cargue el importe en su cuenta y (B) a su banco para que cargue el importe en su cuenta de acuerdo con dichas instrucciones. Usted tiene derecho a un reembolso de su banco en virtud de los t\u00e9rminos y condiciones de su acuerdo con su banco. El reembolso debe reclamarse en un plazo de 8 semanas a partir de la fecha en que se haya hecho el cargo en su cuenta."
@@ -207,6 +186,27 @@
             ],
             "Card": [
                 "Tarjeta"
+            ],
+            "SEPA Direct Debit": [
+                "D\u00e9bito directo SEPA"
+            ],
+            "Bancontact": [
+                "Bancontact"
+            ],
+            "iDEAL": [
+                "iDEAL"
+            ],
+            "Giropay": [
+                "Giropay"
+            ],
+            "SOFORT": [
+                "SOFORT"
+            ],
+            "Deposit": [
+                "Dep\u00f3sito"
+            ],
+            "Paying now": [
+                ""
             ],
             "Sorry, but we were unable to allocate time slots for the date you selected.": [
                 "Lo sentimos, pero no hemos podido asignar franjas horarias para la fecha que ha seleccionado."

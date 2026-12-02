@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2025-12-05 14:10",
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "assets\/js\/edit-post.js",
     "domain": "messages",
@@ -148,16 +148,16 @@
             "December": [
                 ""
             ],
-            "Phone number is invalid.": [
-                ""
-            ],
-            "Sorry, but we were unable to allocate time slots for the date you selected.": [
-                ""
-            ],
             "To enable this option, you need to check the '%s' box.": [
                 ""
             ],
             "To enable booking for the specific service only, select the service below first, then uncheck the 'Service' box here.": [
+                ""
+            ],
+            "Phone number is invalid.": [
+                ""
+            ],
+            "Sorry, but we were unable to allocate time slots for the date you selected.": [
                 ""
             ]
         }

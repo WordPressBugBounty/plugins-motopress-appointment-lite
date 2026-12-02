@@ -6539,7 +6539,6 @@
 	      's': 'ss',
 	      'u': 'SSS' // this is a close approximation
 	    };
-
 	    function transformPHPTimeFormatToMomentFormat(phpFormat) {
 	      let momentFormat = phpFormat;
 	      for (let key in formatMapping) {
@@ -6619,7 +6618,7 @@
 	  if (null == r) return {};
 	  var t = {};
 	  for (var n in r) if ({}.hasOwnProperty.call(r, n)) {
-	    if (e.indexOf(n) >= 0) continue;
+	    if (-1 !== e.indexOf(n)) continue;
 	    t[n] = r[n];
 	  }
 	  return t;
@@ -6632,7 +6631,7 @@
 	    i = _objectWithoutPropertiesLoose(e, t);
 	  if (Object.getOwnPropertySymbols) {
 	    var n = Object.getOwnPropertySymbols(e);
-	    for (r = 0; r < n.length; r++) o = n[r], t.indexOf(o) >= 0 || {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
+	    for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
 	  }
 	  return i;
 	}
@@ -7735,7 +7734,7 @@
 	var objectProto$g = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$e = objectProto$g.hasOwnProperty;
+	var hasOwnProperty$d = objectProto$g.hasOwnProperty;
 
 	/**
 	 * Used to resolve the
@@ -7755,7 +7754,7 @@
 	 * @returns {string} Returns the raw `toStringTag`.
 	 */
 	function getRawTag$1(value) {
-	  var isOwn = hasOwnProperty$e.call(value, symToStringTag$1),
+	  var isOwn = hasOwnProperty$d.call(value, symToStringTag$1),
 	      tag = value[symToStringTag$1];
 
 	  try {
@@ -12914,11 +12913,11 @@
 	var funcToString$1 = funcProto$1.toString;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$d = objectProto$e.hasOwnProperty;
+	var hasOwnProperty$c = objectProto$e.hasOwnProperty;
 
 	/** Used to detect if a method is native. */
 	var reIsNative = RegExp('^' +
-	  funcToString$1.call(hasOwnProperty$d).replace(reRegExpChar, '\\$&')
+	  funcToString$1.call(hasOwnProperty$c).replace(reRegExpChar, '\\$&')
 	  .replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, '$1.*?') + '$'
 	);
 
@@ -13032,7 +13031,7 @@
 	var objectProto$d = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$c = objectProto$d.hasOwnProperty;
+	var hasOwnProperty$b = objectProto$d.hasOwnProperty;
 
 	/**
 	 * Gets the hash value for `key`.
@@ -13049,7 +13048,7 @@
 	    var result = data[key];
 	    return result === HASH_UNDEFINED$2 ? undefined : result;
 	  }
-	  return hasOwnProperty$c.call(data, key) ? data[key] : undefined;
+	  return hasOwnProperty$b.call(data, key) ? data[key] : undefined;
 	}
 
 	var _hashGet = hashGet$1;
@@ -13060,7 +13059,7 @@
 	var objectProto$c = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$b = objectProto$c.hasOwnProperty;
+	var hasOwnProperty$a = objectProto$c.hasOwnProperty;
 
 	/**
 	 * Checks if a hash value for `key` exists.
@@ -13073,7 +13072,7 @@
 	 */
 	function hashHas$1(key) {
 	  var data = this.__data__;
-	  return nativeCreate$1 ? (data[key] !== undefined) : hasOwnProperty$b.call(data, key);
+	  return nativeCreate$1 ? (data[key] !== undefined) : hasOwnProperty$a.call(data, key);
 	}
 
 	var _hashHas = hashHas$1;
@@ -13917,7 +13916,7 @@
 	var objectProto$a = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$a = objectProto$a.hasOwnProperty;
+	var hasOwnProperty$9 = objectProto$a.hasOwnProperty;
 
 	/** Built-in value references. */
 	var propertyIsEnumerable = objectProto$a.propertyIsEnumerable;
@@ -13941,7 +13940,7 @@
 	 * // => false
 	 */
 	var isArguments$3 = baseIsArguments(function() { return arguments; }()) ? baseIsArguments : function(value) {
-	  return isObjectLike$5(value) && hasOwnProperty$a.call(value, 'callee') &&
+	  return isObjectLike$5(value) && hasOwnProperty$9.call(value, 'callee') &&
 	    !propertyIsEnumerable.call(value, 'callee');
 	};
 
@@ -14169,7 +14168,7 @@
 	var objectProto$9 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$9 = objectProto$9.hasOwnProperty;
+	var hasOwnProperty$8 = objectProto$9.hasOwnProperty;
 
 	/**
 	 * Creates an array of the enumerable property names of the array-like `value`.
@@ -14189,7 +14188,7 @@
 	      length = result.length;
 
 	  for (var key in value) {
-	    if ((inherited || hasOwnProperty$9.call(value, key)) &&
+	    if ((inherited || hasOwnProperty$8.call(value, key)) &&
 	        !(skipIndexes && (
 	           // Safari 9 has enumerable `arguments.length` in strict mode.
 	           key == 'length' ||
@@ -14259,7 +14258,7 @@
 	var objectProto$7 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$8 = objectProto$7.hasOwnProperty;
+	var hasOwnProperty$7 = objectProto$7.hasOwnProperty;
 
 	/**
 	 * The base implementation of `_.keys` which doesn't treat sparse arrays as dense.
@@ -14274,7 +14273,7 @@
 	  }
 	  var result = [];
 	  for (var key in Object(object)) {
-	    if (hasOwnProperty$8.call(object, key) && key != 'constructor') {
+	    if (hasOwnProperty$7.call(object, key) && key != 'constructor') {
 	      result.push(key);
 	    }
 	  }
@@ -14347,7 +14346,7 @@
 	var objectProto$6 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$7 = objectProto$6.hasOwnProperty;
+	var hasOwnProperty$6 = objectProto$6.hasOwnProperty;
 
 	/**
 	 * A specialized version of `baseIsEqualDeep` for objects with support for
@@ -14375,7 +14374,7 @@
 	  var index = objLength;
 	  while (index--) {
 	    var key = objProps[index];
-	    if (!(isPartial ? key in other : hasOwnProperty$7.call(other, key))) {
+	    if (!(isPartial ? key in other : hasOwnProperty$6.call(other, key))) {
 	      return false;
 	    }
 	  }
@@ -14541,7 +14540,7 @@
 	var objectProto$5 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$6 = objectProto$5.hasOwnProperty;
+	var hasOwnProperty$5 = objectProto$5.hasOwnProperty;
 
 	/**
 	 * A specialized version of `baseIsEqual` for arrays and objects which performs
@@ -14584,8 +14583,8 @@
 	      : equalByTag(object, other, objTag, bitmask, customizer, equalFunc, stack);
 	  }
 	  if (!(bitmask & COMPARE_PARTIAL_FLAG$2)) {
-	    var objIsWrapped = objIsObj && hasOwnProperty$6.call(object, '__wrapped__'),
-	        othIsWrapped = othIsObj && hasOwnProperty$6.call(other, '__wrapped__');
+	    var objIsWrapped = objIsObj && hasOwnProperty$5.call(object, '__wrapped__'),
+	        othIsWrapped = othIsObj && hasOwnProperty$5.call(other, '__wrapped__');
 
 	    if (objIsWrapped || othIsWrapped) {
 	      var objUnwrapped = objIsWrapped ? object.value() : object,
@@ -16384,7 +16383,7 @@
 	var objectProto$4 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$5 = objectProto$4.hasOwnProperty;
+	var hasOwnProperty$4 = objectProto$4.hasOwnProperty;
 
 	/**
 	 * Assigns `value` to `key` of `object` if the existing value is not equivalent
@@ -16398,7 +16397,7 @@
 	 */
 	function assignValue$2(object, key, value) {
 	  var objValue = object[key];
-	  if (!(hasOwnProperty$5.call(object, key) && eq$2(objValue, value)) ||
+	  if (!(hasOwnProperty$4.call(object, key) && eq$2(objValue, value)) ||
 	      (value === undefined && !(key in object))) {
 	    baseAssignValue$2(object, key, value);
 	  }
@@ -16495,7 +16494,7 @@
 	var objectProto$3 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$4 = objectProto$3.hasOwnProperty;
+	var hasOwnProperty$3 = objectProto$3.hasOwnProperty;
 
 	/**
 	 * The base implementation of `_.keysIn` which doesn't treat sparse arrays as dense.
@@ -16512,7 +16511,7 @@
 	      result = [];
 
 	  for (var key in object) {
-	    if (!(key == 'constructor' && (isProto || !hasOwnProperty$4.call(object, key)))) {
+	    if (!(key == 'constructor' && (isProto || !hasOwnProperty$3.call(object, key)))) {
 	      result.push(key);
 	    }
 	  }
@@ -16728,7 +16727,7 @@
 	var objectProto$2 = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$3 = objectProto$2.hasOwnProperty;
+	var hasOwnProperty$2 = objectProto$2.hasOwnProperty;
 
 	/**
 	 * Initializes an array clone.
@@ -16742,7 +16741,7 @@
 	      result = new array.constructor(length);
 
 	  // Add properties assigned by `RegExp#exec`.
-	  if (length && typeof array[0] == 'string' && hasOwnProperty$3.call(array, 'index')) {
+	  if (length && typeof array[0] == 'string' && hasOwnProperty$2.call(array, 'index')) {
 	    result.index = array.index;
 	    result.input = array.input;
 	  }
@@ -17304,7 +17303,7 @@
 	var funcToString = funcProto.toString;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$2 = objectProto$1.hasOwnProperty;
+	var hasOwnProperty$1 = objectProto$1.hasOwnProperty;
 
 	/** Used to infer the `Object` constructor. */
 	var objectCtorString = funcToString.call(Object);
@@ -17345,7 +17344,7 @@
 	  if (proto === null) {
 	    return true;
 	  }
-	  var Ctor = hasOwnProperty$2.call(proto, 'constructor') && proto.constructor;
+	  var Ctor = hasOwnProperty$1.call(proto, 'constructor') && proto.constructor;
 	  return typeof Ctor == 'function' && Ctor instanceof Ctor &&
 	    funcToString.call(Ctor) == objectCtorString;
 	}
@@ -17478,7 +17477,7 @@
 	var objectProto = Object.prototype;
 
 	/** Used to check objects for own properties. */
-	var hasOwnProperty$1 = objectProto.hasOwnProperty;
+	var hasOwnProperty = objectProto.hasOwnProperty;
 
 	/**
 	 * Assigns own and inherited enumerable string keyed properties of source
@@ -17523,7 +17522,7 @@
 	      var value = object[key];
 
 	      if (value === undefined ||
-	          (eq$1(value, objectProto[key]) && !hasOwnProperty$1.call(object, key))) {
+	          (eq$1(value, objectProto[key]) && !hasOwnProperty.call(object, key))) {
 	        object[key] = source[key];
 	      }
 	    }
@@ -32167,11 +32166,11 @@
 		function _typeof(o) {
 		  "@babel/helpers - typeof";
 
-		  return (module.exports = _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+		  return module.exports = _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
 		    return typeof o;
 		  } : function (o) {
 		    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
-		  }, module.exports.__esModule = true, module.exports["default"] = module.exports), _typeof(o);
+		  }, module.exports.__esModule = true, module.exports["default"] = module.exports, _typeof(o);
 		}
 		module.exports = _typeof, module.exports.__esModule = true, module.exports["default"] = module.exports; 
 	} (_typeof));
@@ -32180,30 +32179,25 @@
 
 	(function (module) {
 		var _typeof = _typeofExports["default"];
-		function _getRequireWildcardCache(e) {
-		  if ("function" != typeof WeakMap) return null;
-		  var r = new WeakMap(),
-		    t = new WeakMap();
-		  return (_getRequireWildcardCache = function _getRequireWildcardCache(e) {
-		    return e ? t : r;
-		  })(e);
-		}
-		function _interopRequireWildcard(e, r) {
-		  if (!r && e && e.__esModule) return e;
-		  if (null === e || "object" != _typeof(e) && "function" != typeof e) return {
-		    "default": e
-		  };
-		  var t = _getRequireWildcardCache(r);
-		  if (t && t.has(e)) return t.get(e);
-		  var n = {
-		      __proto__: null
-		    },
-		    a = Object.defineProperty && Object.getOwnPropertyDescriptor;
-		  for (var u in e) if ("default" !== u && {}.hasOwnProperty.call(e, u)) {
-		    var i = a ? Object.getOwnPropertyDescriptor(e, u) : null;
-		    i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u];
-		  }
-		  return n["default"] = e, t && t.set(e, n), n;
+		function _interopRequireWildcard(e, t) {
+		  if ("function" == typeof WeakMap) var r = new WeakMap(),
+		    n = new WeakMap();
+		  return (module.exports = _interopRequireWildcard = function _interopRequireWildcard(e, t) {
+		    if (!t && e && e.__esModule) return e;
+		    var o,
+		      i,
+		      f = {
+		        __proto__: null,
+		        "default": e
+		      };
+		    if (null === e || "object" != _typeof(e) && "function" != typeof e) return f;
+		    if (o = t ? n : r) {
+		      if (o.has(e)) return o.get(e);
+		      o.set(e, f);
+		    }
+		    for (var _t in e) "default" !== _t && {}.hasOwnProperty.call(e, _t) && ((i = (o = Object.defineProperty) && Object.getOwnPropertyDescriptor(e, _t)) && (i.get || i.set) ? o(f, _t, i) : f[_t] = e[_t]);
+		    return f;
+		  }, module.exports.__esModule = true, module.exports["default"] = module.exports)(e, t);
 		}
 		module.exports = _interopRequireWildcard, module.exports.__esModule = true, module.exports["default"] = module.exports; 
 	} (interopRequireWildcard));
@@ -32219,7 +32213,7 @@
 		  if (null == r) return {};
 		  var t = {};
 		  for (var n in r) if ({}.hasOwnProperty.call(r, n)) {
-		    if (e.indexOf(n) >= 0) continue;
+		    if (-1 !== e.indexOf(n)) continue;
 		    t[n] = r[n];
 		  }
 		  return t;
@@ -32238,7 +32232,7 @@
 		    i = objectWithoutPropertiesLoose(e, t);
 		  if (Object.getOwnPropertySymbols) {
 		    var n = Object.getOwnPropertySymbols(e);
-		    for (r = 0; r < n.length; r++) o = n[r], t.indexOf(o) >= 0 || {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
+		    for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
 		  }
 		  return i;
 		}
@@ -32395,9 +32389,9 @@
 
 	(function (module) {
 		function _getPrototypeOf(t) {
-		  return (module.exports = _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) {
+		  return module.exports = _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) {
 		    return t.__proto__ || Object.getPrototypeOf(t);
-		  }, module.exports.__esModule = true, module.exports["default"] = module.exports), _getPrototypeOf(t);
+		  }, module.exports.__esModule = true, module.exports["default"] = module.exports, _getPrototypeOf(t);
 		}
 		module.exports = _getPrototypeOf, module.exports.__esModule = true, module.exports["default"] = module.exports; 
 	} (getPrototypeOf));
@@ -32465,9 +32459,9 @@
 
 	(function (module) {
 		function _setPrototypeOf(t, e) {
-		  return (module.exports = _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) {
+		  return module.exports = _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) {
 		    return t.__proto__ = e, t;
-		  }, module.exports.__esModule = true, module.exports["default"] = module.exports), _setPrototypeOf(t, e);
+		  }, module.exports.__esModule = true, module.exports["default"] = module.exports, _setPrototypeOf(t, e);
 		}
 		module.exports = _setPrototypeOf, module.exports.__esModule = true, module.exports["default"] = module.exports; 
 	} (setPrototypeOf));
@@ -38954,6 +38948,8 @@
 	  };
 	}
 
+	var isDevelopment$2 = false;
+
 	/*
 
 	Based off glamor's StyleSheet, thanks Sunil ❤️
@@ -38976,10 +38972,9 @@
 	- empties the stylesheet of all its contents
 
 	*/
-	// $FlowFixMe
+
 	function sheetForTag(tag) {
 	  if (tag.sheet) {
-	    // $FlowFixMe
 	    return tag.sheet;
 	  } // this weirdness brought to you by firefox
 
@@ -38988,10 +38983,13 @@
 
 	  for (var i = 0; i < document.styleSheets.length; i++) {
 	    if (document.styleSheets[i].ownerNode === tag) {
-	      // $FlowFixMe
 	      return document.styleSheets[i];
 	    }
-	  }
+	  } // this function should always return with a value
+	  // TS can't understand it though so we make it stop complaining here
+
+
+	  return undefined;
 	}
 
 	function createStyleElement(options) {
@@ -39032,7 +39030,7 @@
 	      _this.tags.push(tag);
 	    };
 
-	    this.isSpeedy = options.speedy === undefined ? "production" === 'production' : options.speedy;
+	    this.isSpeedy = options.speedy === undefined ? !isDevelopment$2 : options.speedy;
 	    this.tags = [];
 	    this.ctr = 0;
 	    this.nonce = options.nonce; // key is the value of the data-emotion attribute, it's used to identify different sheets
@@ -39077,9 +39075,10 @@
 	  };
 
 	  _proto.flush = function flush() {
-	    // $FlowFixMe
 	    this.tags.forEach(function (tag) {
-	      return tag.parentNode && tag.parentNode.removeChild(tag);
+	      var _tag$parentNode;
+
+	      return (_tag$parentNode = tag.parentNode) == null ? void 0 : _tag$parentNode.removeChild(tag);
 	    });
 	    this.tags = [];
 	    this.ctr = 0;
@@ -39687,11 +39686,11 @@
 	}
 
 	var weakMemoize = function weakMemoize(func) {
-	  // $FlowFixMe flow doesn't include all non-primitive types as allowed for weakmaps
 	  var cache = new WeakMap();
 	  return function (arg) {
 	    if (cache.has(arg)) {
-	      // $FlowFixMe
+	      // Use non-null assertion because we just checked that the cache `has` it
+	      // This allows us to remove `undefined` from the return value
 	      return cache.get(arg);
 	    }
 
@@ -39708,6 +39707,8 @@
 	    return cache[arg];
 	  };
 	}
+
+	var isBrowser$3 = typeof document !== 'undefined';
 
 	var identifierWithPointTracking = function identifierWithPointTracking(begin, points, index) {
 	  var previous = 0;
@@ -39787,8 +39788,8 @@
 	    return;
 	  }
 
-	  var value = element.value,
-	      parent = element.parent;
+	  var value = element.value;
+	  var parent = element.parent;
 	  var isImplicitRule = element.column === parent.column && element.line === parent.line;
 
 	  while (parent.type !== 'rule') {
@@ -40046,13 +40047,9 @@
 	  }
 	};
 
-	var isBrowser$3 = typeof document !== 'undefined';
 	var getServerStylisCache = isBrowser$3 ? undefined : weakMemoize(function () {
 	  return memoize(function () {
-	    var cache = {};
-	    return function (name) {
-	      return cache[name];
-	    };
+	    return {};
 	  });
 	});
 	var defaultStylisPlugins = [prefixer];
@@ -40078,6 +40075,7 @@
 	      if (dataEmotionAttribute.indexOf(' ') === -1) {
 	        return;
 	      }
+
 	      document.head.appendChild(node);
 	      node.setAttribute('data-s', '');
 	    });
@@ -40094,7 +40092,7 @@
 	    Array.prototype.forEach.call( // this means we will ignore elements which don't have a space in them which
 	    // means that the style elements we're looking at are only Emotion 11 server-rendered style elements
 	    document.querySelectorAll("style[data-emotion^=\"" + key + " \"]"), function (node) {
-	      var attrib = node.getAttribute("data-emotion").split(' '); // $FlowFixMe
+	      var attrib = node.getAttribute("data-emotion").split(' ');
 
 	      for (var i = 1; i < attrib.length; i++) {
 	        inserted[attrib[i]] = true;
@@ -40108,7 +40106,7 @@
 
 	  var omnipresentPlugins = [compat, removeLabel];
 
-	  if (isBrowser$3) {
+	  if (!getServerStylisCache) {
 	    var currentSheet;
 	    var finalizingPlugins = [stringify, rulesheet(function (rule) {
 	      currentSheet.insert(rule);
@@ -40135,8 +40133,7 @@
 
 	    var _stylis = function _stylis(styles) {
 	      return serialize(compile(styles), _serializer);
-	    }; // $FlowFixMe
-
+	    };
 
 	    var serverStylisCache = getServerStylisCache(stylisPlugins)(key);
 
@@ -40245,12 +40242,13 @@
 	TYPE_STATICS[reactIs.Memo] = MEMO_STATICS;
 
 	var isBrowser$2 = typeof document !== 'undefined';
+
 	function getRegisteredStyles(registered, registeredStyles, classNames) {
 	  var rawClassName = '';
 	  classNames.split(' ').forEach(function (className) {
 	    if (registered[className] !== undefined) {
 	      registeredStyles.push(registered[className] + ";");
-	    } else {
+	    } else if (className) {
 	      rawClassName += className + " ";
 	    }
 	  });
@@ -40384,6 +40382,7 @@
 	  opacity: 1,
 	  order: 1,
 	  orphans: 1,
+	  scale: 1,
 	  tabSize: 1,
 	  widows: 1,
 	  zIndex: 1,
@@ -40399,6 +40398,8 @@
 	  strokeOpacity: 1,
 	  strokeWidth: 1
 	};
+
+	var isDevelopment$1 = false;
 
 	var hyphenateRegex = /[A-Z]|^ms/g;
 	var animationRegex = /_EMO_([^_]+?)_([^]*?)_EMO_/g;
@@ -40447,9 +40448,11 @@
 	    return '';
 	  }
 
-	  if (interpolation.__emotion_styles !== undefined) {
+	  var componentSelector = interpolation;
 
-	    return interpolation;
+	  if (componentSelector.__emotion_styles !== undefined) {
+
+	    return componentSelector;
 	  }
 
 	  switch (typeof interpolation) {
@@ -40460,17 +40463,21 @@
 
 	    case 'object':
 	      {
-	        if (interpolation.anim === 1) {
+	        var keyframes = interpolation;
+
+	        if (keyframes.anim === 1) {
 	          cursor = {
-	            name: interpolation.name,
-	            styles: interpolation.styles,
+	            name: keyframes.name,
+	            styles: keyframes.styles,
 	            next: cursor
 	          };
-	          return interpolation.name;
+	          return keyframes.name;
 	        }
 
-	        if (interpolation.styles !== undefined) {
-	          var next = interpolation.next;
+	        var serializedStyles = interpolation;
+
+	        if (serializedStyles.styles !== undefined) {
+	          var next = serializedStyles.next;
 
 	          if (next !== undefined) {
 	            // not the most efficient thing ever but this is a pretty rare case
@@ -40485,8 +40492,7 @@
 	            }
 	          }
 
-	          var styles = interpolation.styles + ";";
-
+	          var styles = serializedStyles.styles + ";";
 	          return styles;
 	        }
 
@@ -40507,12 +40513,14 @@
 	  } // finalize string values (regular strings and functions interpolated into css calls)
 
 
+	  var asString = interpolation;
+
 	  if (registered == null) {
-	    return interpolation;
+	    return asString;
 	  }
 
-	  var cached = registered[interpolation];
-	  return cached !== undefined ? cached : interpolation;
+	  var cached = registered[asString];
+	  return cached !== undefined ? cached : asString;
 	}
 
 	function createStringFromObject(mergedProps, registered, obj) {
@@ -40523,41 +40531,43 @@
 	      string += handleInterpolation(mergedProps, registered, obj[i]) + ";";
 	    }
 	  } else {
-	    for (var _key in obj) {
-	      var value = obj[_key];
+	    for (var key in obj) {
+	      var value = obj[key];
 
 	      if (typeof value !== 'object') {
-	        if (registered != null && registered[value] !== undefined) {
-	          string += _key + "{" + registered[value] + "}";
-	        } else if (isProcessableValue(value)) {
-	          string += processStyleName(_key) + ":" + processStyleValue(_key, value) + ";";
+	        var asString = value;
+
+	        if (registered != null && registered[asString] !== undefined) {
+	          string += key + "{" + registered[asString] + "}";
+	        } else if (isProcessableValue(asString)) {
+	          string += processStyleName(key) + ":" + processStyleValue(key, asString) + ";";
 	        }
 	      } else {
-	        if (_key === 'NO_COMPONENT_SELECTOR' && "production" !== 'production') {
+	        if (key === 'NO_COMPONENT_SELECTOR' && isDevelopment$1) {
 	          throw new Error(noComponentSelectorMessage);
 	        }
 
 	        if (Array.isArray(value) && typeof value[0] === 'string' && (registered == null || registered[value[0]] === undefined)) {
 	          for (var _i = 0; _i < value.length; _i++) {
 	            if (isProcessableValue(value[_i])) {
-	              string += processStyleName(_key) + ":" + processStyleValue(_key, value[_i]) + ";";
+	              string += processStyleName(key) + ":" + processStyleValue(key, value[_i]) + ";";
 	            }
 	          }
 	        } else {
 	          var interpolated = handleInterpolation(mergedProps, registered, value);
 
-	          switch (_key) {
+	          switch (key) {
 	            case 'animation':
 	            case 'animationName':
 	              {
-	                string += processStyleName(_key) + ":" + interpolated + ";";
+	                string += processStyleName(key) + ":" + interpolated + ";";
 	                break;
 	              }
 
 	            default:
 	              {
 
-	                string += _key + "{" + interpolated + "}";
+	                string += key + "{" + interpolated + "}";
 	              }
 	          }
 	        }
@@ -40568,12 +40578,11 @@
 	  return string;
 	}
 
-	var labelPattern = /label:\s*([^\s;\n{]+)\s*(;|$)/g;
+	var labelPattern = /label:\s*([^\s;{]+)\s*(;|$)/g; // this is the cursor for keyframes
 	// keyframes are stored on the SerializedStyles object as a linked list
 
-
 	var cursor;
-	var serializeStyles = function serializeStyles(args, registered, mergedProps) {
+	function serializeStyles(args, registered, mergedProps) {
 	  if (args.length === 1 && typeof args[0] === 'object' && args[0] !== null && args[0].styles !== undefined) {
 	    return args[0];
 	  }
@@ -40587,8 +40596,9 @@
 	    stringMode = false;
 	    styles += handleInterpolation(mergedProps, registered, strings);
 	  } else {
+	    var asTemplateStringsArr = strings;
 
-	    styles += strings[0];
+	    styles += asTemplateStringsArr[0];
 	  } // we start at 1 since we've already handled the first arg
 
 
@@ -40596,10 +40606,11 @@
 	    styles += handleInterpolation(mergedProps, registered, args[i]);
 
 	    if (stringMode) {
+	      var templateStringsArr = strings;
 
-	      styles += strings[i];
+	      styles += templateStringsArr[i];
 	    }
-	  }
+	  } // using a global regex with .exec is stateful so lastIndex has to be reset each time
 
 
 	  labelPattern.lastIndex = 0;
@@ -40607,8 +40618,7 @@
 	  var match; // https://esbench.com/bench/5b809c2cf2949800a0f61fb5
 
 	  while ((match = labelPattern.exec(styles)) !== null) {
-	    identifierName += '-' + // $FlowFixMe we know it's not null
-	    match[1];
+	    identifierName += '-' + match[1];
 	  }
 
 	  var name = murmur2(styles) + identifierName;
@@ -40618,7 +40628,7 @@
 	    styles: styles,
 	    next: cursor
 	  };
-	};
+	}
 
 	var isBrowser$1 = typeof document !== 'undefined';
 
@@ -40629,8 +40639,9 @@
 	var useInsertionEffect = React__namespace['useInsertion' + 'Effect'] ? React__namespace['useInsertion' + 'Effect'] : false;
 	var useInsertionEffectAlwaysWithSyncFallback = !isBrowser$1 ? syncFallback : useInsertionEffect || syncFallback;
 
+	var isDevelopment = false;
+
 	var isBrowser = typeof document !== 'undefined';
-	var hasOwnProperty = {}.hasOwnProperty;
 
 	var EmotionCacheContext = /* #__PURE__ */React__namespace.createContext( // we're doing this to avoid preconstruct's dead code elimination in this one case
 	// because this module is primarily intended for the browser and node
@@ -40645,7 +40656,6 @@
 	EmotionCacheContext.Provider;
 
 	var withEmotionCache = function withEmotionCache(func) {
-	  // $FlowFixMe
 	  return /*#__PURE__*/React$1.forwardRef(function (props, ref) {
 	    // the cache will never be null in the browser
 	    var cache = React$1.useContext(EmotionCacheContext);
@@ -40679,18 +40689,20 @@
 
 	var ThemeContext = /* #__PURE__ */React__namespace.createContext({});
 
+	var hasOwn = {}.hasOwnProperty;
+
 	var typePropName = '__EMOTION_TYPE_PLEASE_DO_NOT_USE__';
 	var createEmotionProps = function createEmotionProps(type, props) {
 
 	  var newProps = {};
 
-	  for (var key in props) {
-	    if (hasOwnProperty.call(props, key)) {
-	      newProps[key] = props[key];
+	  for (var _key in props) {
+	    if (hasOwn.call(props, _key)) {
+	      newProps[_key] = props[_key];
 	    }
 	  }
 
-	  newProps[typePropName] = type; // For performance, only call getLabelFromStackTrace in development and when
+	  newProps[typePropName] = type; // Runtime labeling is an opt-in feature because:
 
 	  return newProps;
 	};
@@ -40747,14 +40759,18 @@
 	  className += cache.key + "-" + serialized.name;
 	  var newProps = {};
 
-	  for (var key in props) {
-	    if (hasOwnProperty.call(props, key) && key !== 'css' && key !== typePropName && ("production" === 'production' )) {
-	      newProps[key] = props[key];
+	  for (var _key2 in props) {
+	    if (hasOwn.call(props, _key2) && _key2 !== 'css' && _key2 !== typePropName && (!isDevelopment )) {
+	      newProps[_key2] = props[_key2];
 	    }
 	  }
 
-	  newProps.ref = ref;
 	  newProps.className = className;
+
+	  if (ref) {
+	    newProps.ref = ref;
+	  }
+
 	  return /*#__PURE__*/React__namespace.createElement(React__namespace.Fragment, null, /*#__PURE__*/React__namespace.createElement(Insertion, {
 	    cache: cache,
 	    serialized: serialized,
@@ -40765,10 +40781,10 @@
 	var Emotion$1 = Emotion;
 
 	var jsx = function jsx(type, props) {
+	  // eslint-disable-next-line prefer-rest-params
 	  var args = arguments;
 
-	  if (props == null || !hasOwnProperty.call(props, 'css')) {
-	    // $FlowFixMe
+	  if (props == null || !hasOwn.call(props, 'css')) {
 	    return React__namespace.createElement.apply(undefined, args);
 	  }
 
@@ -40779,11 +40795,16 @@
 
 	  for (var i = 2; i < argsLength; i++) {
 	    createElementArgArray[i] = args[i];
-	  } // $FlowFixMe
-
+	  }
 
 	  return React__namespace.createElement.apply(null, createElementArgArray);
 	};
+
+	(function (_jsx) {
+	  var JSX;
+
+	  (function (_JSX) {})(JSX || (JSX = _jsx.JSX || (_jsx.JSX = {})));
+	})(jsx || (jsx = {}));
 
 	function css$2() {
 	  for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
@@ -40793,10 +40814,9 @@
 	  return serializeStyles(args);
 	}
 
-	var keyframes = function keyframes() {
+	function keyframes() {
 	  var insertable = css$2.apply(void 0, arguments);
-	  var name = "animation-" + insertable.name; // $FlowFixMe
-
+	  var name = "animation-" + insertable.name;
 	  return {
 	    name: name,
 	    styles: "@keyframes " + name + "{" + insertable.styles + "}",
@@ -40805,7 +40825,7 @@
 	      return "_EMO_" + this.name + "_" + this.styles + "_EMO_";
 	    }
 	  };
-	};
+	}
 
 	function _taggedTemplateLiteral(e, t) {
 	  return t || (t = e.slice(0)), Object.freeze(Object.defineProperties(e, {
@@ -40814,6 +40834,11 @@
 	    }
 	  }));
 	}
+
+	/**
+	 * Custom positioning reference element.
+	 * @see https://floating-ui.com/docs/virtual-elements
+	 */
 
 	const min = Math.min;
 	const max = Math.max;
@@ -40824,15 +40849,27 @@
 	  y: v
 	});
 	function rectToClientRect(rect) {
+	  const {
+	    x,
+	    y,
+	    width,
+	    height
+	  } = rect;
 	  return {
-	    ...rect,
-	    top: rect.y,
-	    left: rect.x,
-	    right: rect.x + rect.width,
-	    bottom: rect.y + rect.height
+	    width,
+	    height,
+	    top: y,
+	    left: x,
+	    right: x + width,
+	    bottom: y + height,
+	    x,
+	    y
 	  };
 	}
 
+	function hasWindow() {
+	  return typeof window !== 'undefined';
+	}
 	function getNodeName(node) {
 	  if (isNode(node)) {
 	    return (node.nodeName || '').toLowerCase();
@@ -40844,24 +40881,32 @@
 	}
 	function getWindow(node) {
 	  var _node$ownerDocument;
-	  return (node == null ? void 0 : (_node$ownerDocument = node.ownerDocument) == null ? void 0 : _node$ownerDocument.defaultView) || window;
+	  return (node == null || (_node$ownerDocument = node.ownerDocument) == null ? void 0 : _node$ownerDocument.defaultView) || window;
 	}
 	function getDocumentElement(node) {
 	  var _ref;
 	  return (_ref = (isNode(node) ? node.ownerDocument : node.document) || window.document) == null ? void 0 : _ref.documentElement;
 	}
 	function isNode(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof Node || value instanceof getWindow(value).Node;
 	}
 	function isElement(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof Element || value instanceof getWindow(value).Element;
 	}
 	function isHTMLElement(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof HTMLElement || value instanceof getWindow(value).HTMLElement;
 	}
 	function isShadowRoot(value) {
-	  // Browsers without `ShadowRoot` support.
-	  if (typeof ShadowRoot === 'undefined') {
+	  if (!hasWindow() || typeof ShadowRoot === 'undefined') {
 	    return false;
 	  }
 	  return value instanceof ShadowRoot || value instanceof getWindow(value).ShadowRoot;
@@ -40873,14 +40918,17 @@
 	    overflowY,
 	    display
 	  } = getComputedStyle$1(element);
-	  return /auto|scroll|overlay|hidden|clip/.test(overflow + overflowY + overflowX) && !['inline', 'contents'].includes(display);
+	  return /auto|scroll|overlay|hidden|clip/.test(overflow + overflowY + overflowX) && display !== 'inline' && display !== 'contents';
 	}
+	let isWebKitValue;
 	function isWebKit() {
-	  if (typeof CSS === 'undefined' || !CSS.supports) return false;
-	  return CSS.supports('-webkit-backdrop-filter', 'none');
+	  if (isWebKitValue == null) {
+	    isWebKitValue = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('-webkit-backdrop-filter', 'none');
+	  }
+	  return isWebKitValue;
 	}
 	function isLastTraversableNode(node) {
-	  return ['html', 'body', '#document'].includes(getNodeName(node));
+	  return /^(html|body|#document)$/.test(getNodeName(node));
 	}
 	function getComputedStyle$1(element) {
 	  return getWindow(element).getComputedStyle(element);
@@ -40922,9 +40970,14 @@
 	  const isBody = scrollableAncestor === ((_node$ownerDocument2 = node.ownerDocument) == null ? void 0 : _node$ownerDocument2.body);
 	  const win = getWindow(scrollableAncestor);
 	  if (isBody) {
-	    return list.concat(win, win.visualViewport || [], isOverflowElement(scrollableAncestor) ? scrollableAncestor : [], win.frameElement && traverseIframes ? getOverflowAncestors(win.frameElement) : []);
+	    const frameElement = getFrameElement(win);
+	    return list.concat(win, win.visualViewport || [], isOverflowElement(scrollableAncestor) ? scrollableAncestor : [], frameElement && traverseIframes ? getOverflowAncestors(frameElement) : []);
+	  } else {
+	    return list.concat(scrollableAncestor, getOverflowAncestors(scrollableAncestor, [], traverseIframes));
 	  }
-	  return list.concat(scrollableAncestor, getOverflowAncestors(scrollableAncestor, [], traverseIframes));
+	}
+	function getFrameElement(win) {
+	  return win.parent && Object.getPrototypeOf(win.parent) ? win.frameElement : null;
 	}
 
 	function getCssDimensions(element) {
@@ -41028,8 +41081,9 @@
 	  if (domElement) {
 	    const win = getWindow(domElement);
 	    const offsetWin = offsetParent && isElement(offsetParent) ? getWindow(offsetParent) : offsetParent;
-	    let currentIFrame = win.frameElement;
-	    while (currentIFrame && offsetParent && offsetWin !== win) {
+	    let currentWin = win;
+	    let currentIFrame = getFrameElement(currentWin);
+	    while (currentIFrame && offsetParent && offsetWin !== currentWin) {
 	      const iframeScale = getScale(currentIFrame);
 	      const iframeRect = currentIFrame.getBoundingClientRect();
 	      const css = getComputedStyle$1(currentIFrame);
@@ -41041,7 +41095,8 @@
 	      height *= iframeScale.y;
 	      x += left;
 	      y += top;
-	      currentIFrame = getWindow(currentIFrame).frameElement;
+	      currentWin = getWindow(currentIFrame);
+	      currentIFrame = getFrameElement(currentWin);
 	    }
 	  }
 	  return rectToClientRect({
@@ -41052,14 +41107,19 @@
 	  });
 	}
 
+	function rectsAreEqual(a, b) {
+	  return a.x === b.x && a.y === b.y && a.width === b.width && a.height === b.height;
+	}
+
 	// https://samthor.au/2021/observing-dom/
 	function observeMove(element, onMove) {
 	  let io = null;
 	  let timeoutId;
 	  const root = getDocumentElement(element);
 	  function cleanup() {
+	    var _io;
 	    clearTimeout(timeoutId);
-	    io && io.disconnect();
+	    (_io = io) == null || _io.disconnect();
 	    io = null;
 	  }
 	  function refresh(skip, threshold) {
@@ -41070,12 +41130,13 @@
 	      threshold = 1;
 	    }
 	    cleanup();
+	    const elementRectForRootMargin = element.getBoundingClientRect();
 	    const {
 	      left,
 	      top,
 	      width,
 	      height
-	    } = element.getBoundingClientRect();
+	    } = elementRectForRootMargin;
 	    if (!skip) {
 	      onMove();
 	    }
@@ -41099,12 +41160,24 @@
 	          return refresh();
 	        }
 	        if (!ratio) {
+	          // If the reference is clipped, the ratio is 0. Throttle the refresh
+	          // to prevent an infinite loop of updates.
 	          timeoutId = setTimeout(() => {
 	            refresh(false, 1e-7);
-	          }, 100);
+	          }, 1000);
 	        } else {
 	          refresh(false, ratio);
 	        }
+	      }
+	      if (ratio === 1 && !rectsAreEqual(elementRectForRootMargin, element.getBoundingClientRect())) {
+	        // It's possible that even though the ratio is reported as 1, the
+	        // element is not actually fully within the IntersectionObserver's root
+	        // area anymore. This can happen under performance constraints. This may
+	        // be a bug in the browser's IntersectionObserver implementation. To
+	        // work around this, we compare the element's bounding rect now with
+	        // what it was at the time we created the IntersectionObserver. If they
+	        // are not equal then the element moved, so we refresh.
+	        refresh();
 	      }
 	      isFirstUpdate = false;
 	    }
@@ -41117,7 +41190,7 @@
 	        // Handle <iframe>s
 	        root: root.ownerDocument
 	      });
-	    } catch (e) {
+	    } catch (_e) {
 	      io = new IntersectionObserver(handleObserve, options);
 	    }
 	    io.observe(element);
@@ -41146,7 +41219,7 @@
 	    animationFrame = false
 	  } = options;
 	  const referenceEl = unwrapElement(reference);
-	  const ancestors = ancestorScroll || ancestorResize ? [...(referenceEl ? getOverflowAncestors(referenceEl) : []), ...getOverflowAncestors(floating)] : [];
+	  const ancestors = ancestorScroll || ancestorResize ? [...(referenceEl ? getOverflowAncestors(referenceEl) : []), ...(floating ? getOverflowAncestors(floating) : [])] : [];
 	  ancestors.forEach(ancestor => {
 	    ancestorScroll && ancestor.addEventListener('scroll', update, {
 	      passive: true
@@ -41159,13 +41232,14 @@
 	  if (elementResize) {
 	    resizeObserver = new ResizeObserver(_ref => {
 	      let [firstEntry] = _ref;
-	      if (firstEntry && firstEntry.target === referenceEl && resizeObserver) {
+	      if (firstEntry && firstEntry.target === referenceEl && resizeObserver && floating) {
 	        // Prevent update loops when using the `size` middleware.
 	        // https://github.com/floating-ui/floating-ui/issues/1740
 	        resizeObserver.unobserve(floating);
 	        cancelAnimationFrame(reobserveFrame);
 	        reobserveFrame = requestAnimationFrame(() => {
-	          resizeObserver && resizeObserver.observe(floating);
+	          var _resizeObserver;
+	          (_resizeObserver = resizeObserver) == null || _resizeObserver.observe(floating);
 	        });
 	      }
 	      update();
@@ -41173,7 +41247,9 @@
 	    if (referenceEl && !animationFrame) {
 	      resizeObserver.observe(referenceEl);
 	    }
-	    resizeObserver.observe(floating);
+	    if (floating) {
+	      resizeObserver.observe(floating);
+	    }
 	  }
 	  let frameId;
 	  let prevRefRect = animationFrame ? getBoundingClientRect(reference) : null;
@@ -41182,7 +41258,7 @@
 	  }
 	  function frameLoop() {
 	    const nextRefRect = getBoundingClientRect(reference);
-	    if (prevRefRect && (nextRefRect.x !== prevRefRect.x || nextRefRect.y !== prevRefRect.y || nextRefRect.width !== prevRefRect.width || nextRefRect.height !== prevRefRect.height)) {
+	    if (prevRefRect && !rectsAreEqual(prevRefRect, nextRefRect)) {
 	      update();
 	    }
 	    prevRefRect = nextRefRect;
@@ -41190,12 +41266,13 @@
 	  }
 	  update();
 	  return () => {
+	    var _resizeObserver2;
 	    ancestors.forEach(ancestor => {
 	      ancestorScroll && ancestor.removeEventListener('scroll', update);
 	      ancestorResize && ancestor.removeEventListener('resize', update);
 	    });
-	    cleanupIo && cleanupIo();
-	    resizeObserver && resizeObserver.disconnect();
+	    cleanupIo == null || cleanupIo();
+	    (_resizeObserver2 = resizeObserver) == null || _resizeObserver2.disconnect();
 	    resizeObserver = null;
 	    if (animationFrame) {
 	      cancelAnimationFrame(frameId);

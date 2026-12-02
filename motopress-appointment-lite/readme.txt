@@ -3,9 +3,9 @@ Contributors: MotoPress
 Donate link: https://motopress.com/
 Tags: appointment, booking, calendar, reservation, schedule, scheduling, online booking system, reservation calendar, booking calendar, booking system, appointment booking, group booking, tickets
 Requires at least: 5.3
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.4.9
+Stable tag: 2.4.10
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,7 +73,7 @@ Get full control over your appointments, bookings, clients, and payments. Get mu
 
 Send automated and timely appointment reminders to decrease no-shows and improve communication with your clients. Create and automate any other types of custom event-driven notifications.
 
-* Automated & customizable emails to staff and clients. 
+* Automated & customizable emails to staff and clients.
 * Appointment confirmation, Appointment cancellation, and Appointment reminder emails.
 * Custom email notifications before and after appointments.
 * Notify staff of upcoming bookings.
@@ -176,7 +176,7 @@ The MotoPress Appointment scheduling WordPress tool is designed to serve differe
 
 It’s simple - we give more crucial features at no cost than other free WordPress appointment booking plugins.
 
-* Unlimited number of employees, locations, services, custom notifications, reminders in the free version with no extra fees. 
+* Unlimited number of employees, locations, services, custom notifications, reminders in the free version with no extra fees.
 * Multiple services booking.
 * Sell online meetings and classes.
 * Any currency.
@@ -273,7 +273,7 @@ Yes, the plugin can handle multiple professionals offering different services, e
 
 = Can customers book appointments directly from my website? =
 
-This is exactly what the scheduling plugin does - it allows you to enable clients to book appointments directly from your WordPress website. 
+This is exactly what the scheduling plugin does - it allows you to enable clients to book appointments directly from your WordPress website.
 
 = Does the Appointment Booking plugin offer email notifications? =
 
@@ -314,6 +314,9 @@ MotoPress Appointment Booking plugin, Copyright (C) 2020, MotoPress https://moto
 MotoPress Appointment Booking plugin is distributed under the terms of the GNU GPL.
 
 == Changelog ==
+
+= 2.4.10, Nov 26 2026 =
+* Migrated blocks to Block API v3 for compatibility with the iframed editor on WordPress 6.9 and later.
 
 = 2.4.9, Nov 3 2026 =
 * Security: Improved sanitization and escaping of customer names.

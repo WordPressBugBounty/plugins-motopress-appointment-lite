@@ -1,0 +1,93 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/locations-list\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "el_GR",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "\u03a1\u03c5\u03b8\u03bc\u03af\u03c3\u03b5\u03b9\u03c2"
+            ],
+            "Order": [
+                ""
+            ],
+            "Show featured image.": [
+                ""
+            ],
+            "Show post title.": [
+                ""
+            ],
+            "Show post excerpt.": [
+                ""
+            ],
+            "Locations": [
+                "\u03a4\u03bf\u03c0\u03bf\u03b8\u03b5\u03c3\u03af\u03b5\u03c2"
+            ],
+            "Comma-separated slugs or IDs of locations.": [
+                ""
+            ],
+            "Posts Per Page": [
+                ""
+            ],
+            "Columns Count": [
+                ""
+            ],
+            "The number of columns in the grid.": [
+                ""
+            ],
+            "Order By": [
+                ""
+            ],
+            "No order": [
+                ""
+            ],
+            "Post ID": [
+                ""
+            ],
+            "Post author": [
+                ""
+            ],
+            "Post title": [
+                "\u03a4\u03af\u03c4\u03bb\u03bf\u03c2 \u0386\u03c1\u03b8\u03c1\u03bf\u03c5"
+            ],
+            "Post name (post slug)": [
+                ""
+            ],
+            "Post date": [
+                ""
+            ],
+            "Last modified date": [
+                ""
+            ],
+            "Random order": [
+                ""
+            ],
+            "Relevance": [
+                ""
+            ],
+            "Page order": [
+                "\u0394\u03b9\u03ac\u03c4\u03b1\u03be\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03c9\u03bd"
+            ],
+            "Page order and post title": [
+                ""
+            ],
+            "DESC": [
+                ""
+            ],
+            "ASC": [
+                ""
+            ],
+            "Categories": [
+                "K\u03b1\u03c4\u03b7\u03b3\u03bf\u03c1\u03af\u03b5\u03c2"
+            ],
+            "Comma-separated slugs or IDs of categories that will be shown.": [
+                ""
+            ]
+        }
+    }
+}

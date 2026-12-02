@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "motopress-appointment/employee-additional-info",
+  "version": "2.4.10",
+  "title": "Employee Additional Information",
+  "category": "mpa-gutenberg-blocks",
+  "keywords": [
+    "appointment"
+  ],
+  "textdomain": "motopress-appointment",
+  "supports": {
+    "anchor": true,
+    "customClassName": true
+  },
+  "attributes": {
+    "id": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

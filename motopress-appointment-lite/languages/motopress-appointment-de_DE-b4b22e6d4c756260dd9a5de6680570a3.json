@@ -1,0 +1,120 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/services-list\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "de_DE",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Einstellungen"
+            ],
+            "Services": [
+                "Dienstleistungen"
+            ],
+            "Employees": [
+                "Mitarbeiter"
+            ],
+            "Price": [
+                "Preis"
+            ],
+            "Order": [
+                "Reihenfolge"
+            ],
+            "Comma-separated slugs or IDs of tags that will be shown.": [
+                "Durch Kommas getrennte Slugs oder IDs von Tags, die gezeigt werden."
+            ],
+            "Show featured image.": [
+                "Das hervorgehobene Bild anzeigen."
+            ],
+            "Show post title.": [
+                "Den Titel des Beitrags anzeigen."
+            ],
+            "Show post excerpt.": [
+                "Einen Auszug aus dem Beitrag anzeigen."
+            ],
+            "Posts Per Page": [
+                "Posten pro Seite"
+            ],
+            "Columns Count": [
+                "Spaltenanzahl"
+            ],
+            "The number of columns in the grid.": [
+                "Die Anzahl der Spalten im Raster."
+            ],
+            "Order By": [
+                "Sortieren nach"
+            ],
+            "No order": [
+                "Keine Reihenfolge"
+            ],
+            "Post ID": [
+                "Beitrags-ID"
+            ],
+            "Post author": [
+                "Beitragsautor"
+            ],
+            "Post title": [
+                "Beitragstitel"
+            ],
+            "Post name (post slug)": [
+                "Beitragsname (Beitrag-Slug)"
+            ],
+            "Post date": [
+                "Ver\u00f6ffentlicht"
+            ],
+            "Last modified date": [
+                "Zuletzt ge\u00e4ndert"
+            ],
+            "Random order": [
+                "Zuf\u00e4llige Reihenfolge"
+            ],
+            "Relevance": [
+                "Relevanz"
+            ],
+            "Page order": [
+                "Seitenreihenfolge"
+            ],
+            "Page order and post title": [
+                "Seitenreihenfolge und Titel des Beitrags"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ],
+            "Categories": [
+                "Kategorien"
+            ],
+            "Comma-separated slugs or IDs of categories that will be shown.": [
+                "Durch Komma getrennte Slugs oder IDs von Kategorien, die gezeigt werden."
+            ],
+            "Show service price.": [
+                "Den Preis der Dienstleistung anzeigen."
+            ],
+            "Show service duration.": [
+                "Dauer des Services anzeigen."
+            ],
+            "Show service capacity.": [
+                "Verf\u00fcgbare Menge der Services anzeigen."
+            ],
+            "Show service employees.": [
+                "Service-Mitarbeiter anzeigen."
+            ],
+            "Comma-separated slugs or IDs of services that will be shown.": [
+                "Durch Komma getrennte Slugs oder IDs von Services, die gezeigt werden."
+            ],
+            "Comma-separated slugs or IDs of employees that perform these services.": [
+                "Durch Komma getrennte Slugs oder IDs von Mitarbeitern, die diese Leistungen anbieten."
+            ],
+            "Tags": [
+                "Tags"
+            ]
+        }
+    }
+}

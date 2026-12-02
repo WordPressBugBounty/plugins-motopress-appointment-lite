@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "motopress-appointment/employees-list",
+  "version": "2.4.10",
+  "title": "Employees List",
+  "category": "mpa-gutenberg-blocks",
+  "keywords": [
+    "appointment"
+  ],
+  "textdomain": "motopress-appointment",
+  "supports": {
+    "anchor": true,
+    "customClassName": true
+  },
+  "attributes": {
+    "show_image": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_title": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_excerpt": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_contacts": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_social_networks": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_additional_info": {
+      "type": "boolean",
+      "default": true
+    },
+    "employees": {
+      "type": "string",
+      "default": ""
+    },
+    "locations": {
+      "type": "string",
+      "default": ""
+    },
+    "posts_per_page": {
+      "type": "number",
+      "default": 3
+    },
+    "columns_count": {
+      "type": "number",
+      "default": 3
+    },
+    "orderby": {
+      "type": "string",
+      "default": "none"
+    },
+    "order": {
+      "type": "string",
+      "default": "desc"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

@@ -16113,7 +16113,6 @@
 	      's': 'ss',
 	      'u': 'SSS' // this is a close approximation
 	    };
-
 	    function transformPHPTimeFormatToMomentFormat(phpFormat) {
 	      let momentFormat = phpFormat;
 	      for (let key in formatMapping) {
@@ -26826,7 +26825,7 @@
 	  if (null == r) return {};
 	  var t = {};
 	  for (var n in r) if ({}.hasOwnProperty.call(r, n)) {
-	    if (e.indexOf(n) >= 0) continue;
+	    if (-1 !== e.indexOf(n)) continue;
 	    t[n] = r[n];
 	  }
 	  return t;
@@ -26839,7 +26838,7 @@
 	    i = _objectWithoutPropertiesLoose(e, t);
 	  if (Object.getOwnPropertySymbols) {
 	    var n = Object.getOwnPropertySymbols(e);
-	    for (r = 0; r < n.length; r++) o = n[r], t.indexOf(o) >= 0 || {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
+	    for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]);
 	  }
 	  return i;
 	}
@@ -26927,6 +26926,8 @@
 	  return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray$1(r) || _nonIterableSpread();
 	}
 
+	var isDevelopment$2 = false;
+
 	/*
 
 	Based off glamor's StyleSheet, thanks Sunil ❤️
@@ -26949,10 +26950,9 @@
 	- empties the stylesheet of all its contents
 
 	*/
-	// $FlowFixMe
+
 	function sheetForTag(tag) {
 	  if (tag.sheet) {
-	    // $FlowFixMe
 	    return tag.sheet;
 	  } // this weirdness brought to you by firefox
 
@@ -26961,10 +26961,13 @@
 
 	  for (var i = 0; i < document.styleSheets.length; i++) {
 	    if (document.styleSheets[i].ownerNode === tag) {
-	      // $FlowFixMe
 	      return document.styleSheets[i];
 	    }
-	  }
+	  } // this function should always return with a value
+	  // TS can't understand it though so we make it stop complaining here
+
+
+	  return undefined;
 	}
 
 	function createStyleElement(options) {
@@ -27005,7 +27008,7 @@
 	      _this.tags.push(tag);
 	    };
 
-	    this.isSpeedy = options.speedy === undefined ? "production" === 'production' : options.speedy;
+	    this.isSpeedy = options.speedy === undefined ? !isDevelopment$2 : options.speedy;
 	    this.tags = [];
 	    this.ctr = 0;
 	    this.nonce = options.nonce; // key is the value of the data-emotion attribute, it's used to identify different sheets
@@ -27050,9 +27053,10 @@
 	  };
 
 	  _proto.flush = function flush() {
-	    // $FlowFixMe
 	    this.tags.forEach(function (tag) {
-	      return tag.parentNode && tag.parentNode.removeChild(tag);
+	      var _tag$parentNode;
+
+	      return (_tag$parentNode = tag.parentNode) == null ? void 0 : _tag$parentNode.removeChild(tag);
 	    });
 	    this.tags = [];
 	    this.ctr = 0;
@@ -27660,11 +27664,11 @@
 	}
 
 	var weakMemoize = function weakMemoize(func) {
-	  // $FlowFixMe flow doesn't include all non-primitive types as allowed for weakmaps
 	  var cache = new WeakMap();
 	  return function (arg) {
 	    if (cache.has(arg)) {
-	      // $FlowFixMe
+	      // Use non-null assertion because we just checked that the cache `has` it
+	      // This allows us to remove `undefined` from the return value
 	      return cache.get(arg);
 	    }
 
@@ -27681,6 +27685,8 @@
 	    return cache[arg];
 	  };
 	}
+
+	var isBrowser$3 = typeof document !== 'undefined';
 
 	var identifierWithPointTracking = function identifierWithPointTracking(begin, points, index) {
 	  var previous = 0;
@@ -27760,8 +27766,8 @@
 	    return;
 	  }
 
-	  var value = element.value,
-	      parent = element.parent;
+	  var value = element.value;
+	  var parent = element.parent;
 	  var isImplicitRule = element.column === parent.column && element.line === parent.line;
 
 	  while (parent.type !== 'rule') {
@@ -28019,13 +28025,9 @@
 	  }
 	};
 
-	var isBrowser$3 = typeof document !== 'undefined';
 	var getServerStylisCache = isBrowser$3 ? undefined : weakMemoize(function () {
 	  return memoize(function () {
-	    var cache = {};
-	    return function (name) {
-	      return cache[name];
-	    };
+	    return {};
 	  });
 	});
 	var defaultStylisPlugins = [prefixer];
@@ -28051,6 +28053,7 @@
 	      if (dataEmotionAttribute.indexOf(' ') === -1) {
 	        return;
 	      }
+
 	      document.head.appendChild(node);
 	      node.setAttribute('data-s', '');
 	    });
@@ -28067,7 +28070,7 @@
 	    Array.prototype.forEach.call( // this means we will ignore elements which don't have a space in them which
 	    // means that the style elements we're looking at are only Emotion 11 server-rendered style elements
 	    document.querySelectorAll("style[data-emotion^=\"" + key + " \"]"), function (node) {
-	      var attrib = node.getAttribute("data-emotion").split(' '); // $FlowFixMe
+	      var attrib = node.getAttribute("data-emotion").split(' ');
 
 	      for (var i = 1; i < attrib.length; i++) {
 	        inserted[attrib[i]] = true;
@@ -28081,7 +28084,7 @@
 
 	  var omnipresentPlugins = [compat, removeLabel];
 
-	  if (isBrowser$3) {
+	  if (!getServerStylisCache) {
 	    var currentSheet;
 	    var finalizingPlugins = [stringify, rulesheet(function (rule) {
 	      currentSheet.insert(rule);
@@ -28108,8 +28111,7 @@
 
 	    var _stylis = function _stylis(styles) {
 	      return serialize(compile(styles), _serializer);
-	    }; // $FlowFixMe
-
+	    };
 
 	    var serverStylisCache = getServerStylisCache(stylisPlugins)(key);
 
@@ -28218,12 +28220,13 @@
 	TYPE_STATICS[reactIs.Memo] = MEMO_STATICS;
 
 	var isBrowser$2 = typeof document !== 'undefined';
+
 	function getRegisteredStyles(registered, registeredStyles, classNames) {
 	  var rawClassName = '';
 	  classNames.split(' ').forEach(function (className) {
 	    if (registered[className] !== undefined) {
 	      registeredStyles.push(registered[className] + ";");
-	    } else {
+	    } else if (className) {
 	      rawClassName += className + " ";
 	    }
 	  });
@@ -28357,6 +28360,7 @@
 	  opacity: 1,
 	  order: 1,
 	  orphans: 1,
+	  scale: 1,
 	  tabSize: 1,
 	  widows: 1,
 	  zIndex: 1,
@@ -28372,6 +28376,8 @@
 	  strokeOpacity: 1,
 	  strokeWidth: 1
 	};
+
+	var isDevelopment$1 = false;
 
 	var hyphenateRegex = /[A-Z]|^ms/g;
 	var animationRegex = /_EMO_([^_]+?)_([^]*?)_EMO_/g;
@@ -28420,9 +28426,11 @@
 	    return '';
 	  }
 
-	  if (interpolation.__emotion_styles !== undefined) {
+	  var componentSelector = interpolation;
 
-	    return interpolation;
+	  if (componentSelector.__emotion_styles !== undefined) {
+
+	    return componentSelector;
 	  }
 
 	  switch (typeof interpolation) {
@@ -28433,17 +28441,21 @@
 
 	    case 'object':
 	      {
-	        if (interpolation.anim === 1) {
+	        var keyframes = interpolation;
+
+	        if (keyframes.anim === 1) {
 	          cursor = {
-	            name: interpolation.name,
-	            styles: interpolation.styles,
+	            name: keyframes.name,
+	            styles: keyframes.styles,
 	            next: cursor
 	          };
-	          return interpolation.name;
+	          return keyframes.name;
 	        }
 
-	        if (interpolation.styles !== undefined) {
-	          var next = interpolation.next;
+	        var serializedStyles = interpolation;
+
+	        if (serializedStyles.styles !== undefined) {
+	          var next = serializedStyles.next;
 
 	          if (next !== undefined) {
 	            // not the most efficient thing ever but this is a pretty rare case
@@ -28458,8 +28470,7 @@
 	            }
 	          }
 
-	          var styles = interpolation.styles + ";";
-
+	          var styles = serializedStyles.styles + ";";
 	          return styles;
 	        }
 
@@ -28480,12 +28491,14 @@
 	  } // finalize string values (regular strings and functions interpolated into css calls)
 
 
+	  var asString = interpolation;
+
 	  if (registered == null) {
-	    return interpolation;
+	    return asString;
 	  }
 
-	  var cached = registered[interpolation];
-	  return cached !== undefined ? cached : interpolation;
+	  var cached = registered[asString];
+	  return cached !== undefined ? cached : asString;
 	}
 
 	function createStringFromObject(mergedProps, registered, obj) {
@@ -28496,41 +28509,43 @@
 	      string += handleInterpolation(mergedProps, registered, obj[i]) + ";";
 	    }
 	  } else {
-	    for (var _key in obj) {
-	      var value = obj[_key];
+	    for (var key in obj) {
+	      var value = obj[key];
 
 	      if (typeof value !== 'object') {
-	        if (registered != null && registered[value] !== undefined) {
-	          string += _key + "{" + registered[value] + "}";
-	        } else if (isProcessableValue(value)) {
-	          string += processStyleName(_key) + ":" + processStyleValue(_key, value) + ";";
+	        var asString = value;
+
+	        if (registered != null && registered[asString] !== undefined) {
+	          string += key + "{" + registered[asString] + "}";
+	        } else if (isProcessableValue(asString)) {
+	          string += processStyleName(key) + ":" + processStyleValue(key, asString) + ";";
 	        }
 	      } else {
-	        if (_key === 'NO_COMPONENT_SELECTOR' && "production" !== 'production') {
+	        if (key === 'NO_COMPONENT_SELECTOR' && isDevelopment$1) {
 	          throw new Error(noComponentSelectorMessage);
 	        }
 
 	        if (Array.isArray(value) && typeof value[0] === 'string' && (registered == null || registered[value[0]] === undefined)) {
 	          for (var _i = 0; _i < value.length; _i++) {
 	            if (isProcessableValue(value[_i])) {
-	              string += processStyleName(_key) + ":" + processStyleValue(_key, value[_i]) + ";";
+	              string += processStyleName(key) + ":" + processStyleValue(key, value[_i]) + ";";
 	            }
 	          }
 	        } else {
 	          var interpolated = handleInterpolation(mergedProps, registered, value);
 
-	          switch (_key) {
+	          switch (key) {
 	            case 'animation':
 	            case 'animationName':
 	              {
-	                string += processStyleName(_key) + ":" + interpolated + ";";
+	                string += processStyleName(key) + ":" + interpolated + ";";
 	                break;
 	              }
 
 	            default:
 	              {
 
-	                string += _key + "{" + interpolated + "}";
+	                string += key + "{" + interpolated + "}";
 	              }
 	          }
 	        }
@@ -28541,12 +28556,11 @@
 	  return string;
 	}
 
-	var labelPattern = /label:\s*([^\s;\n{]+)\s*(;|$)/g;
+	var labelPattern = /label:\s*([^\s;{]+)\s*(;|$)/g; // this is the cursor for keyframes
 	// keyframes are stored on the SerializedStyles object as a linked list
 
-
 	var cursor;
-	var serializeStyles = function serializeStyles(args, registered, mergedProps) {
+	function serializeStyles(args, registered, mergedProps) {
 	  if (args.length === 1 && typeof args[0] === 'object' && args[0] !== null && args[0].styles !== undefined) {
 	    return args[0];
 	  }
@@ -28560,8 +28574,9 @@
 	    stringMode = false;
 	    styles += handleInterpolation(mergedProps, registered, strings);
 	  } else {
+	    var asTemplateStringsArr = strings;
 
-	    styles += strings[0];
+	    styles += asTemplateStringsArr[0];
 	  } // we start at 1 since we've already handled the first arg
 
 
@@ -28569,10 +28584,11 @@
 	    styles += handleInterpolation(mergedProps, registered, args[i]);
 
 	    if (stringMode) {
+	      var templateStringsArr = strings;
 
-	      styles += strings[i];
+	      styles += templateStringsArr[i];
 	    }
-	  }
+	  } // using a global regex with .exec is stateful so lastIndex has to be reset each time
 
 
 	  labelPattern.lastIndex = 0;
@@ -28580,8 +28596,7 @@
 	  var match; // https://esbench.com/bench/5b809c2cf2949800a0f61fb5
 
 	  while ((match = labelPattern.exec(styles)) !== null) {
-	    identifierName += '-' + // $FlowFixMe we know it's not null
-	    match[1];
+	    identifierName += '-' + match[1];
 	  }
 
 	  var name = murmur2(styles) + identifierName;
@@ -28591,7 +28606,7 @@
 	    styles: styles,
 	    next: cursor
 	  };
-	};
+	}
 
 	var isBrowser$1 = typeof document !== 'undefined';
 
@@ -28602,8 +28617,9 @@
 	var useInsertionEffect = e__namespace['useInsertion' + 'Effect'] ? e__namespace['useInsertion' + 'Effect'] : false;
 	var useInsertionEffectAlwaysWithSyncFallback = !isBrowser$1 ? syncFallback : useInsertionEffect || syncFallback;
 
+	var isDevelopment = false;
+
 	var isBrowser = typeof document !== 'undefined';
-	var hasOwnProperty = {}.hasOwnProperty;
 
 	var EmotionCacheContext = /* #__PURE__ */e__namespace.createContext( // we're doing this to avoid preconstruct's dead code elimination in this one case
 	// because this module is primarily intended for the browser and node
@@ -28618,7 +28634,6 @@
 	EmotionCacheContext.Provider;
 
 	var withEmotionCache = function withEmotionCache(func) {
-	  // $FlowFixMe
 	  return /*#__PURE__*/e$1.forwardRef(function (props, ref) {
 	    // the cache will never be null in the browser
 	    var cache = e$1.useContext(EmotionCacheContext);
@@ -28652,18 +28667,20 @@
 
 	var ThemeContext = /* #__PURE__ */e__namespace.createContext({});
 
+	var hasOwn = {}.hasOwnProperty;
+
 	var typePropName = '__EMOTION_TYPE_PLEASE_DO_NOT_USE__';
 	var createEmotionProps = function createEmotionProps(type, props) {
 
 	  var newProps = {};
 
-	  for (var key in props) {
-	    if (hasOwnProperty.call(props, key)) {
-	      newProps[key] = props[key];
+	  for (var _key in props) {
+	    if (hasOwn.call(props, _key)) {
+	      newProps[_key] = props[_key];
 	    }
 	  }
 
-	  newProps[typePropName] = type; // For performance, only call getLabelFromStackTrace in development and when
+	  newProps[typePropName] = type; // Runtime labeling is an opt-in feature because:
 
 	  return newProps;
 	};
@@ -28720,14 +28737,18 @@
 	  className += cache.key + "-" + serialized.name;
 	  var newProps = {};
 
-	  for (var key in props) {
-	    if (hasOwnProperty.call(props, key) && key !== 'css' && key !== typePropName && ("production" === 'production' )) {
-	      newProps[key] = props[key];
+	  for (var _key2 in props) {
+	    if (hasOwn.call(props, _key2) && _key2 !== 'css' && _key2 !== typePropName && (!isDevelopment )) {
+	      newProps[_key2] = props[_key2];
 	    }
 	  }
 
-	  newProps.ref = ref;
 	  newProps.className = className;
+
+	  if (ref) {
+	    newProps.ref = ref;
+	  }
+
 	  return /*#__PURE__*/e__namespace.createElement(e__namespace.Fragment, null, /*#__PURE__*/e__namespace.createElement(Insertion, {
 	    cache: cache,
 	    serialized: serialized,
@@ -28738,10 +28759,10 @@
 	var Emotion$1 = Emotion;
 
 	var jsx = function jsx(type, props) {
+	  // eslint-disable-next-line prefer-rest-params
 	  var args = arguments;
 
-	  if (props == null || !hasOwnProperty.call(props, 'css')) {
-	    // $FlowFixMe
+	  if (props == null || !hasOwn.call(props, 'css')) {
 	    return e__namespace.createElement.apply(undefined, args);
 	  }
 
@@ -28752,11 +28773,16 @@
 
 	  for (var i = 2; i < argsLength; i++) {
 	    createElementArgArray[i] = args[i];
-	  } // $FlowFixMe
-
+	  }
 
 	  return e__namespace.createElement.apply(null, createElementArgArray);
 	};
+
+	(function (_jsx) {
+	  var JSX;
+
+	  (function (_JSX) {})(JSX || (JSX = _jsx.JSX || (_jsx.JSX = {})));
+	})(jsx || (jsx = {}));
 
 	function css$2() {
 	  for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
@@ -28766,10 +28792,9 @@
 	  return serializeStyles(args);
 	}
 
-	var keyframes = function keyframes() {
+	function keyframes() {
 	  var insertable = css$2.apply(void 0, arguments);
-	  var name = "animation-" + insertable.name; // $FlowFixMe
-
+	  var name = "animation-" + insertable.name;
 	  return {
 	    name: name,
 	    styles: "@keyframes " + name + "{" + insertable.styles + "}",
@@ -28778,7 +28803,7 @@
 	      return "_EMO_" + this.name + "_" + this.styles + "_EMO_";
 	    }
 	  };
-	};
+	}
 
 	function _taggedTemplateLiteral(e, t) {
 	  return t || (t = e.slice(0)), Object.freeze(Object.defineProperties(e, {
@@ -28787,6 +28812,11 @@
 	    }
 	  }));
 	}
+
+	/**
+	 * Custom positioning reference element.
+	 * @see https://floating-ui.com/docs/virtual-elements
+	 */
 
 	const min = Math.min;
 	const max = Math.max;
@@ -28797,15 +28827,27 @@
 	  y: v
 	});
 	function rectToClientRect(rect) {
+	  const {
+	    x,
+	    y,
+	    width,
+	    height
+	  } = rect;
 	  return {
-	    ...rect,
-	    top: rect.y,
-	    left: rect.x,
-	    right: rect.x + rect.width,
-	    bottom: rect.y + rect.height
+	    width,
+	    height,
+	    top: y,
+	    left: x,
+	    right: x + width,
+	    bottom: y + height,
+	    x,
+	    y
 	  };
 	}
 
+	function hasWindow() {
+	  return typeof window !== 'undefined';
+	}
 	function getNodeName(node) {
 	  if (isNode(node)) {
 	    return (node.nodeName || '').toLowerCase();
@@ -28817,24 +28859,32 @@
 	}
 	function getWindow(node) {
 	  var _node$ownerDocument;
-	  return (node == null ? void 0 : (_node$ownerDocument = node.ownerDocument) == null ? void 0 : _node$ownerDocument.defaultView) || window;
+	  return (node == null || (_node$ownerDocument = node.ownerDocument) == null ? void 0 : _node$ownerDocument.defaultView) || window;
 	}
 	function getDocumentElement(node) {
 	  var _ref;
 	  return (_ref = (isNode(node) ? node.ownerDocument : node.document) || window.document) == null ? void 0 : _ref.documentElement;
 	}
 	function isNode(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof Node || value instanceof getWindow(value).Node;
 	}
 	function isElement(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof Element || value instanceof getWindow(value).Element;
 	}
 	function isHTMLElement(value) {
+	  if (!hasWindow()) {
+	    return false;
+	  }
 	  return value instanceof HTMLElement || value instanceof getWindow(value).HTMLElement;
 	}
 	function isShadowRoot(value) {
-	  // Browsers without `ShadowRoot` support.
-	  if (typeof ShadowRoot === 'undefined') {
+	  if (!hasWindow() || typeof ShadowRoot === 'undefined') {
 	    return false;
 	  }
 	  return value instanceof ShadowRoot || value instanceof getWindow(value).ShadowRoot;
@@ -28846,14 +28896,17 @@
 	    overflowY,
 	    display
 	  } = getComputedStyle$2(element);
-	  return /auto|scroll|overlay|hidden|clip/.test(overflow + overflowY + overflowX) && !['inline', 'contents'].includes(display);
+	  return /auto|scroll|overlay|hidden|clip/.test(overflow + overflowY + overflowX) && display !== 'inline' && display !== 'contents';
 	}
+	let isWebKitValue;
 	function isWebKit() {
-	  if (typeof CSS === 'undefined' || !CSS.supports) return false;
-	  return CSS.supports('-webkit-backdrop-filter', 'none');
+	  if (isWebKitValue == null) {
+	    isWebKitValue = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('-webkit-backdrop-filter', 'none');
+	  }
+	  return isWebKitValue;
 	}
 	function isLastTraversableNode(node) {
-	  return ['html', 'body', '#document'].includes(getNodeName(node));
+	  return /^(html|body|#document)$/.test(getNodeName(node));
 	}
 	function getComputedStyle$2(element) {
 	  return getWindow(element).getComputedStyle(element);
@@ -28895,9 +28948,14 @@
 	  const isBody = scrollableAncestor === ((_node$ownerDocument2 = node.ownerDocument) == null ? void 0 : _node$ownerDocument2.body);
 	  const win = getWindow(scrollableAncestor);
 	  if (isBody) {
-	    return list.concat(win, win.visualViewport || [], isOverflowElement(scrollableAncestor) ? scrollableAncestor : [], win.frameElement && traverseIframes ? getOverflowAncestors(win.frameElement) : []);
+	    const frameElement = getFrameElement(win);
+	    return list.concat(win, win.visualViewport || [], isOverflowElement(scrollableAncestor) ? scrollableAncestor : [], frameElement && traverseIframes ? getOverflowAncestors(frameElement) : []);
+	  } else {
+	    return list.concat(scrollableAncestor, getOverflowAncestors(scrollableAncestor, [], traverseIframes));
 	  }
-	  return list.concat(scrollableAncestor, getOverflowAncestors(scrollableAncestor, [], traverseIframes));
+	}
+	function getFrameElement(win) {
+	  return win.parent && Object.getPrototypeOf(win.parent) ? win.frameElement : null;
 	}
 
 	function getCssDimensions(element) {
@@ -29001,8 +29059,9 @@
 	  if (domElement) {
 	    const win = getWindow(domElement);
 	    const offsetWin = offsetParent && isElement(offsetParent) ? getWindow(offsetParent) : offsetParent;
-	    let currentIFrame = win.frameElement;
-	    while (currentIFrame && offsetParent && offsetWin !== win) {
+	    let currentWin = win;
+	    let currentIFrame = getFrameElement(currentWin);
+	    while (currentIFrame && offsetParent && offsetWin !== currentWin) {
 	      const iframeScale = getScale(currentIFrame);
 	      const iframeRect = currentIFrame.getBoundingClientRect();
 	      const css = getComputedStyle$2(currentIFrame);
@@ -29014,7 +29073,8 @@
 	      height *= iframeScale.y;
 	      x += left;
 	      y += top;
-	      currentIFrame = getWindow(currentIFrame).frameElement;
+	      currentWin = getWindow(currentIFrame);
+	      currentIFrame = getFrameElement(currentWin);
 	    }
 	  }
 	  return rectToClientRect({
@@ -29025,14 +29085,19 @@
 	  });
 	}
 
+	function rectsAreEqual(a, b) {
+	  return a.x === b.x && a.y === b.y && a.width === b.width && a.height === b.height;
+	}
+
 	// https://samthor.au/2021/observing-dom/
 	function observeMove(element, onMove) {
 	  let io = null;
 	  let timeoutId;
 	  const root = getDocumentElement(element);
 	  function cleanup() {
+	    var _io;
 	    clearTimeout(timeoutId);
-	    io && io.disconnect();
+	    (_io = io) == null || _io.disconnect();
 	    io = null;
 	  }
 	  function refresh(skip, threshold) {
@@ -29043,12 +29108,13 @@
 	      threshold = 1;
 	    }
 	    cleanup();
+	    const elementRectForRootMargin = element.getBoundingClientRect();
 	    const {
 	      left,
 	      top,
 	      width,
 	      height
-	    } = element.getBoundingClientRect();
+	    } = elementRectForRootMargin;
 	    if (!skip) {
 	      onMove();
 	    }
@@ -29072,12 +29138,24 @@
 	          return refresh();
 	        }
 	        if (!ratio) {
+	          // If the reference is clipped, the ratio is 0. Throttle the refresh
+	          // to prevent an infinite loop of updates.
 	          timeoutId = setTimeout(() => {
 	            refresh(false, 1e-7);
-	          }, 100);
+	          }, 1000);
 	        } else {
 	          refresh(false, ratio);
 	        }
+	      }
+	      if (ratio === 1 && !rectsAreEqual(elementRectForRootMargin, element.getBoundingClientRect())) {
+	        // It's possible that even though the ratio is reported as 1, the
+	        // element is not actually fully within the IntersectionObserver's root
+	        // area anymore. This can happen under performance constraints. This may
+	        // be a bug in the browser's IntersectionObserver implementation. To
+	        // work around this, we compare the element's bounding rect now with
+	        // what it was at the time we created the IntersectionObserver. If they
+	        // are not equal then the element moved, so we refresh.
+	        refresh();
 	      }
 	      isFirstUpdate = false;
 	    }
@@ -29090,7 +29168,7 @@
 	        // Handle <iframe>s
 	        root: root.ownerDocument
 	      });
-	    } catch (e) {
+	    } catch (_e) {
 	      io = new IntersectionObserver(handleObserve, options);
 	    }
 	    io.observe(element);
@@ -29119,7 +29197,7 @@
 	    animationFrame = false
 	  } = options;
 	  const referenceEl = unwrapElement(reference);
-	  const ancestors = ancestorScroll || ancestorResize ? [...(referenceEl ? getOverflowAncestors(referenceEl) : []), ...getOverflowAncestors(floating)] : [];
+	  const ancestors = ancestorScroll || ancestorResize ? [...(referenceEl ? getOverflowAncestors(referenceEl) : []), ...(floating ? getOverflowAncestors(floating) : [])] : [];
 	  ancestors.forEach(ancestor => {
 	    ancestorScroll && ancestor.addEventListener('scroll', update, {
 	      passive: true
@@ -29132,13 +29210,14 @@
 	  if (elementResize) {
 	    resizeObserver = new ResizeObserver(_ref => {
 	      let [firstEntry] = _ref;
-	      if (firstEntry && firstEntry.target === referenceEl && resizeObserver) {
+	      if (firstEntry && firstEntry.target === referenceEl && resizeObserver && floating) {
 	        // Prevent update loops when using the `size` middleware.
 	        // https://github.com/floating-ui/floating-ui/issues/1740
 	        resizeObserver.unobserve(floating);
 	        cancelAnimationFrame(reobserveFrame);
 	        reobserveFrame = requestAnimationFrame(() => {
-	          resizeObserver && resizeObserver.observe(floating);
+	          var _resizeObserver;
+	          (_resizeObserver = resizeObserver) == null || _resizeObserver.observe(floating);
 	        });
 	      }
 	      update();
@@ -29146,7 +29225,9 @@
 	    if (referenceEl && !animationFrame) {
 	      resizeObserver.observe(referenceEl);
 	    }
-	    resizeObserver.observe(floating);
+	    if (floating) {
+	      resizeObserver.observe(floating);
+	    }
 	  }
 	  let frameId;
 	  let prevRefRect = animationFrame ? getBoundingClientRect(reference) : null;
@@ -29155,7 +29236,7 @@
 	  }
 	  function frameLoop() {
 	    const nextRefRect = getBoundingClientRect(reference);
-	    if (prevRefRect && (nextRefRect.x !== prevRefRect.x || nextRefRect.y !== prevRefRect.y || nextRefRect.width !== prevRefRect.width || nextRefRect.height !== prevRefRect.height)) {
+	    if (prevRefRect && !rectsAreEqual(prevRefRect, nextRefRect)) {
 	      update();
 	    }
 	    prevRefRect = nextRefRect;
@@ -29163,12 +29244,13 @@
 	  }
 	  update();
 	  return () => {
+	    var _resizeObserver2;
 	    ancestors.forEach(ancestor => {
 	      ancestorScroll && ancestor.removeEventListener('scroll', update);
 	      ancestorResize && ancestor.removeEventListener('resize', update);
 	    });
-	    cleanupIo && cleanupIo();
-	    resizeObserver && resizeObserver.disconnect();
+	    cleanupIo == null || cleanupIo();
+	    (_resizeObserver2 = resizeObserver) == null || _resizeObserver2.disconnect();
 	    resizeObserver = null;
 	    if (animationFrame) {
 	      cancelAnimationFrame(frameId);

@@ -15,18 +15,21 @@ class Init {
 	public function __construct() {
 
 		if ( mpa_wordpress_at_least( '5.8' ) ) {
-			add_filter( 'block_categories_all', array( $this, 'registerGutenbergCategories' ) );
+			add_filter( 'block_categories_all', array( $this, 'registerBlockCategories' ) );
 		} else {
-			add_filter( 'block_categories', array( $this, 'registerGutenbergCategories' ) );
+			add_filter( 'block_categories', array( $this, 'registerBlockCategories' ) );
 		}
 
-		$this->includeGutenbergBlocks();
-
-		// Fires after block assets have been enqueued for the editing interface.
-		add_action( 'enqueue_block_editor_assets', array( $this, 'enqueueGutenbergAssets' ) );
+		if ( mpa_wordpress_at_least( '6.9' ) ) {
+			add_action( 'enqueue_block_assets', array( $this, 'enqueueBlockAssets' ) );
+			$this->registerBlocks();
+		} else {
+			add_action( 'enqueue_block_editor_assets', array( $this, 'enqueueBlockEditorAssets_WP_before_6_9' ) );
+			$this->includeBlocks_WP_before_6_9();
+		}
 	}
 
-	public function registerGutenbergCategories( $categories ) {
+	public function registerBlockCategories( $categories ) {
 
 		return array_merge(
 			$categories,
@@ -39,8 +42,51 @@ class Init {
 		);
 	}
 
-	public function includeGutenbergBlocks() {
+	/**
+	 * Register a block types using the metadata stored in the block.json files.
+	 */
+	private function registerBlocks() {
 
+		$blocks = array(
+			'appointment-form',
+			'employee-additional-information',
+			'employee-contacts',
+			'employee-content',
+			'employee-image',
+			'employee-schedule',
+			'employee-services-list',
+			'employees-list',
+			'employee-social-networks',
+			'employee-title',
+			'locations-list',
+			'service-categories',
+			'services-list',
+		);
+
+		foreach ( $blocks as $block ) {
+			$blockDir = mpapp()->getPluginPath( 'assets/blocks/' . $block );
+			if ( file_exists( $blockDir . '/block.json' ) ) {
+				register_block_type( $blockDir );
+			}
+		}
+	}
+
+	/**
+	 * Enqueue editor-only styles and shared block data.
+	 */
+	public function enqueueBlockAssets() {
+
+		if ( ! is_admin() ) {
+			return;
+		}
+
+		mpapp()->assets()->initAssets();
+		mpapp()->assets()->enqueueScript( 'flatpickr' );
+
+		mpapp()->assets()->enqueueStyle( 'mpa-gutenberg-blocks' );
+	}
+
+	public function includeBlocks_WP_before_6_9() {
 		new Blocks\AppointmentFormBlock();
 		new Blocks\EmployeesListBlock();
 		new Blocks\LocationsListBlock();
@@ -56,12 +102,8 @@ class Init {
 		new Blocks\EmployeeAdditionalInfoBlock();
 	}
 
-	/**
-	 * Enqueue editor-only js and css (Enqueue scripts (only on Edit Post Page))
-	 */
-	public function enqueueGutenbergAssets() {
+	public function enqueueBlockEditorAssets_WP_before_6_9() {
 
-		$version      = mpapp()->getVersion();
 		$unselectedId = array( 0 => esc_html__( '— Unselected —', 'motopress-appointment' ) );
 
 		// Enqueue the bundled block JS file
@@ -85,5 +127,4 @@ class Init {
 
 		wp_enqueue_style( 'mpa-gutenberg-blocks' );
 	}
-
 }

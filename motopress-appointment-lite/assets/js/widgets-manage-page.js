@@ -799,7 +799,6 @@
 	  if (typeof date$1 == 'string') {
 	    return date$1; // Already stringified
 	  }
-
 	  if (dateFormat == 'internal') {
 	    return mpa_format_date(date$1, 'Y-m-d');
 	  } else if (dateFormat == 'public') {
@@ -1087,7 +1086,6 @@
 	        return false; // Stop the cycle
 	      }
 	    });
-
 	    return isApplicable;
 	  }
 
@@ -3090,7 +3088,6 @@
 	    } else {
 	      allowedSlugs = null; // show all
 	    }
-
 	    const categoriesOrderedArray = mpa_flatten_service_category_tree(fullCategoryTree, this.availability.categoryIndexes, allowedSlugs);
 	    const servicesOrderedArray = this.availability.serviceIndexes.filter(id => availableServices.hasOwnProperty(id)).map(id => ({
 	      id,

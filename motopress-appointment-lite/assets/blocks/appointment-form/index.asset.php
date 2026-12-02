@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('intl-tel-input', 'jquery', 'react-jsx-runtime', 'wp-api-request', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-date', 'wp-element', 'wp-i18n', 'wp-server-side-render'), 'version' => '4a815d4933678d23e688');

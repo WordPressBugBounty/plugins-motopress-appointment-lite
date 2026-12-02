@@ -11,6 +11,7 @@ use MotoPress\Appointment\Handlers\GoogleCalendarSyncHandler;
 use MotoPress\Appointment\Handlers\NotificationHandler;
 use MotoPress\Appointment\PostTypes\Logs\CustomCommentsFix;
 use MotoPress\Appointment\DirectLinkActions\DirectLinkActions;
+use MotoPress\Appointment\Gutenberg\BlockRenderer;
 use MotoPress\Appointment\Handlers\WizardHandler;
 use MotoPress\Appointment\Session\Session;
 
@@ -82,6 +83,11 @@ class Plugin {
 	private ?Session $session = null;
 
 	/**
+	 * @var BlockRenderer
+	 */
+	private $blockRenderer = null;
+
+	/**
 	 * @since 1.0
 	 */
 	private function setup() {
@@ -141,6 +147,8 @@ class Plugin {
 		new CustomerAccountActionsHandler();
 		new GoogleCalendarSyncHandler();
 		$this->notificationHandler = new NotificationHandler();
+
+		$this->blockRenderer = new BlockRenderer();
 
 		// Use priority 5/15, so addons can safely load/init on default priority
 		add_action( 'plugins_loaded', array( $this, 'load' ), 15 );
@@ -397,6 +405,15 @@ class Plugin {
 	 */
 	public function widgets() {
 		return $this->registries['widgets'];
+	}
+
+	/**
+	 * @return BlockRenderer
+	 *
+	 * @since 2.4.4
+	 */
+	public function blockRenderer() {
+		return $this->blockRenderer;
 	}
 
 	/**

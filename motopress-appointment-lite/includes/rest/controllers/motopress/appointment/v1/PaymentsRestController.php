@@ -92,12 +92,27 @@ class PaymentsRestController extends AbstractRestController {
 	 * @since 1.5.0
 	 *
 	 * @param WP_REST_Request $request
-	 * @return WP_REST_Response
+	 * @return WP_REST_Response|WP_Error
 	 */
 	public function getPaymentSettings( $request ) {
 
 		$gatewayId = $request->get_param( 'gateway_id' );
 		$gateway   = mpapp()->payments()->getGateway( $gatewayId );
+
+		if ( is_null( $gateway ) ) {
+			// phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+			error_log(
+				'Appointment Booking: payments/settings gateway unavailable ' . wp_json_encode(
+					array(
+						'blog_id'                => get_current_blog_id(),
+						'gateway_id'             => $gatewayId,
+						'registered_gateway_ids' => array_keys( mpapp()->payments()->getAll() ),
+					)
+				)
+			);
+
+			return new WP_Error( 'invalid_input', esc_html__( 'Payment method is not valid.', 'motopress-appointment' ), array( 'status' => 400 ) );
+		}
 
 		return rest_ensure_response( $gateway->getFrontendData() );
 	}

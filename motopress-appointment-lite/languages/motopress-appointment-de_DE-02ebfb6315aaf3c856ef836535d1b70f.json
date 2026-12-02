@@ -1,0 +1,108 @@
+{
+    "translation-revision-date": "2026-11-26T09:32:14+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/service-categories\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "de_DE",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Einstellungen"
+            ],
+            "Order": [
+                "Reihenfolge"
+            ],
+            "Show featured image.": [
+                "Das hervorgehobene Bild anzeigen."
+            ],
+            "Columns Count": [
+                "Spaltenanzahl"
+            ],
+            "The number of columns in the grid.": [
+                "Die Anzahl der Spalten im Raster."
+            ],
+            "Order By": [
+                "Sortieren nach"
+            ],
+            "No order": [
+                "Keine Reihenfolge"
+            ],
+            "Page order": [
+                "Seitenreihenfolge"
+            ],
+            "DESC": [
+                "DESC"
+            ],
+            "ASC": [
+                "ASC"
+            ],
+            "Categories": [
+                "Kategorien"
+            ],
+            "Comma-separated slugs or IDs of categories that will be shown.": [
+                "Durch Komma getrennte Slugs oder IDs von Kategorien, die gezeigt werden."
+            ],
+            "Show Services Count?": [
+                "Anzahl Services anzeigen?"
+            ],
+            "Show Description?": [
+                "Beschreibung anzeigen?"
+            ],
+            "Parent": [
+                "Oberkategorie"
+            ],
+            "Parent term slug or ID to retrieve direct-child terms from.": [
+                "Slug oder ID des Oberbegriff, aus denen die Begriffe der Unterkategorien aufgerufen werden."
+            ],
+            "Exclude Categories": [
+                "Kategorien ausschlie\u00dfen"
+            ],
+            "Comma-separated slugs or IDs of categories that will not be shown.": [
+                "Durch Komma getrennte Slugs oder IDs von Kategorien, die nicht gezeigt werden."
+            ],
+            "Hide Empty": [
+                "Leere Inhalte verbergen"
+            ],
+            "Depth": [
+                "Tiefe"
+            ],
+            "Display depth of child categories.": [
+                "Tiefe der Darstellung der Unterkategorien."
+            ],
+            "Number": [
+                "Anzahl"
+            ],
+            "Maximum number of categories to show.": [
+                "Maximale Anzahl der darzustellenden Kategorien."
+            ],
+            "Term name": [
+                "Name des Begriffs"
+            ],
+            "Term slug": [
+                "Slug des Begriffs"
+            ],
+            "Term ID": [
+                "Thema ID"
+            ],
+            "Parent ID": [
+                "ID der Oberkategorie"
+            ],
+            "Number of associated objects": [
+                "Anzahl der zugeordneten Objekte"
+            ],
+            "Keep the order of \"IDs\" parameter": [
+                "Reihenfolge des Parameters \"IDs\" beibehalten"
+            ],
+            "Term order": [
+                "Sortierung der Begriffe"
+            ],
+            "Hide terms not assigned to any posts.": [
+                "Begriffe verbergen, die mit keinem Post verbunden sind."
+            ]
+        }
+    }
+}
